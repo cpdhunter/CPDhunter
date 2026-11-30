@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:12+08:00",
+ "updated": "2026-11-30T11:27+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -224,15 +224,13 @@
   },
   {
    "source": "IET Online Events",
-   "status": "VERIFIED_EMPTY",
+   "status": "EMPTY_UNVERIFIED",
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "IET events and courses search",
-   "raw_candidates": 1,
-   "rejects": {
-    "date_range": 1
-   }
+   "page_title": "",
+   "raw_candidates": 0,
+   "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
@@ -1929,8 +1927,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -3105,8 +3103,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -4710,8 +4708,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -7613,9 +7611,12 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "aee6687310d27",
@@ -8815,8 +8816,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
