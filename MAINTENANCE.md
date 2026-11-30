@@ -99,3 +99,20 @@ Optional. Set secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_AI_TOKEN` in repo 
   "events": [ { "id", "name", "org", "date", "time", "hrs", "hrs_est", "type", "disc", "url", "region", "online", "free", "source", "group", "auto" } ]
 }
 ```
+
+## Scrapling Shadow Pilot (retired)
+
+The isolated Scrapling Shadow scheduled pilot ran from **2026-11-16** to **2026-11-30** (Asia/Hong_Kong). A read-only final audit was issued **2026-11-30 08:44 Asia/Hong_Kong** after **14 complete GitHub Actions observation days** (2026-11-16 through 2026-11-29). No source was migrated to Scrapling. Production parsers, Playwright, requests, and BeautifulSoup were left unchanged. The shadow path did not write `events.json` or `source_health.json`, and did not deploy Pages (isolation held).
+
+**Migration decisions:** CIC: **NO_GO**. HKIE CPD: **NO_GO**. HKGBC: **NO_GO**.
+
+**Reasons (summary of the delivered audit):**
+- CIC live shadow extracted 0 events every day and did not recover production empty runs; production Playwright did.
+- HKIE CPD shadow was precise (10/10 title/date/URL daily) but added no material reliability over the existing production parser. The separate HKIE CPD production canary had already selected legacy (`hkie-cpd`) with reason `no_material_benefit` and recommendation `KEEP_CANARY`.
+- HKGBC over-extracted about 900 extra live candidates versus the production listing cap of 40, and synthetic adaptive drift/decoy tests produced false positives.
+- No real official-website DOM drift occurred during the observation period.
+- No confirmed production miss was recovered by Scrapling.
+
+**Retirement:** The scheduled workflow `.github/workflows/scrapling-shadow.yml` was removed so the pilot will not run on a schedule. Official and DOM-drift fixtures, plus optional local regression tests, are preserved under `scraper/shadow/` and `scraper/fixtures/`. Those tests are not run by a scheduled Actions job and must not require a scheduled Scrapling install.
+
+The separate HKIE CPD production canary remains in place. It applies only to the HKIE CPD Calendar (`hkie-cpd`). The official HKIE Events `eventlist` API (`hkie-eventlist+detail`) is a different source and does not make the CPD canary redundant. Rollback remains `HKIE_SCRAPLING_CANARY=false`.

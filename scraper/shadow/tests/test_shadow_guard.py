@@ -11,7 +11,6 @@ for p in (ROOT, SCRAPER):
     if p not in sys.path:
         sys.path.insert(0, p)
 
-from scraper.shadow.build_fixtures import build_all  # noqa: E402
 from scraper.shadow.observation import (  # noqa: E402
     PILOT_START,
     PILOT_START_COMMIT,
@@ -22,7 +21,6 @@ from scraper.shadow.paths import (  # noqa: E402
     PILOT_BASELINE,
     PRODUCTION_CIC,
     PRODUCTION_EVENTS,
-    PRODUCTION_HEALTH,
     REPO_ROOT,
     SHADOW_ROOT,
 )
@@ -31,8 +29,6 @@ from scraper.shadow.safety import (  # noqa: E402
     shadow_source_mentions_forbidden_writes,
     snapshot_production,
 )
-from scraper.shadow.scrapling_cic import parse_cic_html  # noqa: E402
-from scraper.shadow.scrapling_shadow import run_pilot  # noqa: E402
 
 
 def test_static_scan_no_production_writes():
@@ -42,6 +38,14 @@ def test_static_scan_no_production_writes():
 
 
 def test_runtime_does_not_touch_catalog():
+    # Requires Scrapling; skip when the optional runtime is not installed.
+    try:
+        from scraper.shadow.build_fixtures import build_all
+        from scraper.shadow.scrapling_cic import parse_cic_html
+        from scraper.shadow.scrapling_shadow import run_pilot
+    except ImportError as exc:
+        print("test_runtime_does_not_touch_catalog SKIPPED (no Scrapling runtime):", exc)
+        return
     assert os.path.isfile(PRODUCTION_EVENTS)
     before = snapshot_production()
     build_all()
@@ -56,46 +60,32 @@ def test_runtime_does_not_touch_catalog():
 
 
 
-def _load_yaml_text():
-    path = os.path.join(REPO_ROOT, ".github", "workflows", "scrapling-shadow.yml")
-    assert os.path.isfile(path), "missing isolated shadow workflow"
-    return path, open(path, encoding="utf-8").read()
-
-
 def test_shadow_workflow_isolation():
-    path, text = _load_yaml_text()
-    assert "name: Scrapling Shadow Pilot" in text
-    assert "group: scrapling-shadow" in text
-    assert "group: cpd-update" not in text
-    assert "contents: read" in text
-    assert "contents: write" not in text
-    assert "pages: write" not in text
-    assert "id-token: write" not in text
-    assert "issues: write" not in text
-    assert "git commit" not in text
-    assert "git push" not in text
-    assert "git add" not in text
-    assert "actions/deploy-pages" not in text
-    assert "actions/upload-pages-artifact" not in text
-    assert "actions/configure-pages" not in text
-    assert "scrapling[fetchers]" not in text
-    assert "playwright install" not in text
-    assert 'cron: "0 23 * * *"' in text
-    assert "workflow_dispatch:" in text
-    assert "update.yml" not in text
-    assert "permissions-shadow.txt" not in text  # typo guard; real file is requirements-shadow.txt
-    assert "scraper/shadow/requirements-shadow.txt" in text
-    assert "scraper/requirements.txt" in text
-    assert 'python-version: "3.12"' in text
-    assert "assert_production_frozen.py" in text
-    assert "--observation-out" in text
-    assert "actions/upload-artifact@" in text
-    # Daily CPD workflow remains a separate file
-    daily = os.path.join(REPO_ROOT, ".github", "workflows", "update.yml")
+    """Scheduled Scrapling Shadow Pilot is retired; do not reintroduce it."""
+    path = os.path.join(REPO_ROOT, ".github", "workflows", "scrapling-shadow.yml")
+    assert not os.path.isfile(path), "scheduled Scrapling Shadow workflow must stay retired"
+
+    workflows_dir = os.path.join(REPO_ROOT, ".github", "workflows")
+    daily = os.path.join(workflows_dir, "update.yml")
     assert os.path.isfile(daily)
     daily_text = open(daily, encoding="utf-8").read()
     assert "group: cpd-update" in daily_text
-    assert path != daily
+    assert 'cron: "0 22 * * *"' in daily_text
+    assert "group: scrapling-shadow" not in daily_text
+    assert "requirements-shadow.txt" not in daily_text
+
+    for name in sorted(os.listdir(workflows_dir)):
+        if not name.endswith((".yml", ".yaml")):
+            continue
+        text = open(os.path.join(workflows_dir, name), encoding="utf-8").read()
+        assert "name: Scrapling Shadow Pilot" not in text, name
+        assert "group: scrapling-shadow" not in text, name
+        assert "requirements-shadow.txt" not in text, name
+        assert "scrapling-shadow.yml" not in text, name
+        assert "scrapling[fetchers]" not in text, name
+        # No Actions job should pip-install Scrapling just to keep optional tests.
+        assert "pip install scrapling" not in text.lower(), name
+        assert "scrapling==" not in text, name
     print("test_shadow_workflow_isolation OK")
 
 

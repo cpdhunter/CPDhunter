@@ -1,6 +1,8 @@
-# Scrapling shadow pilot (experimental)
+# Scrapling shadow pilot (retired scheduled workflow)
 
-This directory is an **isolated shadow path**. It evaluates whether
+The isolated **scheduled** Scrapling Shadow Pilot (`.github/workflows/scrapling-shadow.yml`, daily 07:00 HKT) was **retired** after the 14-day final audit issued 2026-11-30 08:44 Asia/Hong_Kong. CIC, HKIE CPD, and HKGBC were all **NO_GO**. No source was migrated. See [MAINTENANCE.md](../../MAINTENANCE.md#scrapling-shadow-pilot-retired).
+
+This directory remains an **isolated shadow library** used by optional local regression tests and by the separate HKIE CPD production canary. It evaluates whether
 [Scrapling](https://github.com/D4Vinci/Scrapling) adaptive selectors can reduce
 maintenance when CIC, HKIE CPD Calendar, or HKGBC listing markup drifts.
 
@@ -64,23 +66,11 @@ The report is written to `scraper/shadow/artifacts/scrapling-shadow.json`. It is
 
 The committed observation baseline is `scraper/shadow/artifacts/pilot-baseline.json`. Scheduled runs must not overwrite that file in git. A per-run snippet may be written to `scraper/shadow/artifacts/observation-run.json` (Actions artifact only).
 
-## Observation workflow
+## Observation workflow (retired)
 
-An isolated GitHub Actions workflow, `.github/workflows/scrapling-shadow.yml` (`Scrapling Shadow Pilot`), runs the comparison daily at **07:00 HKT** (`cron: 0 23 * * *` UTC), after Daily CPD at 06:00 HKT, plus `workflow_dispatch`.
+The scheduled workflow `.github/workflows/scrapling-shadow.yml` has been **removed**. Do not reintroduce a scheduled or `workflow_dispatch` Actions job that installs Scrapling or uploads shadow artifacts.
 
-| Setting | Value |
-| --- | --- |
-| Permissions | `contents: read` only |
-| Concurrency group | `scrapling-shadow` (not Daily CPD's group) |
-| Commit / push | **No** |
-| Pages deploy | **No** |
-| Writes `events.json` / `source_health.json` | **No** (pre/post SHA256 assertion) |
-| Dependency install | `scraper/requirements.txt` + `scraper/shadow/requirements-shadow.txt` (parser-only Scrapling; not `scrapling[fetchers]`) |
-| Artifacts | `scrapling-shadow.json`, `observation-run.json`, and the committed baseline copy |
-
-Daily CPD (`.github/workflows/update.yml`) is **not** wired to this pilot. A failure of the shadow workflow cannot fail or cancel Daily CPD Update. Adaptive state is never auto-committed from a scheduled run.
-
-The observation period starts **2026-11-16** (first run `2026-11-16T09:13:50+08:00`). Collect every run, including failures and zero-result runs, via Actions artifacts. Do not migrate Scrapling into production during this pilot.
+The 14-day observation window was **2026-11-16** to **2026-11-30** (Asia/Hong_Kong); first run `2026-11-16T09:13:50+08:00`. The committed baseline `scraper/shadow/artifacts/pilot-baseline.json` and `observation-log.json` are retained as the historical record. Daily CPD (`.github/workflows/update.yml`) was never wired to this pilot and must stay unwired. Do not migrate Scrapling into production parsers.
 
 ## Adaptive matching
 
