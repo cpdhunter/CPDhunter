@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:53+08:00",
+ "updated": "2026-11-30T10:12+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -49,10 +49,10 @@
    "source": "CIC 建造業議會 Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "playwright+cic-list",
    "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 9,
+   "raw_candidates": 8,
    "rejects": {
     "date_range": 6
    }
@@ -159,12 +159,12 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 16,
+   "n": 15,
    "method": "hkgbc",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
-    "date_range": 24
+    "date_range": 25
    }
   },
   {
@@ -193,10 +193,8 @@
    "n": 3,
    "method": "hkicm",
    "page_title": "Learning / CPD - HKICM",
-   "raw_candidates": 4,
-   "rejects": {
-    "date_range": 1
-   }
+   "raw_candidates": 3,
+   "rejects": {}
   },
   {
    "source": "ICE Upcoming Events",
@@ -8819,7 +8817,10 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "LOW",
     "discoveryMethod": "page_no_candidate"
-   }
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "ab6eea0845e3f",
