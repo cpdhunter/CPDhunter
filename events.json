@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-30T11:27+08:00",
+ "updated": "2026-12-01T18:10+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 5,
    "method": "oshc-activity",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 5,
    "rejects": {}
   },
   {
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 8,
+   "n": 12,
    "method": "oshc-table",
    "page_title": "Seminars & Conferences",
-   "raw_candidates": 586,
+   "raw_candidates": 590,
    "rejects": {
     "date_range": 578
    }
@@ -69,11 +69,11 @@
   },
   {
    "source": "CIC CITAC Upcoming Events",
-   "status": "VERIFIED_EMPTY",
+   "status": "EMPTY_UNVERIFIED",
    "ok": false,
    "n": 0,
    "method": "cic-list",
-   "page_title": "CITAC - Upcoming Events Page Under Construction",
+   "page_title": "Construction Industry Council",
    "raw_candidates": 0,
    "rejects": {}
   },
@@ -103,12 +103,12 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 49,
+   "n": 51,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 51,
+   "raw_candidates": 54,
    "rejects": {
-    "social": 2
+    "social": 3
    }
   },
   {
@@ -147,24 +147,24 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 13,
+   "n": 14,
    "method": "generic",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 20,
    "rejects": {
-    "date_range": 7
+    "date_range": 6
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 15,
+   "n": 14,
    "method": "hkgbc",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
-    "date_range": 25
+    "date_range": 26
    }
   },
   {
@@ -228,7 +228,7 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "",
+   "page_title": "IET events and courses search",
    "raw_candidates": 0,
    "rejects": {}
   },
@@ -1927,8 +1927,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -3103,8 +3103,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -4708,8 +4708,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -6013,6 +6013,122 @@
     "confidence": "LOW",
     "discoveryMethod": "page_no_candidate"
    }
+  },
+  {
+   "id": "a540eefa18350",
+   "name": "Technical Seminar: Share on FinTech and Stablecoins",
+   "org": "Information Technology Division",
+   "date": "2026-12-03",
+   "time": "16:00-17:00",
+   "hrs": 1.0,
+   "hrs_est": true,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b0cf2c01f1d426669cf6590/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfbJ23TwDWfHATi3iiWzYAj2bJhSo7AbWHXpy6V_hAUQoPW3Q/viewform",
+    "formId": "1FAIpQLSfbJ23TwDWfHATi3iiWzYAj2bJhSo7AbWHXpy6V_hAUQoPW3Q",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.806750777",
+      "profileField": null,
+      "label": "Salutation 稱呼",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2092238618",
+      "profileField": null,
+      "label": "First Name 名字",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2118664475",
+      "profileField": null,
+      "label": "Last Name 姓氏",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1952649949",
+      "profileField": "hkieNumber",
+      "label": "Membership No. 會員編號",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.658970368",
+      "profileField": null,
+      "label": "Divisions 所屬分部",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.557477882",
+      "profileField": "phone",
+      "label": "Contact Number 聯絡電話",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1556369182",
+      "profileField": "email",
+      "label": "Email Address 電郵地址",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1349502696",
+      "profileField": "organisation",
+      "label": "Company / Organization 公司 / 機構",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1694698321",
+      "profileField": "position",
+      "label": "Position / Job Title 職稱",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.479301265",
+      "profileField": null,
+      "label": "CPD certificate required, if any?",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2109138769",
+      "profileField": null,
+      "label": "Important Note:",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Online ZOOM",
+   "modeText": "ONLINE",
+   "attendanceMode": "ONLINE",
+   "description": "Programme Highlights: FinTech and stablecoins are transforming the way value is exchanged in the digital economy. This session provides an accessible overview of stablecoins, the evolving regulatory landscape, and key considerations for engineers developing secure and compliant financial solutions. Participants will also explore how these technologies are creating new opportunities for businesses and enhancing digital experiences for consumers in Hong Kong and beyond. Speaker: Felix Tsu, Senior Vice President of HKT Felix looks after HKT’s Financial Services business. Previously, he was HKT Digital Ventures’ Chief Strategy Officer, overseeing strategic projects and value creation for its portfolio of digital businesses across Stablecoin JV, AI Solutions, E-commerce, FinTech, and Web3 solutions. Prior to joining HKT, he co-founded PICSO, a travel social media app targeting Gen Z travellers. Before venturing into the start-up scene, Felix spent time at RIB Software as their global head of construction SaaS. The company was ultimately acquired by Schneider Electric for 2 Billion Euros. Felix started his career at JP Morgan before taking the role of Head of APAC Strategy & Investment with Cognizant, a Nasdaq-listed digital services and consulting company. He holds a Master of Information & Data Science from the University of California, Berkeley, and a BBA from Schulich School of Business from Canada. Registration & Enquiries: The seminar is free of charge with a maximum of 150 participants . For registration, please complete the online enrollment form ( https://forms.gle/CAtawDXukxGgTfFp6 ). Successful applicants will be notified before the event. For enquiries, please contact hkie.itd.reg@gmail.com . Attendance certificate will be awarded after seminar through email.",
+   "venueSource": "event_detail",
+   "division": "Information Technology Division",
+   "mode": "ONLINE"
   },
   {
    "id": "abca57a6e638a",
@@ -7611,8 +7727,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -7755,6 +7871,120 @@
    "venueSource": "event_detail",
    "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "ab26231fe4a21",
+   "name": "香港工程導賞行系列（CV26-04) : 粉嶺龍躍頭村外一帶的創新工程",
+   "org": "Civil Division",
+   "date": "2026-12-12",
+   "time": "09:00-11:30",
+   "hrs": 2.5,
+   "hrs_est": true,
+   "type": "Technical",
+   "disc": [
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b0e750b1f1d426669d00dc7/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfKtfeEOQd_M5wfrb2n_5Voo-CjyUcmipvMPhLJaJZaxcjk3w/viewform",
+    "formId": "1FAIpQLSfKtfeEOQd_M5wfrb2n_5Voo-CjyUcmipvMPhLJaJZaxcjk3w",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.475895186",
+      "profileField": null,
+      "label": "Any personal data provided in this registration form will be used for the purposes directly related to the processing of your registration and carrying out activities related to this event. You are required to supply the data in order to register for this event. The personal data provided may be transferred to other parties for purposes relating to this event where necessary. The HKIE intends to use the personal data you provided for the purpose of sending you information on other HKIE’s activities. You may request access to or correction of your personal data by addressing your request to the Event Secretariat.",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.286562577",
+      "profileField": null,
+      "label": "Surname (e.g. CHAN)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1740601073",
+      "profileField": null,
+      "label": "Given Name (e.g. Tai Man)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1692202978",
+      "profileField": "chineseName",
+      "label": "Chinese Name (e.g. 陳大文)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1328525008",
+      "profileField": "phone",
+      "label": "Contact Number (e.g. 98765432)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.890168226",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.595469506",
+      "profileField": null,
+      "label": "Are you HKIE Member?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1934100774",
+      "profileField": "hkieNumber",
+      "label": "HKIE Membership No.  (e.g. MW0000000)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1352188363",
+      "profileField": null,
+      "label": "HKIE Division (e.g. Civil)",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1428781905",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1505210233",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "粉嶺龍躍頭交匯處一帶",
+   "description": "香港工程導賞行系列（CV26-04） 粉嶺龍躍頭村外一帶的創新工程：1. S960超高強度鋼建造行人天橋； 2. 無障礙通道升降塔的創新建造方法； 3. 河道的綠化維護水道 Registration Link: https://forms.gle/F92S5UPL3J2WB6AG6",
+   "venueSource": "event_detail",
+   "division": "Civil Division",
+   "civil_related": true
   },
   {
    "id": "a7f2a91625f59",
@@ -8816,8 +9046,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -9134,7 +9364,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSej7kpuPu00WzXKvcTDhaHY3nFD2brIoB9ZTe1Y8mDlx5LloQ/viewform",
     "formId": "1FAIpQLSej7kpuPu00WzXKvcTDhaHY3nFD2brIoB9ZTe1Y8mDlx5LloQ",
-    "status": "LOGIN_REQUIRED",
+    "status": "CLOSED",
     "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
@@ -9331,6 +9561,36 @@
    }
   },
   {
+   "id": "ac799488b0db0",
+   "name": "[Mental Health Workplace Charter] Healthcare Service Industry Safety and Health Committee Online Seminar on “Preventing Workplace Violence in Residential Care Homes”",
+   "org": "OSHC",
+   "date": "2026-12-21",
+   "time": "16:00-17:15",
+   "hrs": 1.0,
+   "hrs_est": true,
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activitiesE.aspx",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC 職安局 研討會",
+   "group": "OSHC",
+   "auto": true,
+   "venue": "Online Seminar",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "oshc_family_no_match"
+   }
+  },
+  {
    "id": "a3885400434a0",
    "name": "Integrated ASNT PT & MT NDT Level (1) ASNT Professional Course",
    "org": "HKIE",
@@ -9471,6 +9731,41 @@
    }
   },
   {
+   "id": "a3d96e0774b6e",
+   "name": "2-Day Job Shadowing Programme",
+   "org": "Building Services Division",
+   "date": "2027-01-04",
+   "time": "09:00-17:00",
+   "hrs": 8.0,
+   "hrs_est": true,
+   "type": "Technical",
+   "disc": [
+    "Building Services"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b0e2b711f1d426669cfe7ca/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "EMSD Headquarters 3 Kai Shing Street, Kowloon Bay, Kowloon, Hong Kong",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "2-Day Job Shadowing Programme at EMSD Degree students studying in Building Services Engineering, this one’s for you! Programme: - 4–5 January 2027 - EMSD Headquarters, 3 Kai Shing Street, Kowloon Bay - Application opens: 1 December 2026 - Deadline: 14 December 2026 First come, first served, so register early! To apply, you must complete both steps by scanning the QR code: - Become an EMYA member - Register for Job Shadowing You’ll get real site and office shadowing, insight into sustainability and innovative technology, cross-disciplinary project coordination, and a boost to your Scheme A training readiness. Enquiries: @hkiebsd / Jason Sit (On Whatsapp: 96816094)",
+   "venueSource": "event_detail",
+   "division": "Building Services Division",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
+  },
+  {
    "id": "a56cd290f0677",
    "name": "預防上肢勞損",
    "org": "Labour Dept",
@@ -9500,6 +9795,35 @@
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
     "discoveryMethod": "labour_oshsreg_listing_no_per_event_link"
+   }
+  },
+  {
+   "id": "a9bf93315bfa9",
+   "name": "Online Open Seminar on Lifting Operation Safety for Construction Industry",
+   "org": "OSHC",
+   "date": "2027-01-05",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
    }
   },
   {
@@ -9609,8 +9933,8 @@
    "name": "[MMNC SYEA] Certificate Course 2026/ 2027 – Project Management & Mechanical Infrastructure",
    "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
    "date": "2027-01-06",
-   "time": "18:30-20:00",
-   "hrs": 1.5,
+   "time": "19:00-21:30",
+   "hrs": 2.5,
    "hrs_est": true,
    "type": "GPM",
    "disc": [
@@ -9926,6 +10250,35 @@
    }
   },
   {
+   "id": "ad8d16b0912fa",
+   "name": "Online Open Seminar on Innovative Applications of Drones in OSH",
+   "org": "OSHC",
+   "date": "2027-01-12",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9956",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9956",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
    "id": "ab92e3de75c47",
    "name": "EIHK - Training Course on Energy Audit for Building Energy Efficiency (21st Intake) (12, 14, 19 & 21 Jan 2027)",
    "org": "HKGBC",
@@ -10060,6 +10413,34 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "LOW",
     "discoveryMethod": "hkgbc_no_detail_for_date"
+   }
+  },
+  {
+   "id": "ad093f2b8be4f",
+   "name": "Drainage Design in High Rise Buildings",
+   "org": "HKIS CPD",
+   "date": "2027-01-13",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6907",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_pdf,pos_text"
    }
   },
   {
@@ -10294,6 +10675,35 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "aa0bf258bc4a5",
+   "name": "Online Open Seminar on “Guidance Notes on Prevention of Carbon Monoxide Poisoning in Workplaces” and related OSH regulations",
+   "org": "OSHC",
+   "date": "2027-01-19",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9957",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9957",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
    "id": "a337dd90b7acb",
    "name": "2027 Semiconductor Asia AI Summit (SAAIS)",
    "org": "Other Organiser(s)",
@@ -10390,6 +10800,63 @@
    }
   },
   {
+   "id": "ad2d27e5b614e",
+   "name": "Online Open Seminar on Professional Ethics and Integrity of Safety Officers",
+   "org": "OSHC",
+   "date": "2027-01-26",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=8741",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=8741",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text"
+   }
+  },
+  {
+   "id": "a1f6c5e20e35e",
+   "name": "Visit to Christ The King Chapel (基督君王小堂)",
+   "org": "HKIS CPD",
+   "date": "2027-01-30",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6896",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "a8238b916ed80",
    "name": "CSXC - CapitaLand Sustainability X Challenge 5th Edition [Registration Deadline: 31 Jan 2027]",
    "org": "HKGBC",
@@ -10415,6 +10882,69 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "LOW",
     "discoveryMethod": "hkgbc_detail_no_reg"
+   }
+  },
+  {
+   "id": "aaa0148f364a4",
+   "name": "QSD PQSL Estimating Series 2027 (1) – Pre-Contract Estimates and Cost Plans",
+   "org": "HKIS CPD",
+   "date": "2027-02-19",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6906",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_pdf,pos_text"
+   }
+  },
+  {
+   "id": "a2d743d6ba068",
+   "name": "ICAC - Practising Ethics – An Effective Defence Against Corruption (CPD0201/2027)",
+   "org": "Continuing Professional Development Committee",
+   "date": "2027-02-23",
+   "time": "18:30-20:00",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b039dab1f1d426669cafe83/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Online (via Zoom)",
+   "modeText": "ONLINE",
+   "attendanceMode": "ONLINE",
+   "description": "OBJECTIVE : To enhance engineers’ awareness of the risks and consequences of corruption and malpractices in the workplace; To equip engineers with the necessary legal knowledge and practical skills to identify and handle ethical dilemmas as a defence against corruption and malpractices; and To complement the “Build on Integrity – E-learning Course on Professional Ethics and Corruption Prevention for Engineers in the Construction Industry” and provide an opportunity to clarify querie CONTENTS : The importance of professional ethics Common corruption risks and malpractices in the industry Prevention of Bribery Ordinance with illustrative cases Ethical decision making in handling ethical dilemmas Zero tolerance towards corruption ICAC’s services and resources LANGUAGE: Cantonese (medium of instruction) & English (presentation materials Registration Deadline: 16 February 2027 REMARKS : Course participants would be recommended to gain 2.5 CPD hours for (a) completion of the “Build on Integrity – E-learning Course on Professional Ethics and Corruption Prevention for Engineers in the Construction Industry” (recommended for 1 CPD hour) on https://psic.icac.org.hk/construction-elearning/engine.html before attending the seminar; and (b) attendance in this seminar (recommended for 1.5 CPD hours) Successful applicants will receive email confirmation on or before 17 February 2027. Please also check your junk / spam mailboxes for the confirmation email. E-attendance certificates will be sent to eligible participants via the registered email within four weeks after the event. The E-attendance certificates will NOT be issued for participants who join after 7:00pm or whose accumulated time of participation is less than 45 minutes. Disclaimer : All information and views expressed by speakers and in their conference materials do not reflect the official opinion and position of the HKIE. No responsibility is accepted by the HKIE or their publisher for such information and views includi",
+   "venueSource": "event_detail",
+   "division": "Continuing Professional Development Committee",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "HKIE_PORTAL",
+    "destination": "https://event.hkie.org.hk/events/share?id=6b039dab1f1d426669cafe83&companyCode=hkie",
+    "status": "LOGIN_REQUIRED",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_portal"
    }
   },
   {
