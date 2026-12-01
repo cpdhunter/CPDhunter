@@ -30,7 +30,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 14,
+  "consecutive_fail": 15,
   "last_success": "2026-11-18",
   "updated": "2026-12-01"
  },
@@ -67,7 +67,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 47,
+  "consecutive_fail": 48,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -78,7 +78,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 1,
+  "consecutive_fail": 2,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -125,8 +125,8 @@
    "would_select": "legacy",
    "material_benefit": false,
    "reason": "no_material_benefit",
-   "legacy_ms": 11.04,
-   "scrapling_ms": 56.61,
+   "legacy_ms": 6.22,
+   "scrapling_ms": 35.61,
    "adaptive_state_bytes": 0,
    "gates": {
     "A": "PASS",
@@ -172,7 +172,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 47,
+  "consecutive_fail": 48,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -183,7 +183,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 47,
+  "consecutive_fail": 48,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -220,7 +220,7 @@
   "last_error": "Playwright 失敗：Error",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 47,
+  "consecutive_fail": 48,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -231,7 +231,7 @@
   "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 21,
+  "consecutive_fail": 22,
   "last_success": "2026-11-15",
   "updated": "2026-12-01"
  },
@@ -242,7 +242,7 @@
   "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 21,
+  "consecutive_fail": 22,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -266,7 +266,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 2,
+  "consecutive_fail": 3,
   "last_success": null,
   "updated": "2026-12-01"
  },
@@ -277,7 +277,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 25,
+  "consecutive_fail": 26,
   "last_success": "2026-11-11",
   "updated": "2026-12-01"
  },
