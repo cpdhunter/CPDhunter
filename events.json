@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:43+08:00",
+ "updated": "2026-12-02T15:51+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -15,12 +15,12 @@
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 12,
+   "n": 11,
    "method": "oshc-table",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
-    "date_range": 578
+    "date_range": 579
    }
   },
   {
@@ -63,7 +63,7 @@
    "ok": false,
    "n": 0,
    "method": "cic-list",
-   "page_title": "Event Calendar | Events | BIM",
+   "page_title": "系統維護通知",
    "raw_candidates": 0,
    "rejects": {}
   },
@@ -93,20 +93,22 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 10,
+   "n": 7,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
-   "rejects": {}
+   "rejects": {
+    "date_range": 3
+   }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 51,
+   "n": 49,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 54,
+   "raw_candidates": 52,
    "rejects": {
     "social": 3
    }
@@ -147,24 +149,24 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 14,
+   "n": 15,
    "method": "generic",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 20,
    "rejects": {
-    "date_range": 6
+    "date_range": 5
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 14,
+   "n": 12,
    "method": "hkgbc",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
-    "date_range": 26
+    "date_range": 28
    }
   },
   {
@@ -214,10 +216,10 @@
    "source": "IStructE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "generic",
    "page_title": "Events - The Institution of Structural Engineers",
-   "raw_candidates": 5,
+   "raw_candidates": 4,
    "rejects": {
     "date_range": 1
    }
@@ -256,62 +258,6 @@
   }
  ],
  "events": [
-  {
-   "id": "aabfdebe195c8",
-   "name": "IET PRESTIGE LECTURE AWARD DINNER 2026 (PLAD 2026)",
-   "org": "IET Malaysia",
-   "date": "2026-10-31",
-   "time": "18:00-23:00",
-   "hrs": 5.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://localevents.theiet.org/network/hongkong",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "IET Hong Kong",
-   "group": "IET",
-   "auto": true,
-   "registration": {
-    "mechanism": "UNKNOWN",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "fetch_error:SSLError"
-   }
-  },
-  {
-   "id": "abc9d56d8bfe2",
-   "name": "IET PRESTIGE LECTURE AWARD DINNER 2026 (PLAD 2026)(For Public registration)",
-   "org": "IET Malaysia",
-   "date": "2026-10-31",
-   "time": "18:00-23:00",
-   "hrs": 5.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://localevents.theiet.org/network/hongkong",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "IET Hong Kong",
-   "group": "IET",
-   "auto": true,
-   "registration": {
-    "mechanism": "UNKNOWN",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "fetch_error:SSLError"
-   }
-  },
   {
    "id": "aa847036940ad",
    "name": "Esports- What is it and why should we care? (Online)",
@@ -5438,7 +5384,7 @@
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "http_404"
    }
   },
   {
@@ -6355,86 +6301,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfBI6AJE5mQJUEHOGsgOY6I-v8GLlUmBhCUJbTexthXao3wIA/viewform",
     "formId": "1FAIpQLSfBI6AJE5mQJUEHOGsgOY6I-v8GLlUmBhCUJbTexthXao3wIA",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.953454236",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.661071019",
-      "profileField": null,
-      "label": "First Name / Given Name (Alan, Billy, Tai Man etc)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1091755925",
-      "profileField": null,
-      "label": "Last Name / Family Name (Chan, Cheung etc)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1400918716",
-      "profileField": null,
-      "label": "Organization / Company / Institution",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.686463895",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1230013422",
-      "profileField": "phone",
-      "label": "Mobile Number / Contact Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.372692134",
-      "profileField": "email",
-      "label": "Email Address",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.796591695",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership No.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.931917774",
-      "profileField": null,
-      "label": "Please advise if you are member(s) of the following organisations / divisions",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2084971144",
-      "profileField": null,
-      "label": "Attendance is available in person or online.",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1425038414",
-      "profileField": null,
-      "label": "An attendance certificate will be issued after completion of the seminar.",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
@@ -6727,72 +6595,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSf02IkOdmq6BqayKnkk4bAdvaOu1h9EXgMFhmpT1qod9o9Tfg/viewform",
     "formId": "1FAIpQLSf02IkOdmq6BqayKnkk4bAdvaOu1h9EXgMFhmpT1qod9o9Tfg",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.809004896",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.966263185",
-      "profileField": null,
-      "label": "Last Name 姓氏",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.480284522",
-      "profileField": null,
-      "label": "First Name 名字",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1098562361",
-      "profileField": "hkieNumber",
-      "label": "Membership No. 會員編號",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1027331469",
-      "profileField": null,
-      "label": "Divisions 所屬分部",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1415237904",
-      "profileField": "phone",
-      "label": "Contact Number 聯絡電話 (optional, 選填)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1013308435",
-      "profileField": "email",
-      "label": "Email Address 電郵地址",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1815405325",
-      "profileField": null,
-      "label": "Preferred Attendance Mode",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1526807062",
-      "profileField": null,
-      "label": "",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
@@ -8769,6 +8573,41 @@
    }
   },
   {
+   "id": "a37fd3c724e4a",
+   "name": "The HKIE International Outstanding Paper Award for Young Engineers/Researchers 2026 Public Lecture",
+   "org": "The Hong Kong Institution of Engineers",
+   "date": "2026-12-17",
+   "time": "18:30-20:30",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b0fc3f41f1d426669d0af8d/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Sophie Room, The HKIE Headquarters 9/F Island Beverley, No 1 Great George Street, Causeway Bay, Hong Kong",
+   "modeText": "HYBRID",
+   "attendanceMode": "HYBRID",
+   "description": "Language: English Topics: “FloodVLM-ST: A Unified Spatiotemporal Vision-Language Framework for Real-Time Urban Flood Severity Assessment” by Dr Peter Kok Yiu WONG “Surgi-Diff: A Diffusion-Based Generative Framework for Postoperative Outcome Prediction and Surgical Planning in Adolescent Idiopathic Scoliosis” by Dr Nan MENG (represented by one of the co-authors Mr Zishen CHEN) “Pioneering Up-Scaling of Photoelectrochemical System for Low-Carbon Saline Sewage Treatment Coupled with Green Hydrogen Production” by Dr Cheuk Wai LUNG Registration: Please complete the online registration form form by Monday, 14 December 2026 to reserve your place. In-person places are limited and will be allocated on a first-come, first-served basis. If all in-person places are filled, registration for attendance via Zoom will be offered as an alternative. Enquiries: Please contact the Corporate Communications Section at 2895 4446 or email to hkietransactions@hkie.org.hk . Remarks: A Certificate of Attendance will be issued to participants who attend more than 50% of the lecture. The HKIE reserves the right to amend the lecture programme, reschedule or cancel the lecture.",
+   "venueSource": "event_detail",
+   "division": "The Hong Kong Institution of Engineers",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
+  },
+  {
    "id": "adf6ef9477e9b",
    "name": "From Site to Cost: Digital Site Intelligence and AI 5D BIM for Defensible Delivery",
    "org": "HKICM",
@@ -9752,7 +9591,7 @@
    "venue": "EMSD Headquarters 3 Kai Shing Street, Kowloon Bay, Kowloon, Hong Kong",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
-   "description": "2-Day Job Shadowing Programme at EMSD Degree students studying in Building Services Engineering, this one’s for you! Programme: - 4–5 January 2027 - EMSD Headquarters, 3 Kai Shing Street, Kowloon Bay - Application opens: 1 December 2026 - Deadline: 14 December 2026 First come, first served, so register early! To apply, you must complete both steps by scanning the QR code: - Become an EMYA member - Register for Job Shadowing You’ll get real site and office shadowing, insight into sustainability and innovative technology, cross-disciplinary project coordination, and a boost to your Scheme A training readiness. Enquiries: @hkiebsd / Jason Sit (On Whatsapp: 96816094)",
+   "description": "2-Day Job Shadowing Programme at EMSD - If you are degree students studying in Building Services Engineering… - If you want to explore how engineering knowledge applies in the workplace… - If you plan to enrol in scheme A training to become a professional Engineer… This 2-day job shadowing programme is the golden opportunity for you! The programme offers a 2-day job shadowing opportunity for degree students to work alongside engineers in the Electrical and Mechanical Services Department (EMSD). You will gain real site and office work exposure and experience the cross-disciplinary project coordination firsthand. After the programme, you will gain more insight into how engineering knowledge contributes to sustainability and innovative technology. Having this job shadowing experience on your CV is definitely a boost to your Scheme-A training readiness. - Programme: 4–5 January 2027 - Location: EMSD Headquarters, 3 Kai Shing Street, Kowloon Bay - Application opens: 1 December 2026 - Deadline: 14 December 2026 FIRST COME, FIRST SERVED, so register early! To apply, you must complete both steps by scanning the QR code: 1. Become an EMYA member 2. Register for Job Shadowing The activity is co-organised by the EMSD E&M Young Ambassador, the HKIE-Building Services Division and the Student Liaison Group of HKIE-BSD. Enquiries: @hkiebsd / Jason Sit (On Whatsapp: 96816094)",
    "venueSource": "event_detail",
    "division": "Building Services Division",
    "mode": "FACE_TO_FACE",
@@ -10106,6 +9945,34 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "LOW",
     "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
+  },
+  {
+   "id": "a828f61c2406c",
+   "name": "物業設施管理從保養開『齒』",
+   "org": "HKIS CPD",
+   "date": "2027-01-10",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6908",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_pdf,pos_text"
    }
   },
   {
