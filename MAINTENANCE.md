@@ -8,7 +8,8 @@
   - Priority: official API/feed → JSON-LD → source-specific BeautifulSoup parser → Playwright → generic.
   - Classification: deterministic keyword rules first; optional Cloudflare Workers AI only for low-confidence cases.
   - Playwright Chromium used for JS-rendered pages.
-- **Schedule**: Daily at 06:00 HKT (`cron: 0 22 * * *` UTC). Manual trigger available.
+- **Schedule**: Daily at 06:00 HKT (`cron: 0 22 * * *` UTC). Manual trigger available, with optional `force_refresh`.
+- **Freshness guard**: If the 06:00 run has not produced today's catalogue by 10:00 HKT, the `Daily CPD Freshness Guard` workflow (`cron: 0 2 * * *` UTC) dispatches Daily CPD once with `force_refresh=false`. A late original schedule then sees today's dataset and skips the scrape.
 - **Zero mandatory cost**: No paid APIs required. Cloudflare AI is optional within free tier.
 
 ## Source statuses
@@ -63,6 +64,17 @@ Requires network. Outputs `../events.json` and `../source_health.json`.
 
 ## Running the GitHub workflow
 Actions → **Daily CPD update** → **Run workflow**.
+
+Manual inputs:
+- `deploy_only` (default `false`): redeploy current `main` to GitHub Pages without scraping.
+- `force_refresh` (default `false`): scrape even if today's dataset is already fresh. Use this for parser-development validation. Leave it off for a normal recovery.
+
+## Daily freshness
+Freshness uses the **Asia/Hong_Kong calendar date**, not a rolling 24-hour age. The dataset is **FRESH** when `events.json.updated` shares today's Hong Kong date; otherwise it is **STALE**.
+
+At the start of a scheduled or normal manual Daily CPD run, the workflow reads the current `main` copy of `events.json` (not a stale triggering SHA). If today's dataset already exists and `force_refresh` is not set, it reports `DAILY_ALREADY_FRESH` and skips source scraping, Playwright, rewrites of `events.json` / `source_health.json`, and a further data commit. Pages deployment is skipped when the live and repo `events.json` hashes already match. If data is fresh but live Pages is stale, use **deploy-only** recovery; do not re-scrape.
+
+The 10:00 HKT Freshness Guard does not scrape itself. If the catalogue is stale and no Daily CPD scrape is already in progress or queued, it dispatches Daily CPD once with `force_refresh=false` and reports `DAILY_RECOVERY_TRIGGERED`. If a scrape is already running it reports `DAILY_IN_PROGRESS` and does not dispatch. A delayed 06:00 schedule that appears after recovery must skip because the dataset is already fresh.
 
 ## Source health
 `source_health.json` tracks per source:

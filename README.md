@@ -14,7 +14,7 @@ See [MAINTENANCE.md](MAINTENANCE.md) for architecture, source management, health
 
 - **Hosting:** public GitHub Pages (`index.html` calendar, list, My Progress, Settings).
 - **Repository / site visibility:** public.
-- **Daily update:** GitHub Actions workflow `Daily CPD update` at **06:00 HKT** (`cron: 0 22 * * *` UTC); manual run available.
+- **Daily update:** GitHub Actions workflow `Daily CPD update` at **06:00 HKT** (`cron: 0 22 * * *` UTC); manual run available (`force_refresh` optional). A 10:00 HKT Freshness Guard dispatches one normal recovery scrape if today's catalogue is still stale.
 - **Scraper:** `scraper/fetch.py` using `requests` + BeautifulSoup.
 - **Extraction order:** official API/feed → JSON-LD → source-specific parsers → Playwright Chromium fallback → generic extraction.
 - **Classification:** deterministic keyword rules first; optional Cloudflare Workers AI only for ambiguous / low-confidence cases.
@@ -72,7 +72,9 @@ Do not treat planned private-beta features in [PRIVATE_BETA.md](PRIVATE_BETA.md)
 | `source_health.json` | 來源健康狀態（連續失敗計數、診斷） |
 | `scraper/fetch.py` | 每日搵 CPD 嘅程式（requests/BeautifulSoup、source parsers、Playwright fallback、conservative dedup） |
 | `scraper/test_parsers.py` | Parser / classification / dedup regression tests |
-| `.github/workflows/update.yml` | 每日自動執行設定 |
+| `.github/workflows/update.yml` | 每日自動執行設定（含當日新鮮度檢查） |
+| `.github/workflows/daily-freshness-guard.yml` | 10:00 HKT 新鮮度守護（過時先觸發一次 Daily CPD） |
+| `scraper/daily_freshness.py` | 香港日曆日新鮮度規則（唔會改 `events.json`） |
 | `MAINTENANCE.md` | 維護指南 |
 | `PRIVATE_BETA.md` | 私人 beta **計劃**（Status: PLANNED / NOT DEPLOYED） |
 
