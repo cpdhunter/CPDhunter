@@ -12,7 +12,8 @@ from parsers.oshc_activity import (
     parse_oshc_activity_html,
     _extract_times,
 )
-from fetch import clean, dedup_events, TODAY
+from fetch import dedup_events
+from testing_support import REFERENCE_TODAY, clean
 
 FIX_DIR = os.path.join(os.path.dirname(__file__), "fixtures", "oshc_activity")
 SYN = os.path.join(FIX_DIR, "activitiesE_synthetic.html")
@@ -51,7 +52,7 @@ def test_upcoming_accepted():
 def test_past_rejected():
     raw = extract_oshc_activity(load_soup(SYN), BASE)
     # Parser may still emit past rows; clean() must reject them
-    past_raw = [e for e in raw if "Historical" in e["title"] or e["date"] < TODAY.isoformat()]
+    past_raw = [e for e in raw if "Historical" in e["title"] or e["date"] < REFERENCE_TODAY.isoformat()]
     assert past_raw, "fixture should include a past activity"
     rejects = {}
     for e in past_raw:

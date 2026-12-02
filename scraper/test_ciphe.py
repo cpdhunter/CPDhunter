@@ -6,7 +6,8 @@ import datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from bs4 import BeautifulSoup
 from parsers.ciphe import extract_ciphe
-from fetch import clean, dedup_events, TODAY
+from fetch import dedup_events
+from testing_support import REFERENCE_TODAY, clean
 
 FIX = os.path.join(os.path.dirname(__file__), "fixtures", "ciphe", "events_calendar.html")
 BASE = "https://ciphe.org.hk/Events_Calendar.html"
@@ -34,7 +35,7 @@ def test_past_rejected_by_clean():
     kept = [k for k in kept if k]
     # Any past events in fixture must not survive clean()
     for k in kept:
-        assert dt.date.fromisoformat(k["date"]) >= TODAY
+        assert dt.date.fromisoformat(k["date"]) >= REFERENCE_TODAY
     # Ensure date_range reject path works for an explicitly past raw event
     past = {
         "title": "Past CPD Seminar on Contract Law",

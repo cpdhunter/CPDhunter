@@ -10,6 +10,9 @@ for p in (ROOT, SCRAPER):
     if p not in sys.path:
         sys.path.insert(0, p)
 
+from testing_support import skip_if_no_scrapling  # noqa: E402
+skip_if_no_scrapling(module_level=True)
+
 from title_quality import CIC_EVENT_TYPE_LABELS  # noqa: E402
 
 from scraper.shadow.paths import CIC_URL, PRODUCTION_CIC, STATE_CIC  # noqa: E402

@@ -10,7 +10,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from fetch import KEEP_DAYS_AHEAD, clean, dedup_events, generic_extract
+from fetch import KEEP_DAYS_AHEAD, dedup_events, generic_extract
+from testing_support import clean
 from parsers.hkie_event_detail import enrich_hkie_events, parse_hkie_event_detail
 from parsers.hkie_eventlist import (
     MAX_WINDOWS,

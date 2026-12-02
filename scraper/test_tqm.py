@@ -7,7 +7,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from bs4 import BeautifulSoup
 
 from event_mode import attach_mode, infer_mode, mode_of
-from fetch import clean, parse_date, TODAY, KEEP_DAYS_AHEAD
+from fetch import parse_date, KEEP_DAYS_AHEAD
+from testing_support import clean
 from parsers.tqm import (
     extract_tqm,
     parse_tqm_course_detail,

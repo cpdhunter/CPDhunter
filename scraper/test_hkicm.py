@@ -6,7 +6,8 @@ import datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from bs4 import BeautifulSoup
 from parsers.hkicm import extract_hkicm
-from fetch import clean, dedup_events, TODAY
+from fetch import dedup_events
+from testing_support import REFERENCE_TODAY, clean
 
 FIX = os.path.join(os.path.dirname(__file__), "fixtures", "hkicm", "learning_cpd.html")
 NEWS = os.path.join(os.path.dirname(__file__), "fixtures", "hkicm", "news_and_dinner.html")
@@ -36,15 +37,15 @@ def test_past_rejected():
     kept = [clean(e, src, rejects) for e in raw]
     kept = [k for k in kept if k]
     for k in kept:
-        assert dt.date.fromisoformat(k["date"]) >= TODAY
+        assert dt.date.fromisoformat(k["date"]) >= REFERENCE_TODAY
     past = {
         "title": "Lessons Learnt from Recent Fire Incidents",
-        "date": "2026-11-06",
+        "date": "2026-10-15",
         "url": "https://hkicm.org.hk/event/cpd20261106s/",
         "organizer": "HKICM",
         "is_free": True,
     }
-    # 6 Nov 2026 is before TODAY (8 Nov 2026) → reject
+    # Explicitly before REFERENCE_TODAY (2026-11-01) → reject
     assert clean(past, src, rejects) is None
     print("past rejected OK")
 

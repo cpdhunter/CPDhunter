@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
+from testing_support import OptionalScraplingSkip  # noqa: E402
 from test_shadow_guard import (  # noqa: E402
     test_committed_baseline_and_log,
     test_observation_refuses_to_overwrite_baseline,
@@ -50,7 +51,11 @@ def main() -> int:
             fn()
 
     test_static_scan_no_production_writes()
-    test_runtime_does_not_touch_catalog()
+    try:
+        test_runtime_does_not_touch_catalog()
+    except OptionalScraplingSkip as exc:
+        print(f"SKIPPED test_runtime_does_not_touch_catalog: {exc}")
+        skipped += 1
     test_shadow_workflow_isolation()
     test_observation_refuses_to_overwrite_baseline()
     test_committed_baseline_and_log()

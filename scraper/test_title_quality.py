@@ -18,8 +18,8 @@ from title_quality import (
     title_quality_reason,
 )
 from event_mode import attach_mode, mode_of
+from testing_support import clean
 from fetch import (
-    clean,
     enrich_labour_talk_details,
     extract_cic,
     extract_hkgbc,

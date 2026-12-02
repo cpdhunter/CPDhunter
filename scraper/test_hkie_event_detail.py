@@ -7,7 +7,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from fetch import clean, dedup_events
+from fetch import dedup_events
+from testing_support import clean
 from parsers.hkie_event_detail import (
     apply_hkie_detail,
     disciplines_from_hkie_division,

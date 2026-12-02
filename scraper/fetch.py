@@ -983,7 +983,7 @@ def source_allows_paid(src):
         return True
     return "tqm.com.hk" in (src.get("url") or "").lower()
 
-def clean(e, src, rejects):
+def clean(e, src, rejects, today=None):
     try:
         title = clamp_title(strip_page_chrome((e.get("title") or "").strip()))
         # HKGBC badge prefixes may still arrive from older extract paths
@@ -1000,7 +1000,12 @@ def clean(e, src, rejects):
             rejects["bad_title"] = rejects.get("bad_title", 0) + 1
             return None
         d = dt.date.fromisoformat(e["date"])
-        if d < TODAY or d > TODAY + dt.timedelta(days=KEEP_DAYS_AHEAD):
+        # Optional today is a test/injection hook. Production callers omit it
+        # and keep using the real Asia/Hong_Kong calendar date.
+        as_of = TODAY if today is None else today
+        if isinstance(as_of, str):
+            as_of = dt.date.fromisoformat(as_of[:10])
+        if d < as_of or d > as_of + dt.timedelta(days=KEEP_DAYS_AHEAD):
             rejects["date_range"] = rejects.get("date_range", 0) + 1
             return None
         if e.get("is_free") is False and not source_allows_paid(src):

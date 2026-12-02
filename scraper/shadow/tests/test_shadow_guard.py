@@ -29,6 +29,7 @@ from scraper.shadow.safety import (  # noqa: E402
     shadow_source_mentions_forbidden_writes,
     snapshot_production,
 )
+from testing_support import skip_if_no_scrapling  # noqa: E402
 
 
 def test_static_scan_no_production_writes():
@@ -38,14 +39,11 @@ def test_static_scan_no_production_writes():
 
 
 def test_runtime_does_not_touch_catalog():
-    # Requires Scrapling; skip when the optional runtime is not installed.
-    try:
-        from scraper.shadow.build_fixtures import build_all
-        from scraper.shadow.scrapling_cic import parse_cic_html
-        from scraper.shadow.scrapling_shadow import run_pilot
-    except ImportError as exc:
-        print("test_runtime_does_not_touch_catalog SKIPPED (no Scrapling runtime):", exc)
-        return
+    # Requires Scrapling; explicit SKIP when the optional runtime is not installed.
+    skip_if_no_scrapling()
+    from scraper.shadow.build_fixtures import build_all
+    from scraper.shadow.scrapling_cic import parse_cic_html
+    from scraper.shadow.scrapling_shadow import run_pilot
     assert os.path.isfile(PRODUCTION_EVENTS)
     before = snapshot_production()
     build_all()

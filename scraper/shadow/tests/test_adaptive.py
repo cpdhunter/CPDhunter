@@ -16,6 +16,9 @@ for p in (ROOT, SCRAPER):
     if p not in sys.path:
         sys.path.insert(0, p)
 
+from testing_support import skip_if_no_scrapling  # noqa: E402
+skip_if_no_scrapling(module_level=True)
+
 from scraper.shadow.adaptive import (  # noqa: E402
     AUTO_MATCH_FAILED,
     AUTO_MATCH_FALSE_POSITIVE,

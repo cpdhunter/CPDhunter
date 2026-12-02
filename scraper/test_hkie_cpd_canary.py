@@ -19,7 +19,8 @@ for p in (str(ROOT), str(SCRAPER)):
 from bs4 import BeautifulSoup  # noqa: E402
 
 from event_mode import attach_mode  # noqa: E402
-from fetch import clean, dedup_events, extract_cic, extract_hkgbc, extract_hkie_cpd  # noqa: E402
+from fetch import dedup_events, extract_cic, extract_hkgbc, extract_hkie_cpd  # noqa: E402
+from testing_support import OptionalScraplingSkip, clean, skip_if_no_scrapling  # noqa: E402
 from hkie_cpd_canary import (  # noqa: E402
     CANARY_FAIL,
     CANARY_PASS_LEGACY,
@@ -40,12 +41,6 @@ from hkie_cpd_canary import (  # noqa: E402
 )
 from title_quality import is_date_only_title, is_good_title  # noqa: E402
 
-from scraper.shadow.adaptive import (  # noqa: E402
-    AUTO_MATCH_FAILED,
-    AUTO_MATCH_RECOVERED,
-    run_adaptive_case,
-)
-from scraper.shadow.build_fixtures import build_all  # noqa: E402
 from scraper.shadow.paths import (  # noqa: E402
     CSS_HKIE_CARD,
     HKIE_DECOY,
@@ -66,6 +61,11 @@ HKIE_SRC = {
 }
 
 FIXTURE_HTML = Path(PRODUCTION_HKIE).read_text(encoding="utf-8")
+
+
+def _require_scrapling():
+    """Explicit SKIP when the optional Scrapling runtime is not installed."""
+    skip_if_no_scrapling()
 
 
 def _soup(html: str) -> BeautifulSoup:
@@ -111,6 +111,7 @@ URL_B = "https://hkie.org.hk/cpd-courses/essentials-of-nec4-workshop/"
 # 1–2 fixture agreement
 # ---------------------------------------------------------------------------
 def test_01_legacy_and_scrapling_same_10_event_fixture():
+    _require_scrapling()
     soup = _soup(FIXTURE_HTML)
     td, state = _state()
     with td:
@@ -125,6 +126,7 @@ def test_01_legacy_and_scrapling_same_10_event_fixture():
 
 
 def test_02_exact_title_date_agreement():
+    _require_scrapling()
     soup = _soup(FIXTURE_HTML)
     td, state = _state()
     with td:
@@ -147,6 +149,9 @@ def test_02_exact_title_date_agreement():
 # 3–4 adaptive cases (reuse shadow drift/decoy fixtures)
 # ---------------------------------------------------------------------------
 def test_03_wrapper_drift_adaptive_recovery():
+    _require_scrapling()
+    from scraper.shadow.adaptive import AUTO_MATCH_RECOVERED, run_adaptive_case
+    from scraper.shadow.build_fixtures import build_all
     build_all()
     with tempfile.TemporaryDirectory() as td:
         result = run_adaptive_case(
@@ -168,6 +173,9 @@ def test_03_wrapper_drift_adaptive_recovery():
 
 
 def test_04_sidebar_lure_adaptive_failure():
+    _require_scrapling()
+    from scraper.shadow.adaptive import AUTO_MATCH_FAILED, run_adaptive_case
+    from scraper.shadow.build_fixtures import build_all
     build_all()
     with tempfile.TemporaryDirectory() as td:
         result = run_adaptive_case(
@@ -201,6 +209,7 @@ def test_04_sidebar_lure_adaptive_failure():
 # 5–7 parser + gate rejections
 # ---------------------------------------------------------------------------
 def test_05_date_only_title_rejected():
+    _require_scrapling()
     html = _page(
         _card("11 Dec 2026 (Fri)", "11 Dec 2026 (Fri)", "https://hkie.org.hk/cpd-courses/date-only/"),
         _card(COURSE_A, "9 Dec 2026 (Wed)", URL_A, "09:30 – 17:30"),
@@ -222,6 +231,7 @@ def test_05_date_only_title_rejected():
 
 
 def test_06_adjacent_card_title_date_mismatch_rejected():
+    _require_scrapling()
     html = _page(
         _card(COURSE_A, "9 Dec 2026 (Wed)", URL_A, "09:30 – 17:30"),
         _card(COURSE_B, "11 Dec 2026 (Fri)", URL_B, "09:00 – 17:00"),
@@ -251,6 +261,7 @@ def test_06_adjacent_card_title_date_mismatch_rejected():
 
 
 def test_07_generic_heading_rejected():
+    _require_scrapling()
     heading = """
     <div class="e-loop-item">
       <h2 class="elementor-heading-title">CPD Calendar</h2>
@@ -329,7 +340,7 @@ def test_12_scrapling_exception_uses_legacy():
     soup = _soup(FIXTURE_HTML)
     legacy = legacy_hkie_cpd_extract(soup, HKIE_URL)
     td, state = _state()
-    with td, mock.patch("hkie_cpd_canary.scrapling_hkie_cpd_extract", side_effect=RuntimeError("boom")):
+    with td, mock.patch("hkie_cpd_canary.ensure_scrapling", return_value=(True, None)), mock.patch("hkie_cpd_canary.scrapling_hkie_cpd_extract", side_effect=RuntimeError("boom")):
         raw, method = extract_hkie_cpd_with_canary(soup, HKIE_URL, html=FIXTURE_HTML, storage_file=state)
     assert method == "hkie-cpd"
     assert [e["title"] for e in raw] == [e["title"] for e in legacy]
@@ -341,6 +352,7 @@ def test_12_scrapling_exception_uses_legacy():
 
 
 def test_13_adaptive_state_unavailable_uses_legacy():
+    _require_scrapling()
     soup = _soup(FIXTURE_HTML)
     legacy = legacy_hkie_cpd_extract(soup, HKIE_URL)
     # A storage path whose parent cannot be created forces an extract error.
@@ -374,6 +386,7 @@ def test_13_adaptive_state_unavailable_uses_legacy():
 # 14–15 clean/dedup once, no A+B inflation
 # ---------------------------------------------------------------------------
 def test_14_selected_scrapling_enters_clean_dedup_only_once():
+    _require_scrapling()
     soup = _soup(FIXTURE_HTML)
     td, state = _state()
     with td:
@@ -402,6 +415,7 @@ def test_14_selected_scrapling_enters_clean_dedup_only_once():
 
 
 def test_15_no_ab_duplicate_inflation():
+    _require_scrapling()
     soup = _soup(FIXTURE_HTML)
     td, state = _state()
     with td:
@@ -420,6 +434,18 @@ def test_15_no_ab_duplicate_inflation():
     assert len(merged) == 20
     print("test_15_no_ab_duplicate_inflation OK")
 
+
+
+def _avoid_scrapling_install():
+    """If Scrapling is absent, fail ensure_scrapling quickly (no pip install)."""
+    try:
+        import scrapling  # noqa: F401
+        return mock.nullcontext()
+    except ImportError as exc:
+        return mock.patch(
+            "hkie_cpd_canary.ensure_scrapling",
+            return_value=(False, f"optional Scrapling not installed: {exc}"),
+        )
 
 # ---------------------------------------------------------------------------
 # 16–18 metadata + title quality
@@ -458,7 +484,7 @@ def test_17_mode_metadata_preserved():
 def test_18_title_quality_validator_still_passes():
     soup = _soup(FIXTURE_HTML)
     td, state = _state()
-    with td:
+    with td, _avoid_scrapling_install():
         raw, _ = extract_hkie_cpd_with_canary(soup, HKIE_URL, html=FIXTURE_HTML, storage_file=state)
     for e in raw:
         assert is_good_title(e["title"]), e
@@ -476,7 +502,7 @@ def test_19_source_health_remains_valid():
     reset_last_diagnostic()
     soup = _soup(FIXTURE_HTML)
     td, state = _state()
-    with td:
+    with td, _avoid_scrapling_install():
         extract_hkie_cpd_with_canary(soup, HKIE_URL, html=FIXTURE_HTML, storage_file=state)
     health = {
         SOURCE_LABEL_HKIE: {
@@ -586,10 +612,14 @@ def main() -> int:
         test_official_url_gate,
     ]
     failed = []
+    skipped = []
     for fn in tests:
         reset_last_diagnostic()
         try:
             fn()
+        except OptionalScraplingSkip as ex:
+            skipped.append(fn.__name__)
+            print(f"SKIPPED {fn.__name__}: {ex}")
         except Exception as ex:
             failed.append((fn.__name__, ex))
             print(f"FAIL {fn.__name__}: {type(ex).__name__}: {ex}", file=sys.stderr)
@@ -598,7 +628,10 @@ def main() -> int:
     if failed:
         print(f"{len(failed)} canary test(s) failed")
         return 1
-    print(f"All {len(tests)} HKIE CPD canary tests passed")
+    if skipped:
+        print(f"All runnable HKIE CPD canary tests passed ({len(skipped)} optional Scrapling SKIPs)")
+    else:
+        print(f"All {len(tests)} HKIE CPD canary tests passed")
     return 0
 
 

@@ -10,6 +10,9 @@ for p in (ROOT, SCRAPER):
     if p not in sys.path:
         sys.path.insert(0, p)
 
+from testing_support import skip_if_no_scrapling  # noqa: E402
+skip_if_no_scrapling(module_level=True)
+
 from title_quality import is_good_title  # noqa: E402
 
 from scraper.shadow.paths import (  # noqa: E402
