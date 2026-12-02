@@ -8,7 +8,7 @@ CPD Hunter - daily CPD collector v2.1
 - Cloudflare AI only for ambiguous classification
 - Playwright for JS/SSL cases
 """
-import json, os, re, sys, time, hashlib, datetime as dt
+import json, os, re, sys, time, hashlib, datetime as dt, copy
 from urllib.parse import urljoin, urlparse
 import urllib.robotparser
 
@@ -1480,8 +1480,320 @@ def _prefer_source(a, b):
         return s
     return a if score(a) >= score(b) else b
 
+# Field-level merge for records the existing detector has already confirmed
+# as duplicates. Detection thresholds and identity rules stay frozen.
+_MERGE_SOURCE_CAP = 8
+_MERGE_DIAG_CAP = 16
+_DIRECT_REG_MECH = frozenset({
+    "GOOGLE_FORMS", "MICROSOFT_FORMS", "EVENTBRITE", "ZOOM",
+    "OSHC_PORTAL", "OTHER_PUBLIC_FORM",
+})
+_MODE_RANK = {
+    "explicit_mode_field": 4,
+    "explicit_attendance_text": 3,
+    "explicit_online_text": 3,
+    "explicit_face_text": 3,
+    "physical_address_no_online": 2,
+    "legacy_online_true": 1,
+    "unknown": 0,
+}
+
+
+def _bounded_unique(items, cap):
+    out = []
+    for item in items:
+        if item in (None, "", []):
+            continue
+        if item not in out:
+            out.append(item)
+        if len(out) >= cap:
+            break
+    return out
+
+
+def _source_labels(event):
+    labels = []
+    for key in ("merged_sources", "sources"):
+        val = event.get(key)
+        if isinstance(val, list):
+            labels.extend(val)
+    if event.get("source"):
+        labels.append(event.get("source"))
+    return labels
+
+
+def _title_score(name):
+    from title_quality import title_quality_reason
+    text = (name or "").strip()
+    if not text:
+        return (0, 0)
+    if title_quality_reason(text):
+        return (0, len(text))
+    return (1, len(text))
+
+
+def _time_score(event):
+    time_s = (event.get("time") or "").strip()
+    if not time_s:
+        return 0
+    if re.match(r"^\d{2}:\d{2}-\d{2}:\d{2}$", time_s):
+        return 2
+    if re.match(r"^\d{2}:\d{2}$", time_s):
+        return 1
+    return 1 if time_s else 0
+
+
+def _venue_score(event):
+    venue = (event.get("venue") or "").strip()
+    if not venue:
+        return 0
+    src = (event.get("venueSource") or "").strip().lower()
+    low = venue.lower()
+    online_platform = any(tok in low for tok in ("zoom", "teams", "webinar", "webex", "google meet"))
+    if src == "event_detail":
+        return 4 if not online_platform else 3
+    if len(venue) >= 24 and not online_platform:
+        return 3
+    if online_platform:
+        return 2
+    return 1
+
+
+def _mode_evidence_rank(event):
+    """Rank mode evidence without treating a stamped inferred mode as official."""
+    try:
+        from event_mode import infer_mode
+    except Exception:
+        infer_mode = None
+    mode = (event.get("mode") or "UNKNOWN")
+    mode_text = " ".join(
+        str(event.get(k) or "") for k in ("modeText", "attendanceMode", "mode_text")
+    ).strip()
+    venue_src = (event.get("venueSource") or "").lower()
+    # Official labelled Mode/Format text is the strongest evidence.
+    if mode_text and mode not in (None, "", "UNKNOWN"):
+        return 4, mode
+    if mode_text:
+        if infer_mode:
+            probed = dict(event)
+            probed.pop("mode", None)
+            inferred = infer_mode(probed)
+            return _MODE_RANK.get(inferred.get("mode_evidence") or "unknown", 0), inferred.get("mode") or mode
+        return 3, mode
+    if mode not in (None, "", "UNKNOWN") and venue_src == "event_detail" and mode == "FACE_TO_FACE" and not mode_text:
+        return 2, mode
+    if mode not in (None, "", "UNKNOWN") and event.get("online") is True and mode == "ONLINE" and not mode_text:
+        return 1, mode
+    if mode not in (None, "", "UNKNOWN"):
+        # Bare stamped mode: treat as explicit field only when no weaker inference cues exist.
+        if venue_src == "event_detail":
+            return 2, mode
+        return 3, mode
+    if infer_mode:
+        inferred = infer_mode(event)
+        return _MODE_RANK.get(inferred.get("mode_evidence") or "unknown", 0), inferred.get("mode") or "UNKNOWN"
+    return 0, "UNKNOWN"
+
+
+def _hours_score(event):
+    hrs = event.get("hrs")
+    if hrs is None:
+        return 0
+    if event.get("hrs_est") is False:
+        return 2
+    if event.get("hrs_est") is True:
+        return 1
+    return 1
+
+
+def _reg_rank(event):
+    reg = event.get("registration") if isinstance(event.get("registration"), dict) else {}
+    if not reg:
+        return 0
+    dest = (reg.get("destination") or "")
+    mech = (reg.get("mechanism") or "")
+    status = (reg.get("status") or "").upper()
+    conf = (reg.get("confidence") or "").upper()
+    cls = (reg.get("sourceUrlClass") or "")
+    is_direct = cls == "DIRECT_REGISTRATION" or (
+        mech in _DIRECT_REG_MECH and isinstance(dest, str) and dest.startswith("http")
+    )
+    is_listing = cls in ("LISTING", "LISTING_URL", "EVENT_LISTING") or (
+        (not is_direct) and isinstance(dest, str) and dest.startswith("http")
+    )
+    is_portal = "PORTAL" in mech or "LOGIN" in mech or "MANUAL" in mech
+    if is_direct and status == "OPEN" and conf == "HIGH":
+        return 5
+    if is_direct and status == "OPEN":
+        return 4
+    if is_direct and conf == "HIGH":
+        return 3
+    if is_direct:
+        return 3
+    if is_portal:
+        return 2
+    if is_listing or dest:
+        return 1
+    return 0
+
+
+def _merge_disciplines(a, b):
+    discs = []
+    for ev in (a, b):
+        val = ev.get("disc") or ev.get("disciplines") or []
+        if isinstance(val, str):
+            val = [val]
+        for item in val:
+            if item and item not in discs:
+                discs.append(item)
+    strong = [d for d in discs if d != "General"]
+    return strong or discs or ["General"]
+
+
+def _take(out, other, field, merged_fields):
+    if field in other and other.get(field) not in (None, "", [], {}):
+        if out.get(field) != other.get(field):
+            out[field] = other[field]
+            if field not in merged_fields:
+                merged_fields.append(field)
+
+
+def merge_confirmed_duplicates(preferred, other):
+    """Build one canonical record from two already-confirmed duplicates.
+
+    `preferred` is the existing _prefer_source survivor. Complementary fields
+    from `other` are filled in by evidence strength. Dates that disagree are
+    not overwritten. Returns a new dict.
+    """
+    out = copy.deepcopy(preferred) if isinstance(preferred, dict) else {}
+    other = other if isinstance(other, dict) else {}
+    merged_fields = list(out.get("merged_fields") or [])
+    conflicts = list(out.get("merge_conflicts") or [])
+
+    # TITLE: clean official, then richer official, then survivor. Never concatenate.
+    p_score, p_len = _title_score(out.get("name"))
+    o_score, o_len = _title_score(other.get("name"))
+    if (o_score, o_len) > (p_score, p_len):
+        out["name"] = other.get("name")
+        if "name" not in merged_fields:
+            merged_fields.append("name")
+
+    # DATE: must already agree for identity. Never silently overwrite a conflict.
+    if other.get("date") and out.get("date") and other.get("date") != out.get("date"):
+        if "date" not in conflicts:
+            conflicts.append("date")
+    elif not out.get("date") and other.get("date"):
+        _take(out, other, "date", merged_fields)
+
+    # TIME: official start/end range > single official time > unknown
+    if _time_score(other) > _time_score(out):
+        out["time"] = other.get("time") or ""
+        if "time" not in merged_fields:
+            merged_fields.append("time")
+
+    # VENUE
+    if _venue_score(other) > _venue_score(out):
+        for key in ("venue", "venueSource", "location"):
+            if other.get(key) not in (None, ""):
+                out[key] = other[key]
+                if key not in merged_fields:
+                    merged_fields.append(key)
+
+    # MODE: stronger evidence wins; conflicting strong evidence is not guessed.
+    p_rank, p_mode = _mode_evidence_rank(out)
+    o_rank, o_mode = _mode_evidence_rank(other)
+    strong = 3
+    if o_rank >= strong and p_rank >= strong and o_mode not in (None, "", "UNKNOWN") and p_mode not in (None, "", "UNKNOWN") and o_mode != p_mode:
+        if "mode" not in conflicts:
+            conflicts.append("mode")
+    elif o_rank > p_rank and o_mode not in (None, "", "UNKNOWN"):
+        out["mode"] = o_mode
+        if "mode" not in merged_fields:
+            merged_fields.append("mode")
+        for key in ("modeText", "attendanceMode"):
+            if other.get(key) not in (None, ""):
+                out[key] = other[key]
+
+    # HOURS: official stated > estimated > unknown. Official 1h is not replaced by estimated 2h.
+    if _hours_score(other) > _hours_score(out):
+        out["hrs"] = other.get("hrs")
+        out["hrs_est"] = other.get("hrs_est")
+        if other.get("hrs_source") is not None:
+            out["hrs_source"] = other.get("hrs_source")
+        if "hrs" not in merged_fields:
+            merged_fields.append("hrs")
+    elif _hours_score(other) == _hours_score(out) == 2 and other.get("hrs") != out.get("hrs"):
+        if "hrs" not in conflicts:
+            conflicts.append("hrs")
+
+    # DISCIPLINES: union independently supported values; drop General when stronger exist.
+    merged_disc = _merge_disciplines(out, other)
+    if merged_disc != (out.get("disc") or []):
+        out["disc"] = merged_disc
+        if "disc" not in merged_fields:
+            merged_fields.append("disc")
+    if other.get("division") and not out.get("division"):
+        out["division"] = other["division"]
+        if "division" not in merged_fields:
+            merged_fields.append("division")
+    if other.get("civil_related") is True:
+        out["civil_related"] = True
+
+    # REGISTRATION: OPEN direct official > direct UNKNOWN status > portal > listing URL
+    if _reg_rank(other) > _reg_rank(out):
+        out["registration"] = copy.deepcopy(other.get("registration"))
+        if "registration" not in merged_fields:
+            merged_fields.append("registration")
+
+    # URL: prefer an event-specific official URL over a generic listing URL.
+    def _url_score(url):
+        u = (url or "").lower()
+        if not u.startswith("http"):
+            return 0
+        if "event-detail" in u or "/event/" in u or "/course/" in u or "activity" in u:
+            return 2
+        if u.endswith("/") or "events" in u or "list" in u:
+            return 1
+        return 1
+    if _url_score(other.get("url")) > _url_score(out.get("url")):
+        out["url"] = other.get("url")
+        if "url" not in merged_fields:
+            merged_fields.append("url")
+
+    # FREE: explicit paid is not overwritten by an unsupported free assumption.
+    # Explicit free is stronger than unknown.
+    p_free, o_free = out.get("free"), other.get("free")
+    if p_free is False or o_free is False:
+        if p_free is True and o_free is False:
+            if "free" not in conflicts:
+                conflicts.append("free")
+        if p_free is not False:
+            out["free"] = False
+            if "free" not in merged_fields:
+                merged_fields.append("free")
+    elif p_free is None and o_free is True:
+        out["free"] = True
+        if "free" not in merged_fields:
+            merged_fields.append("free")
+
+    sources = _bounded_unique(_source_labels(out) + _source_labels(other), _MERGE_SOURCE_CAP)
+    if sources:
+        out["sources"] = sources
+        out["merged_sources"] = sources
+    merged_fields = _bounded_unique(merged_fields, _MERGE_DIAG_CAP)
+    conflicts = _bounded_unique(conflicts, _MERGE_DIAG_CAP)
+    if merged_fields:
+        out["merged_fields"] = merged_fields
+    elif "merged_fields" in out:
+        out.pop("merged_fields", None)
+    if conflicts:
+        out["merge_conflicts"] = conflicts
+    elif "merge_conflicts" in out:
+        out.pop("merge_conflicts", None)
+    return out
+
+
 def dedup_events(events):
-    from difflib import SequenceMatcher
     out = []
     used = set()
     for i, e in enumerate(events):
@@ -1501,11 +1813,14 @@ def dedup_events(events):
                 continue
             if not _strong_signal(e, o):
                 continue
-            best = _prefer_source(best, o)
+            preferred = _prefer_source(best, o)
+            other = o if preferred is best else best
+            best = merge_confirmed_duplicates(preferred, other)
             used.add(j)
         out.append(best)
         used.add(i)
     return out
+
 
 
 def backfill_hrs_from_time(events):
