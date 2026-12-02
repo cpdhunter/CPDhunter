@@ -103,13 +103,18 @@ def test_workflow_architecture():
         assert "contents: read" in perm_text
 
     # 9. overlapping deploys serialize safely; scrape is not cancelled by deploy
+    # Data-update concurrency is on the scrape job only, so a Pages-only
+    # run cannot cancel or block a source scrape.
     assert re.search(
-        r"^concurrency:\n  group: cpd-update\n  cancel-in-progress: false",
-        text,
+        r"^    concurrency:\n      group: cpd-update\n      cancel-in-progress: false",
+        update,
         re.M,
     )
+    assert "group: cpd-update" not in build
+    assert "group: cpd-update" not in deploy
     assert "group: cpd-pages-deploy" in deploy
     assert "cancel-in-progress: false" in deploy
+    assert "cancel-in-progress: true" not in text
     assert "environment:" not in update
     assert "name: github-pages" in deploy
 

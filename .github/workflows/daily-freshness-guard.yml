@@ -1,0 +1,72 @@
+# Daily CPD Freshness Guard
+# Does NOT scrape, does NOT write events.json or source_health.json,
+# and does NOT deploy GitHub Pages. If today's catalogue is stale and no
+# Daily CPD scrape is already running, it dispatches Daily CPD update once
+# with force_refresh=false.
+name: Daily CPD Freshness Guard
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # 每日香港時間朝早 10:00
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+# Independent of the scrape lock. This workflow must never cancel or be
+# grouped with a source-scrape execution.
+concurrency:
+  group: cpd-freshness-guard
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    name: Check freshness and recover if stale
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Inspect catalogue and Daily CPD runs
+        id: guard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 scraper/daily_freshness.py guard \
+            --events events.json \
+            --repo "${GITHUB_REPOSITORY}" \
+            --ref main \
+            --live-url "https://cpdhunter.github.io/CPDhunter/events.json"
+
+      - name: Summarize freshness decision
+        if: always()
+        env:
+          STATUS: ${{ steps.guard.outputs.status }}
+          HKT_NOW: ${{ steps.guard.outputs.hong_kong_now }}
+          HKT_DATE: ${{ steps.guard.outputs.hong_kong_date }}
+          UPDATED: ${{ steps.guard.outputs.updated }}
+          FRESH: ${{ steps.guard.outputs.fresh }}
+          DAILY_TODAY: ${{ steps.guard.outputs.daily_run_today }}
+          ACTIVE: ${{ steps.guard.outputs.scrape_active }}
+          DISPATCHED: ${{ steps.guard.outputs.recovery_dispatched }}
+          PAGES_MATCH: ${{ steps.guard.outputs.pages_match }}
+          REASON: ${{ steps.guard.outputs.reason }}
+        run: |
+          {
+            echo "## Daily CPD Freshness Guard: ${STATUS}"
+            echo
+            echo "- Hong Kong current time: \`${HKT_NOW}\` (Asia/Hong_Kong)"
+            echo "- Hong Kong current date: \`${HKT_DATE}\`"
+            echo "- events.json updated timestamp: \`${UPDATED}\`"
+            echo "- dataset fresh: ${FRESH}"
+            echo "- Daily run today found: ${DAILY_TODAY}"
+            echo "- Daily run currently active: ${ACTIVE}"
+            echo "- recovery dispatched: ${DISPATCHED}"
+            echo "- Pages live/repo SHA match: ${PAGES_MATCH}"
+            echo "- reason: ${REASON}"
+          } | tee -a "$GITHUB_STEP_SUMMARY"

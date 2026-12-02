@@ -9,6 +9,10 @@ on:
         description: "Redeploy current main to GitHub Pages without scraping"
         type: boolean
         default: false
+      force_refresh:
+        description: "Scrape even if today's dataset is already fresh (parser-development validation)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -21,27 +25,51 @@ permissions:
   id-token: write
   issues: write
 
-# Serialize data-producing runs. Never cancel a scrape after it may have
-# committed valid new data merely because another Pages deploy is running.
-concurrency:
-  group: cpd-update
-  cancel-in-progress: false
-
 jobs:
   update:
     name: Scrape and commit
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.deploy_only != 'true')
     runs-on: ubuntu-latest
+    # Serialize source scrapes only. Never cancel a scrape that may already
+    # have fetched sources. Pages deploys use cpd-pages-deploy instead.
+    concurrency:
+      group: cpd-update
+      cancel-in-progress: false
     outputs:
       commit_sha: ${{ steps.sha.outputs.commit_sha }}
+      skip_pages: ${{ steps.freshness.outputs.should_skip_pages }}
+      freshness_status: ${{ steps.report.outputs.status }}
     steps:
+      # Always read the current main catalogue. A delayed schedule event may
+      # still carry an older github.sha from earlier in the day.
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Statuses reported by scraper/daily_freshness.py:
+      # DAILY_UPDATED, DAILY_ALREADY_FRESH, DATA_FRESH_PAGES_STALE, DAILY_FAILED
+      - name: Check daily freshness
+        id: freshness
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE_REFRESH: ${{ github.event.inputs.force_refresh }}
+          DEPLOY_ONLY: ${{ github.event.inputs.deploy_only }}
+        run: |
+          python3 scraper/daily_freshness.py check \
+            --events events.json \
+            --event-name "${EVENT_NAME}" \
+            --force-refresh "${FORCE_REFRESH:-false}" \
+            --deploy-only "${DEPLOY_ONLY:-false}" \
+            --live-url "https://cpdhunter.github.io/CPDhunter/events.json" \
+            --github-output
 
       - uses: actions/setup-python@v5
+        if: steps.freshness.outputs.should_scrape == 'YES'
         with:
           python-version: "3.12"
 
       - name: Scrape CPD events
+        if: steps.freshness.outputs.should_scrape == 'YES'
         run: |
           pip install -r scraper/requirements.txt
           python -m playwright install chromium --with-deps
@@ -53,6 +81,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
 
       - name: Commit events.json
+        if: steps.freshness.outputs.should_scrape == 'YES'
         run: |
           git config user.name "cpd-hunter-bot"
           git config user.email "cpd-hunter-bot@users.noreply.github.com"
@@ -63,12 +92,34 @@ jobs:
         id: sha
         run: echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      - name: Report daily status
+        id: report
+        if: always()
+        env:
+          UPDATED: ${{ steps.freshness.outputs.updated }}
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE_REFRESH: ${{ steps.freshness.outputs.force_refresh }}
+          SHOULD_SCRAPE: ${{ steps.freshness.outputs.should_scrape }}
+          FRESHNESS_STATUS: ${{ steps.freshness.outputs.status }}
+          PAGES_MATCH: ${{ steps.freshness.outputs.pages_match }}
+          JOB_RESULT: ${{ job.status }}
+        run: |
+          python3 scraper/daily_freshness.py report-update \
+            --updated "${UPDATED}" \
+            --event-name "${EVENT_NAME}" \
+            --force-refresh "${FORCE_REFRESH:-false}" \
+            --should-scrape "${SHOULD_SCRAPE}" \
+            --freshness-status "${FRESHNESS_STATUS}" \
+            --pages-match "${PAGES_MATCH}" \
+            --job-result "${JOB_RESULT}"
+
   pages-build:
     name: Build Pages artifact
     needs: update
     # Run when scrape succeeded, or when scrape was skipped (push / deploy-only).
     # Do not run a deploy-only path of a cancelled or failed scrape job.
-    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    # Skip Pages when today's data is already fresh and live/repo hashes match.
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped') && needs.update.outputs.skip_pages != 'YES'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
