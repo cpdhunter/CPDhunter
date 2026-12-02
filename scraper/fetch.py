@@ -249,20 +249,89 @@ def hours_from_range(start, end):
     return None
 
 
+# Official CPD hours must be a single realistic figure for one event.
+_OFFICIAL_HRS_MAX = 24
+
+def _valid_official_hours(value):
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return None
+    if v != v:  # NaN
+        return None
+    # Reject malformed values such as 2.0 from "2.2.2" by requiring a clean number.
+    if not (0 < v <= _OFFICIAL_HRS_MAX):
+        return None
+    # Keep half-hour granularity already used by duration estimates.
+    if abs(v * 2 - round(v * 2)) > 1e-9:
+        # Allow 1/4 hours only when explicitly stated as a clean decimal (1.25).
+        if abs(v * 4 - round(v * 4)) > 1e-9:
+            return None
+    return v if v == int(v) else v
+
+
+_OFFICIAL_CPD_PATTERNS = (
+    re.compile(r"(?i)(?:持續專業進修時數|持續專業進修)\s*[:：]?\s*(\d+(?:\.\d+)?)\s*小時?"),
+    re.compile(r"(?i)(\d+(?:\.\d+)?)\s*CPD\s*(?:hours?|points?|credits?|小時)"),
+    re.compile(r"(?i)CPD\s*(?:hour|hours?|points?|credits?)\s*[:：]?\s*(\d+(?:\.\d+)?)"),
+    re.compile(r"(?i)CPD\s*[:：]\s*(\d+(?:\.\d+)?)\s*(?:hours?|小時)?"),
+    re.compile(r"(?i)(\d+(?:\.\d+)?)\s*hours?\s+attendance\s+CPD\s+certificate"),
+    re.compile(r"(?i)CPD\s+attendance\s+certificate\s*\(\s*(\d+(?:\.\d+)?)\s*[- ]?hours?\s*credit"),
+    re.compile(r"(?i)CPD\s+attendance\s+certificate\s*\(\s*(\d+(?:\.\d+)?)\s*[- ]?hour\s*credit"),
+    re.compile(r"(?i)(\d+(?:\.\d+)?)\s*小時(?:的)?(?:持續專業進修|CPD)"),
+)
+
+
+def extract_official_cpd_hours(text):
+    """Extract organiser-stated CPD hours from a longer official text.
+
+    Requires an explicit CPD / 持續專業進修 / CPD-certificate context.
+    Event duration alone is never treated as confirmed CPD hours.
+    """
+    if not text:
+        return None
+    blob = re.sub(r"\s+", " ", str(text)).strip()
+    if not blob:
+        return None
+    # Malformed numbers like 2.2.2 must not be parsed as 2.2
+    if re.search(r"\d+\.\d+\.\d+", blob):
+        # Still allow a later well-formed figure; skip the malformed token only.
+        blob = re.sub(r"\d+(?:\.\d+){2,}", " ", blob)
+    for pat in _OFFICIAL_CPD_PATTERNS:
+        for m in pat.finditer(blob):
+            start = m.start(1)
+            # Reject signed/malformed prefixes such as "-2 CPD hours" or "2.2.2".
+            if start > 0 and blob[start - 1] in "-.":
+                continue
+            v = _valid_official_hours(m.group(1))
+            if v is not None:
+                return int(v) if float(v) == int(v) else v
+    return None
+
+
 def stated_cpd_hours(text):
-    """Organiser-stated duration like 'any 3 hours' or a clear 'N hours' line."""
+    """Organiser-stated duration like 'any 3 hours' or a clear 'N hours' line.
+
+    Whole-line matches keep the historical HKIE CPD-card behaviour.
+    Longer text is accepted only when it explicitly states CPD hours.
+    """
     if not text:
         return None
     t = re.sub(r"\s+", " ", str(text)).strip()
     m = re.match(r"(?i)^any\s+(\d+(?:\.\d+)?)\s*hours?$", t)
     if m:
-        v = float(m.group(1))
-        return v if 0 < v < 50 else None
+        return _valid_official_hours(m.group(1)) if _valid_official_hours(m.group(1)) is not None else (float(m.group(1)) if 0 < float(m.group(1)) < 50 else None)
     m = re.match(r"(?i)^(\d+(?:\.\d+)?)\s*hours?$", t)
     if m:
-        v = float(m.group(1))
-        return v if 0 < v < 50 else None
-    return None
+        v = _valid_official_hours(m.group(1))
+        if v is not None:
+            return v
+        try:
+            raw = float(m.group(1))
+        except ValueError:
+            return None
+        return raw if 0 < raw < 50 else None
+    return extract_official_cpd_hours(t)
 
 
 def extract_oshc(soup, base):
@@ -1029,6 +1098,7 @@ def clean(e, src, rejects, today=None):
         hrs = e.get("cpd_hours")
         hrs = hrs if isinstance(hrs, (int, float)) and 0 < hrs < 50 else None
         est = False
+        hrs_source = "organiser" if hrs is not None else "not_stated"
         s_hkt, e_hkt = e.get("start_time"), e.get("end_time")
         # If start/end missing, try raw time-ish fields (organiser listing text)
         if not (s_hkt and e_hkt):
@@ -1038,17 +1108,26 @@ def clean(e, src, rejects, today=None):
                     s_hkt, e_hkt = tr
                     break
         if hrs is None:
-            for raw in (e.get("time"), e.get("time_raw"), e.get("duration"), e.get("hours_text")):
-                sh = stated_cpd_hours(raw) if raw else None
+            # Official CPD wording in short fields or the official description.
+            # Duration-only phrases are not treated as confirmed CPD hours.
+            for raw in (e.get("hours_text"), e.get("duration"), e.get("time"), e.get("time_raw"), e.get("description")):
+                sh = extract_official_cpd_hours(raw) if raw else None
+                if sh is None and raw:
+                    # Whole-line historical matches ("any 3 hours") stay official.
+                    compact = re.sub(r"\s+", " ", str(raw)).strip()
+                    if re.match(r"(?i)^(any\s+)?\d+(?:\.\d+)?\s*hours?$", compact):
+                        sh = stated_cpd_hours(compact)
                 if sh is not None:
                     hrs = sh
                     est = False
+                    hrs_source = "organiser"
                     break
         if hrs is None and s_hkt and e_hkt:
             h = hours_from_range(s_hkt, e_hkt)
             if h is not None:
                 hrs = h
                 est = True
+                hrs_source = "duration"
         out = {
             "id": "a" + hashlib.sha1((re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", title.lower()) + "|" + e["date"]).encode()).hexdigest()[:12],
             "name": clamp_title(title),
@@ -1057,6 +1136,7 @@ def clean(e, src, rejects, today=None):
             "time": f"{s_hkt}-{e_hkt}" if s_hkt and e_hkt else (s_hkt or ""),
             "hrs": hrs,
             "hrs_est": est,
+            "hrs_source": hrs_source,
             "type": typ,
             "disc": discs,
             "url": url,
@@ -1835,6 +1915,7 @@ def backfill_hrs_from_time(events):
         if h is not None:
             e["hrs"] = h
             e["hrs_est"] = True
+            e["hrs_source"] = "duration"
     return events
 
 def main():

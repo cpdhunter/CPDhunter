@@ -67,8 +67,8 @@ a{color:var(--p)}
 .dots i{width:7px;height:7px;border-radius:50%;background:var(--c)}
 .daylist{margin-top:12px}
 .item{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:8px;padding:10px 12px;margin-bottom:8px;border-left:4px solid var(--c);box-shadow:0 1px 2px #0001;cursor:pointer}
-.item .hrs{min-width:52px;text-align:center;font-weight:700;color:var(--c);font-size:1rem}
-.item .hrs small{display:block;font-weight:400;font-size:.7rem;color:var(--mut)}
+.item .hrs{min-width:72px;text-align:center;font-weight:700;color:var(--c);font-size:.95rem;line-height:1.15}
+.item .hrs small{display:block;font-weight:400;font-size:.68rem;color:var(--mut);white-space:normal}
 .item .nm{font-size:.95rem}
 .datehd{font-size:.85rem;font-weight:600;color:#455a64;margin:14px 0 6px}
 @media (max-width:640px){
@@ -358,6 +358,20 @@ function effectiveHrs(e){
   return null;
 }
 const hrsTxt=e=>{const h=effectiveHrs(e);return h?(h.est?"~":"")+h.hrs+"h":"–";};
+function hrsCardParts(e){
+  const h=effectiveHrs(e);
+  if(!h)return{kind:"unknown",main:"CPD 時數未註明",sub:""};
+  if(h.est)return{kind:"estimated",main:"~"+h.hrs+" CPD 小時",sub:"按活動時長估算"};
+  return{kind:"official",main:h.hrs+" CPD 小時",sub:"主辦方列明"};
+}
+function hrsCardHtml(e){
+  const p=hrsCardParts(e);
+  return p.main+(p.sub?`<small>${p.sub}</small>`:"");
+}
+function hrsTagText(e){
+  const p=hrsCardParts(e);
+  return p.sub?p.main+" · "+p.sub:p.main;
+}
 function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(t._t);t._t=setTimeout(()=>t.style.display="none",2200)}
 
 let DATA={events:[],status:[]},selCat="",curY=+today.slice(0,4),curM=+today.slice(5,7)-1,selDay=null;
@@ -536,7 +550,7 @@ function renderQuickChips(){
 function ds(y,m,d){return new Date(Date.UTC(y,m,d)).toISOString().slice(0,10)}
 function moveMonth(n){curM+=n;if(curM<0){curM=11;curY--}if(curM>11){curM=0;curY++}selDay=null;render()}
 function goToday(){curY=+today.slice(0,4);curM=+today.slice(5,7)-1;selDay=null;render()}
-function evChip(e){const ml=eventModeLabel(e);return `<div class="ev ${kc(e.cat)} ${e.date<today?"past":""}" onclick="event.stopPropagation();showEv('${e.id}')" title="${esc(e.name)}｜${hrsTxt(e)}｜${esc(ml)}"><div class="n"><span class="h">${hrsTxt(e)}</span>${esc(e.name)}</div><div class="mode-lab">${esc(ml)}</div></div>`}
+function evChip(e){const ml=eventModeLabel(e);const hp=hrsCardParts(e);return `<div class="ev ${kc(e.cat)} ${e.date<today?"past":""}" onclick="event.stopPropagation();showEv('${e.id}')" title="${esc(e.name)}｜${esc(hrsTagText(e))}｜${esc(ml)}"><div class="n"><span class="h">${hrsTxt(e)}</span>${esc(e.name)}</div><div class="mode-lab">${esc(ml)}</div></div>`}
 function renderCal(){
   const list=byCat(filtered()),map={};
   list.forEach(e=>(map[e.date]=map[e.date]||[]).push(e));
@@ -559,7 +573,7 @@ function renderCal(){
   $("dayList").innerHTML=`<div class="datehd">${title}</div>`+(show.length?groupList(show,!one):'<div class="meta">冇活動</div>');
 }
 function pickDay(d){selDay=selDay===d?null:d;renderCal()}
-function item(e){const _h=effectiveHrs(e);const ml=eventModeLabel(e);return `<div class="item ${kc(e.cat)}" onclick="showEv('${e.id}')"><div class="hrs">${_h?(_h.est?"~":"")+_h.hrs:"–"}<small>CPD 小時</small></div><div><div class="nm clamp" title="${esc(e.name)}">${esc(e.name)}</div><span class="tag cat">${e.cat}</span><span class="tag mode-lab">${esc(ml)}</span></div></div>`}
+function item(e){const hp=hrsCardParts(e);const ml=eventModeLabel(e);return `<div class="item ${kc(e.cat)}" onclick="showEv('${e.id}')"><div class="hrs">${esc(hp.main)}${hp.sub?`<small>${esc(hp.sub)}</small>`:""}</div><div><div class="nm clamp" title="${esc(e.name)}">${esc(e.name)}</div><span class="tag cat">${e.cat}</span><span class="tag mode-lab">${esc(ml)}</span></div></div>`}
 function groupList(list,withDate){
   if(!withDate)return list.map(item).join("");
   let h="",last="";
@@ -606,7 +620,7 @@ function showEv(id){
     <h3 class="clamp" style="margin-top:8px" title="${esc(e.name)}">${esc(e.name)}</h3>
     <div class="meta">${esc(e.org)}</div>
     <div class="meta">📅 ${e.date} ${esc(e.time||"")}${e.time?" (HKT)":""}</div>
-    <div class="meta">⏱ CPD：${(()=>{const h=effectiveHrs(e);return h?h.hrs+" 小時"+(h.est?"（按活動時長估算，未經主辦方確認）":""):"未註明"})()}</div>
+    <div class="meta">⏱ CPD：${(()=>{const h=effectiveHrs(e);if(!h)return"時數未註明";return h.est?h.hrs+" 小時（按活動時長估算，未經主辦方確認）":h.hrs+" 小時（主辦方列明）"})()}</div>
     <div><span class="tag">${e.region==="HK"?"香港":"海外"}</span>${e.free===true?'<span class="tag" style="background:#e8f5e9;color:#2e7d32">免費</span>':'<span class="tag" style="background:#fff3e0;color:#e65100">收費未註明</span>'}</div>
     <div class="meta" id="evModeDetail">活動形式：${esc(md.zh)}（${esc(md.en)}）${md.extra?" "+esc(md.extra):""}</div>
     <a class="btn" href="${esc(e.url)}" target="_blank" rel="noopener">主辦方網頁 ↗</a>
@@ -849,7 +863,7 @@ function fillRegPrep(e){
     ["活動 / Event",e.name],
     ["主辦 / Organiser",e.org||""],
     ["日期時間 / Date & time",e.date+(e.time?" "+e.time+" (HKT)":"")],
-    ["CPD 時數 / Hours",(()=>{const h=effectiveHrs(e);return h?String(h.hrs)+(h.est?"（估算）":""):"未註明"})()],
+    ["CPD 時數 / Hours",(()=>{const h=effectiveHrs(e);if(!h)return"CPD 時數未註明";return h.est?"~"+h.hrs+" CPD 小時（按活動時長估算）":h.hrs+" CPD 小時（主辦方列明）"})()],
     ["官方報名網址 / Official URL",e.url||""]
   ];
   rows.forEach(([lab,val])=>{
@@ -1017,7 +1031,7 @@ function myEventCard(e,regLabel){
     <div class="meta">${e.date} ${esc(e.time||"")}${e.time?" (HKT)":""} · ${esc(e.org||"")}</div>
     <div><span class="tag cat ${kc(e.cat)}">${esc(e.cat)}</span>
       <span class="tag mode-lab">${esc(eventModeLabel(e))}</span>
-      <span class="tag">${(()=>{const h=effectiveHrs(e);return h?(h.est?"~":"")+h.hrs+"h":"時數未註明"})()}</span>
+      <span class="tag">${esc(hrsTagText(e))}</span>
       <span class="regbadge ${regLabel.cls}">${esc(regLabel.text)}</span>${isRegistrationClosed(e)?`<span class="regbadge cancelled">${esc((typeof CPDCatalogue!=="undefined"&&CPDCatalogue.registrationNowClosedLabel&&CPDCatalogue.registrationNowClosedLabel(e,rstate))||"Registration now closed")}</span>`:""}</div>
     ${showCal?`<button class="${calCls}" type="button" onclick="event.stopPropagation();addToCalendar('${esc(e.id)}')">加入行事曆</button>`:""}
     ${attendHtml}
@@ -1172,7 +1186,7 @@ function renderReco(){
     card.appendChild(meta);
     const tags=document.createElement("div");
     const cat=document.createElement("span");cat.className="tag cat "+kc(s.cat);cat.textContent=s.cat+" "+(CAT_NAME[s.cat]||"");tags.appendChild(cat);
-    {const _h=effectiveHrs(e);if(_h){const t=document.createElement("span");t.className="tag";t.textContent=(_h.est?"~":"")+_h.hrs+"h"+(_h.est?" 估算":" 官方");tags.appendChild(t)}}
+    {const t=document.createElement("span");t.className="tag";t.textContent=hrsTagText(e);tags.appendChild(t)}
     if(e.free===true){const t=document.createElement("span");t.className="tag";t.style.background="#e8f5e9";t.style.color="#2e7d32";t.textContent="免費";tags.appendChild(t)}
     else{const t=document.createElement("span");t.className="tag";t.style.background="#fff3e0";t.style.color="#e65100";t.textContent="收費未註明";tags.appendChild(t)}
     {const t=document.createElement("span");t.className="tag mode-lab";t.textContent=eventModeLabel(e);tags.appendChild(t)}
@@ -1194,9 +1208,9 @@ function renderReco(){
     else if(s.discMatch==="related")lines.push("學科：符合已設定相關界別");
     else if(e.type==="Technical")lines.push("學科：非你嘅主要／相關界別（OTM）");
     else lines.push("學科：非技術類活動");
-    if(s.flags.hoursKind==="official")lines.push("時數：官方 "+s.flags.hrs+" 小時");
-    else if(s.flags.hoursKind==="estimated")lines.push("時數：估算 "+s.flags.hrs+" 小時");
-    else lines.push("時數：未註明");
+    if(s.flags.hoursKind==="official")lines.push("時數："+s.flags.hrs+" CPD 小時（主辦方列明）");
+    else if(s.flags.hoursKind==="estimated")lines.push("時數：~"+s.flags.hrs+" CPD 小時（按活動時長估算）");
+    else lines.push("時數：CPD 時數未註明");
     lines.push("活動形式："+eventModeLabel(e)+(eventModeOf(e)==="UNKNOWN"?"（官方來源未明確說明）":""));
     lines.push("費用："+(e.free===true?"確認免費":"未註明"));
     if(s.flags.hasGFormPrefill)lines.push("報名：Google Forms 可預填基本資料");
