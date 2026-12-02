@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02T16:34+08:00",
+ "updated": "2026-12-03T01:32+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "method": "oshc-activity",
    "page_title": "OSHC",
-   "raw_candidates": 5,
+   "raw_candidates": 4,
    "rejects": {}
   },
   {
@@ -52,9 +52,9 @@
    "n": 2,
    "method": "playwright+cic-list",
    "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 8,
+   "raw_candidates": 7,
    "rejects": {
-    "date_range": 6
+    "date_range": 5
    }
   },
   {
@@ -105,10 +105,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 49,
+   "n": 47,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 52,
+   "raw_candidates": 50,
    "rejects": {
     "social": 3
    }
@@ -149,24 +149,24 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 16,
+   "n": 17,
    "method": "generic",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 20,
    "rejects": {
-    "date_range": 4
+    "date_range": 3
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 12,
+   "n": 11,
    "method": "hkgbc",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
-    "date_range": 28
+    "date_range": 29
    }
   },
   {
@@ -2660,12 +2660,12 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ReadTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -4024,12 +4024,12 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ReadTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -10932,6 +10932,35 @@
     "General"
    ],
    "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6906",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_pdf,pos_text"
+   }
+  },
+  {
+   "id": "a3bef60c5c659",
+   "name": "BIM and AI Applications for Quantity Surveyors",
+   "org": "HKIS CPD",
+   "date": "2027-02-22",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6910",
    "region": "HK",
    "online": null,
    "free": null,
