@@ -108,7 +108,7 @@ Optional. Set secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_AI_TOKEN` in repo 
 {
   "updated": "ISO-8601 HKT",
   "status": [ { "source": "...", "status": "OK_WITH_EVENTS|VERIFIED_EMPTY|EMPTY_UNVERIFIED|FAIL", "n": 0, "method": "...", "raw_candidates": 0, "rejects": {} } ],
-  "events": [ { "id", "name", "org", "date", "time", "hrs", "hrs_est", "type", "disc", "url", "region", "online", "free", "source", "group", "auto" } ]
+  "events": [ { "id", "name", "org", "date", "time", "hrs", "hrs_est", "hrs_source", "type", "disc", "url", "region", "online", "free", "source", "sources", "group", "auto" } ]
 }
 ```
 
@@ -128,3 +128,20 @@ The isolated Scrapling Shadow scheduled pilot ran from **2026-11-16** to **2026-
 **Retirement:** The scheduled workflow `.github/workflows/scrapling-shadow.yml` was removed so the pilot will not run on a schedule. Official and DOM-drift fixtures, plus optional local regression tests, are preserved under `scraper/shadow/` and `scraper/fixtures/`. Those tests are not run by a scheduled Actions job and must not require a scheduled Scrapling install.
 
 The separate HKIE CPD production canary remains in place. It applies only to the HKIE CPD Calendar (`hkie-cpd`). The official HKIE Events `eventlist` API (`hkie-eventlist+detail`) is a different source and does not make the CPD canary redundant. Rollback remains `HKIE_SCRAPLING_CANARY=false`.
+
+## Hours evidence
+- `hrs_est=false` and `hrs_source=organiser`: official / organiser-stated CPD hours.
+- `hrs_est=true` and `hrs_source=duration`: estimated from event start/end time. Never treat duration alone as confirmed CPD hours.
+- `hrs` missing and `hrs_source=not_stated`: no usable hours evidence.
+- `hrs_est` remains the backward-compatible official vs estimated flag.
+
+## Confirmed-duplicate metadata merge
+Duplicate *detection* stays conservative (same date, same normalised organisation, title similarity ≥ 0.90, and a strong signal). After identity is confirmed, the survivor is built with field-level best evidence (title, time, venue, mode, official hours, discipline union, registration, sources, free/paid). Bounded diagnostics may appear as `merged_sources`, `merged_fields`, and `merge_conflicts`. Do not loosen matching thresholds to force a merge.
+
+## CIC i-Club newsletter pilot
+Mailbox ingestion is **not** authorised. The isolated fixture pilot remains the only path. As of the 2026-12-02 consolidation review, only one real sanitized i-Club message was available on the box (CIExpo 2026 Main Stage). Five of the six named real `.msg` fixtures were still missing, so the recommendation remains **MORE_FIXTURES**. Do not write newsletter results into `events.json`.
+
+## 2026-12-02 consolidation notes
+- Scraper fixture tests are pinned to an explicit `REFERENCE_TODAY` of 2026-11-01 (Asia/Hong_Kong) via `clean(..., today=)` so they do not fail merely because the real calendar date moves. Production still uses the real Hong Kong date when `today` is omitted.
+- Optional Scrapling tests must **SKIP** when Scrapling is not installed. Do not reinstall Scrapling into normal production Actions just to satisfy retired experimental tests. The HKIE CPD canary remains retained.
+- A Civil Corporate Member re-audit after these data-quality changes found that unrelated events did **not** dominate the current Top 5. Simulated Civil ranking bonuses were **not** implemented and must not be applied without a separate authorisation.
