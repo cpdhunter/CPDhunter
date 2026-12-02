@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:51+08:00",
+ "updated": "2026-12-02T16:34+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -149,12 +149,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 15,
+   "n": 16,
    "method": "generic",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 20,
    "rejects": {
-    "date_range": 5
+    "date_range": 4
    }
   },
   {
@@ -2660,12 +2660,12 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ReadTimeout"
    }
   },
   {
@@ -4024,12 +4024,12 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ReadTimeout"
    }
   },
   {
@@ -5612,6 +5612,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -5668,6 +5669,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Mechanical",
@@ -5742,6 +5744,7 @@
    "time": "19:00-20:00",
    "hrs": 1.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -5883,6 +5886,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -5911,6 +5915,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -5940,6 +5945,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -5968,6 +5974,7 @@
    "time": "16:00-17:00",
    "hrs": 1.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -6112,6 +6119,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -6140,6 +6148,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -6168,6 +6177,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -6196,6 +6206,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -6224,6 +6235,7 @@
    "time": "09:30-18:30",
    "hrs": 9.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -6252,6 +6264,7 @@
    "time": "18:15-20:30",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Environmental"
@@ -6286,6 +6299,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Control, Automation & Instrumentation"
@@ -6354,6 +6368,7 @@
    "time": "09:00-12:00",
    "hrs": 3.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -6475,6 +6490,7 @@
    "time": "09:00-15:00",
    "hrs": 6.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -6510,6 +6526,7 @@
    "time": "09:00-15:00",
    "hrs": 6.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -6543,8 +6560,9 @@
    "org": "Building Services Division",
    "date": "2026-12-05",
    "time": "09:00-17:30",
-   "hrs": 8.5,
-   "hrs_est": true,
+   "hrs": 6,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "Building Services"
@@ -6580,6 +6598,7 @@
    "time": "10:30-12:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Control, Automation & Instrumentation"
@@ -6618,6 +6637,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -6646,6 +6666,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -6658,6 +6679,12 @@
    "group": "OSHC",
    "auto": true,
    "mode": "FACE_TO_FACE",
+   "sources": [
+    "OSHC Seminars & Conferences"
+   ],
+   "merged_sources": [
+    "OSHC Seminars & Conferences"
+   ],
    "registration": {
     "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9930",
@@ -6675,6 +6702,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "Aircraft"
@@ -6798,6 +6826,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -6854,6 +6883,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "Electrical"
@@ -6887,6 +6917,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -6916,6 +6947,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -6972,6 +7004,7 @@
    "time": "18:30-19:30",
    "hrs": 1.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Fire"
@@ -7010,6 +7043,7 @@
    "time": "19:00-20:00",
    "hrs": 1.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Building Services"
@@ -7124,6 +7158,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "GPM",
    "disc": [
     "General"
@@ -7152,6 +7187,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -7180,6 +7216,7 @@
    "time": "09:00-17:40",
    "hrs": 8.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "General"
@@ -7213,6 +7250,7 @@
    "time": "09:30-17:30",
    "hrs": 8.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -7241,6 +7279,7 @@
    "time": "10:15-12:00",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -7274,6 +7313,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -7302,6 +7342,7 @@
    "time": "19:00-20:00",
    "hrs": 1.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Structural",
@@ -7339,6 +7380,7 @@
    "time": "09:00-17:00",
    "hrs": 8.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "General"
@@ -7427,6 +7469,7 @@
    "time": "13:30-17:00",
    "hrs": 3.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -7455,6 +7498,7 @@
    "time": "13:30-17:00",
    "hrs": 3.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -7546,6 +7590,7 @@
    "time": "18:30-22:00",
    "hrs": 3.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -7684,6 +7729,7 @@
    "time": "09:00-11:30",
    "hrs": 2.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -7798,6 +7844,7 @@
    "time": "09:00-12:00",
    "hrs": 3.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -7833,6 +7880,7 @@
    "time": "09:30-11:15",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "Geotechnical",
@@ -7870,6 +7918,7 @@
    "time": "09:30-11:30",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Electrical"
@@ -7906,8 +7955,9 @@
    "org": "Building Services Division",
    "date": "2026-12-12",
    "time": "09:45-11:45",
-   "hrs": 2.0,
-   "hrs_est": true,
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "Building Services"
@@ -8015,6 +8065,7 @@
    "time": "10:00-12:00",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "H&S",
    "disc": [
     "General"
@@ -8046,6 +8097,7 @@
    "time": "12:30-18:00",
    "hrs": 5.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8078,6 +8130,7 @@
    "time": "13:00-15:00",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8201,6 +8254,7 @@
    "time": "08:30-14:30",
    "hrs": 6.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8370,6 +8424,7 @@
    "time": "09:30-18:30",
    "hrs": 9.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8398,6 +8453,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -8427,6 +8483,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -8455,6 +8512,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -8483,6 +8541,7 @@
    "time": "09:00-18:00",
    "hrs": 9.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Environmental"
@@ -8514,6 +8573,7 @@
    "time": "10:00-12:00",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8549,6 +8609,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -8580,6 +8641,7 @@
    "time": "18:30-20:30",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8615,6 +8677,7 @@
    "time": "19:00-20:30",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -8752,6 +8815,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -8781,6 +8845,7 @@
    "time": "09:30-17:00",
    "hrs": 7.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "General"
@@ -8809,6 +8874,7 @@
    "time": "09:30-17:00",
    "hrs": 7.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "General"
@@ -8900,6 +8966,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -8935,8 +9002,9 @@
    "org": "Continuing Professional Development Committee",
    "date": "2026-12-18",
    "time": "18:30-20:00",
-   "hrs": 1.5,
-   "hrs_est": true,
+   "hrs": 2.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "GPM",
    "disc": [
     "General"
@@ -8972,6 +9040,7 @@
    "time": "20:30-22:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "General"
@@ -9067,6 +9136,7 @@
    "time": "09:00-11:00",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "Civil"
@@ -9188,6 +9258,7 @@
    "time": "09:30-18:00",
    "hrs": 8.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -9226,6 +9297,7 @@
    "time": "11:00-13:00",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -9346,6 +9418,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9407,6 +9480,7 @@
    "time": "16:00-17:15",
    "hrs": 1.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "H&S",
    "disc": [
     "General"
@@ -9437,6 +9511,7 @@
    "time": "09:00-17:00",
    "hrs": 8.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -9493,6 +9568,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9521,6 +9597,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9549,6 +9626,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9577,6 +9655,7 @@
    "time": "09:00-17:00",
    "hrs": 8.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Building Services"
@@ -9644,6 +9723,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -9673,6 +9753,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -9710,6 +9791,7 @@
    "time": "18:30-20:00",
    "hrs": 1.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Geotechnical",
@@ -9747,6 +9829,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9775,6 +9858,7 @@
    "time": "19:00-21:30",
    "hrs": 2.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "GPM",
    "disc": [
     "Mechanical",
@@ -9865,6 +9949,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9893,6 +9978,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -9921,6 +10007,7 @@
    "time": "10:00-12:30",
    "hrs": 2.5,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Environmental"
@@ -9955,6 +10042,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "GPM",
    "disc": [
     "General"
@@ -9983,6 +10071,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "GPM",
    "disc": [
     "Aircraft"
@@ -10089,6 +10178,36 @@
    "division": "Aircraft Division"
   },
   {
+   "id": "a4dfce0a3581e",
+   "name": "[Face-to-face Option] Making Construction Better through Installation safety & Quality Assurance",
+   "org": "HKIS CPD",
+   "date": "2027-01-11",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6895",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "ae78722a328c9",
    "name": "Making Construction Better through Installation safety & Quality Assurance",
    "org": "HKIS CPD",
@@ -10124,6 +10243,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10153,6 +10273,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10290,6 +10411,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10370,7 +10492,45 @@
     "discoveryMethod": "oshc_activity_closed_text",
     "requiresManualCompletion": true
    },
-   "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok"
+   "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
+   "sources": [
+    "OSHC 職安局 研討會",
+    "OSHC Seminars & Conferences"
+   ],
+   "merged_sources": [
+    "OSHC 職安局 研討會",
+    "OSHC Seminars & Conferences"
+   ]
+  },
+  {
+   "id": "a6b96c1a86c53",
+   "name": "[Online ZOOM Option] Principle of fire protection and product selection",
+   "org": "HKIS CPD",
+   "date": "2027-01-14",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6909",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_pdf,pos_text"
+   }
   },
   {
    "id": "aa4e1c80d8432",
@@ -10380,6 +10540,7 @@
    "time": "14:45-16:45",
    "hrs": 2.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -10549,6 +10710,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10578,6 +10740,7 @@
    "time": "09:30-17:30",
    "hrs": 8.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -10610,6 +10773,7 @@
    "time": "09:00-18:00",
    "hrs": 9.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "Geotechnical",
@@ -10674,6 +10838,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "H&S",
    "disc": [
     "General"
@@ -10703,6 +10868,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10731,6 +10897,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10759,6 +10926,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "GPM",
    "disc": [
     "General"
@@ -10785,8 +10953,9 @@
    "org": "Continuing Professional Development Committee",
    "date": "2027-02-23",
    "time": "18:30-20:00",
-   "hrs": 1.5,
-   "hrs_est": true,
+   "hrs": 2.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "GPM",
    "disc": [
     "General"
@@ -10822,6 +10991,7 @@
    "time": "08:45-12:30",
    "hrs": 4.0,
    "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -10857,6 +11027,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "General"
@@ -10885,6 +11056,7 @@
    "time": "09:00-09:00",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "GPM",
    "disc": [
     "General"
@@ -10920,6 +11092,7 @@
    "time": "",
    "hrs": null,
    "hrs_est": false,
+   "hrs_source": "not_stated",
    "type": "Technical",
    "disc": [
     "Electrical"
