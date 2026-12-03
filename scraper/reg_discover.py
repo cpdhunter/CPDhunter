@@ -1183,6 +1183,13 @@ def discover_one(session: requests.Session, event: dict, cache: dict) -> dict:
         result["destination"] = None
         result["mechanism"] = "REGISTRATION_LINK_NOT_FOUND"
 
+    # Reject generic HKIS reservation-form PDFs (not event-specific destinations).
+    if isinstance(dest, str) and re.search(r"Standard_Reservation_Form", dest, re.I):
+        result["destination"] = None
+        result["mechanism"] = "REGISTRATION_LINK_NOT_FOUND"
+        result["confidence"] = "LOW"
+        result["discoveryMethod"] = (result.get("discoveryMethod") or "") + "|rejected_generic_form"
+
     # Reject membership / generic portal false positives
     if isinstance(dest, str) and re.search(
         r"memberprofile|membership|/join(?:/|$)|become-a-member", dest, re.I
@@ -1258,6 +1265,14 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
         elif discovered.get("status"):
             out["status"] = discovered["status"]
         return out
+
+    # Official HIGH CLOSED evidence must not be overwritten by a later OPEN link.
+    if existing.get("status") == "CLOSED" and (existing.get("confidence") or "") == "HIGH":
+        if discovered.get("status") != "CLOSED":
+            out["status"] = "CLOSED"
+            if existing.get("mechanism") == "REGISTRATION_CLOSED":
+                out["mechanism"] = "REGISTRATION_CLOSED"
+            return out
 
     # Non-gforms existing: prefer higher-confidence discovery
     rank = {"HIGH": 3, "MEDIUM": 2, "LOW": 1}
