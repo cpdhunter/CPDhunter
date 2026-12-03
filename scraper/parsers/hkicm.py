@@ -8,6 +8,7 @@ membership recruitment sessions, and explicitly paid events.
 from __future__ import annotations
 
 import datetime as dt
+import time
 import re
 from typing import Any, Dict, List, Optional
 from urllib.parse import urljoin
@@ -183,12 +184,12 @@ def extract_hkicm(soup: BeautifulSoup, base: str) -> List[Dict[str, Any]]:
 
         start_t, end_t = _extract_times(text)
         hrs = None
-        # Estimate from times later in clean(); leave None unless stated
-        hm = re.search(r"(\d+(?:\.\d+)?)\s*(?:cpd\s*)?hours?", text, re.I)
+        # Official labelled CPD hours only — never ordinary duration.
+        hm = re.search(r"(?i)CPD\s+Hour\(s\)\s*:\s*(\d+(?:\.\d+)?)", text)
         if hm:
             try:
                 v = float(hm.group(1))
-                if 0 < v < 50:
+                if 0 < v <= 24:
                     hrs = int(v) if v == int(v) else v
             except ValueError:
                 pass
@@ -224,3 +225,85 @@ def extract_hkicm(soup: BeautifulSoup, base: str) -> List[Dict[str, Any]]:
             ev["registration_destination"] = reg
         out.append(ev)
     return out
+
+
+
+def parse_hkicm_detail(html: str) -> dict:
+    """Parse official labelled fields on an HKICM event page."""
+    from fetch import parse_date, parse_time_range, extract_official_cpd_hours  # type: ignore
+
+    soup = BeautifulSoup(html or "", "html.parser")
+    text = soup.get_text("\n", strip=True)
+    hours = None
+    m = re.search(r"(?i)CPD\s+Hour\(s\)\s*:\s*(\d+(?:\.\d+)?)", text)
+    if m:
+        try:
+            v = float(m.group(1))
+            if 0 < v <= 24:
+                hours = int(v) if v == int(v) else v
+        except ValueError:
+            hours = None
+    if hours is None:
+        hours = extract_official_cpd_hours(text)
+    date = None
+    dm = re.search(r"(?i)Date:\s*([^\n]+)", text)
+    if dm:
+        date = parse_date(dm.group(1))
+    trange = None
+    tm = re.search(r"(?i)Time:\s*([^\n]+)", text)
+    if tm:
+        trange = parse_time_range(tm.group(1))
+    venue = None
+    vm = re.search(r"(?i)Venue:\s*([^\n]+)", text)
+    if vm:
+        venue = re.sub(r"\s+", " ", vm.group(1)).strip()
+    out = {"cpd_hours": hours, "date": date, "venue": venue, "detail_ok": hours is not None or bool(trange or venue)}
+    if venue:
+        out["venueSource"] = "event_detail"
+        if re.search(r"(?i)\bonline\b|zoom", venue) and re.search(r"(?i)room|street|theatre|campus|樓", venue):
+            out["mode"] = "HYBRID"
+        elif re.search(r"(?i)\bonline\b|zoom", venue):
+            out["mode"] = "ONLINE"
+        elif venue:
+            out["mode"] = "FACE_TO_FACE"
+    if trange:
+        out["start_time"], out["end_time"] = trange
+        out["time"] = f"{trange[0]}-{trange[1]}"
+    return out
+
+
+def apply_hkicm_detail(event: dict, detail: dict) -> dict:
+    if not event or not detail or not detail.get("detail_ok"):
+        return event
+    if detail.get("cpd_hours") is not None:
+        event["cpd_hours"] = detail["cpd_hours"]
+    if detail.get("start_time") and detail.get("end_time"):
+        event["start_time"] = detail["start_time"]
+        event["end_time"] = detail["end_time"]
+        event["time"] = detail.get("time")
+    if detail.get("venue") and not event.get("venue"):
+        event["venue"] = detail["venue"]
+        event["venueSource"] = detail.get("venueSource") or "event_detail"
+    if detail.get("mode") and not event.get("mode"):
+        event["mode"] = detail["mode"]
+    return event
+
+
+def enrich_hkicm_events(events, fetch_html, *, sleep_s: float = 0.2, max_fetches: int = 20):
+    fetches = 0
+    for ev in events or []:
+        url = ev.get("url") or ""
+        if "hkicm.org.hk/event/" not in url:
+            continue
+        if fetches >= max_fetches:
+            break
+        try:
+            html = fetch_html(url)
+        except Exception:
+            continue
+        fetches += 1
+        if sleep_s:
+            time.sleep(sleep_s)
+        if html:
+            apply_hkicm_detail(ev, parse_hkicm_detail(html))
+    return events

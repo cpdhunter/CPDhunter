@@ -12,7 +12,7 @@
  {"name": "HKIE Building Division", "group": "HKIE", "region": "HK", "url": "https://bd.hkie.org.hk/category/events-activities/"},
  {"name": "HKIE Structural Division", "group": "HKIE", "region": "HK", "url": "https://www.hkie-st.org/events-and-activities/"},
  {"name": "HKIE Fire Division", "group": "HKIE", "region": "HK", "url": "https://www.hkie-fe.org/course-event/"},
- {"name": "HKIS CPD", "group": "HKIS", "region": "HK", "url": "https://www.hkis.org.hk/en/professional_cpd.html"},
+ {"name": "HKIS CPD", "group": "HKIS", "region": "HK", "url": "https://www.hkis.org.hk/en/professional_cpd.html", "accept_paid": true},
  {"name": "HKGBC 綠建環評", "group": "HKGBC", "region": "HK", "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events"},
  {"name": "IET Hong Kong", "group": "IET", "region": "HK", "url": "https://localevents.theiet.org/network/hongkong"},
  {"name": "CIPHE Hong Kong Events", "group": "CIPHE", "region": "HK", "type": "Technical", "url": "https://ciphe.org.hk/Events_Calendar.html"},

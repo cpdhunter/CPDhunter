@@ -146,6 +146,8 @@ def fetch_html(url, use_playwright=False, session=None):
 def parse_date(s):
     if not s: return None
     s = str(s).strip()
+    # Official CSB listing typo: "7 December2026"
+    s = re.sub(r"([A-Za-z])(\d{4})\b", r"\1 \2", s)
     m = re.search(r"(\d{1,2})[./-](\d{1,2})[./-](\d{4})", s)
     if m:
         d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
@@ -272,14 +274,17 @@ def _valid_official_hours(value):
 
 _OFFICIAL_CPD_PATTERNS = (
     re.compile(r"(?i)(?:持續專業進修時數|持續專業進修)\s*[:：]?\s*(\d+(?:\.\d+)?)\s*小時?"),
-    re.compile(r"(?i)(\d+(?:\.\d+)?)\s*CPD\s*(?:hours?|points?|credits?|小時)"),
-    re.compile(r"(?i)CPD\s*(?:hour|hours?|points?|credits?)\s*[:：]?\s*(\d+(?:\.\d+)?)"),
+    re.compile(r"(?i)(\d+(?:\.\d+)?)\s*CPD\s*(?:hours?|points?|credits?|units?|小時|時數)"),
+    re.compile(r"(?i)CPD\s*(?:hour|hours?|points?|credits?|units?|時數|小時)\s*[:：]?\s*(\d+(?:\.\d+)?)"),
     re.compile(r"(?i)CPD\s*[:：]\s*(\d+(?:\.\d+)?)\s*(?:hours?|小時)?"),
     re.compile(r"(?i)(\d+(?:\.\d+)?)\s*hours?\s+attendance\s+CPD\s+certificate"),
     re.compile(r"(?i)CPD\s+attendance\s+certificate\s*\(\s*(\d+(?:\.\d+)?)\s*[- ]?hours?\s*credit"),
     re.compile(r"(?i)CPD\s+attendance\s+certificate\s*\(\s*(\d+(?:\.\d+)?)\s*[- ]?hour\s*credit"),
     re.compile(r"(?i)(\d+(?:\.\d+)?)\s*小時(?:的)?(?:持續專業進修|CPD)"),
+    re.compile(r"(?i)suggested to contribute\s+(\d+(?:\.\d+)?)\s*CPD\s+hours?"),
+    re.compile(r"(?i)建議\s*CPD\s*(?:時數|小時)?\s*[:：]?\s*(\d+(?:\.\d+)?)"),
 )
+
 
 
 def extract_official_cpd_hours(text):
@@ -1086,6 +1091,9 @@ def clean(e, src, rejects, today=None):
         if any(x in title.lower() for x in ["dinner", "agm", "sport", "social", "gala", "banquet"]):
             rejects["social"] = rejects.get("social", 0) + 1
             return None
+        if re.search(r"(?i)\bparty\b|fun day|\bbouldering\b|\bcantopop\b|\bbadminton\b|table tennis", title):
+            rejects["social"] = rejects.get("social", 0) + 1
+            return None
         typ = e.get("type") or classify_rule(title)
         discs = e.get("disciplines") or ["General"]
         if typ not in TYPES or not any(x in DISCS for x in discs):
@@ -1171,6 +1179,18 @@ def clean(e, src, rejects, today=None):
                 "sourceUrlClass": "DIRECT_REGISTRATION",
                 "confidence": "HIGH",
                 "discoveryMethod": "source_parser",
+                "requiresManualCompletion": True,
+            }
+        if e.get("registration_closed") is True:
+            existing_reg = out.get("registration") if isinstance(out.get("registration"), dict) else {}
+            out["registration"] = {
+                **existing_reg,
+                "mechanism": "REGISTRATION_CLOSED",
+                "destination": existing_reg.get("destination"),
+                "status": "CLOSED",
+                "sourceUrlClass": existing_reg.get("sourceUrlClass") or "OFFICIAL_LISTING",
+                "confidence": "HIGH",
+                "discoveryMethod": existing_reg.get("discoveryMethod") or "source_parser",
                 "requiresManualCompletion": True,
             }
         # Optional evidence fields for conservative mode classification (non-PII).
@@ -1354,9 +1374,21 @@ def process_source(src):
             raw = attach_activity_urls(raw, build_activity_url_index(idx_html))
         except Exception as ex:
             log(f"  oshc-activity url enrich skipped: {type(ex).__name__}")
+        try:
+            from parsers.oshc_activity import enrich_oshc_activity_details
+            raw = enrich_oshc_activity_details(raw, lambda u: fetch_html(u, use_playwright=False))
+            method = "oshc-activity+detail"
+        except Exception as ex:
+            log(f"  oshc-activity detail enrich skipped: {type(ex).__name__}")
     elif "oshc.org.hk" in url:
         raw = extract_oshc(soup, url)
         method = "oshc-table"
+        try:
+            from parsers.oshc_activity import enrich_oshc_activity_details
+            raw = enrich_oshc_activity_details(raw, lambda u: fetch_html(u, use_playwright=False))
+            method = "oshc-table+detail"
+        except Exception as ex:
+            log(f"  oshc seminar detail enrich skipped: {type(ex).__name__}")
     elif "csb.gov.hk" in url:
         raw = extract_csb(soup, url)
         method = "csb-table"
@@ -1426,6 +1458,13 @@ def process_source(src):
             return fetch_html(detail_url, use_playwright=False)
         raw = extract_hkgbc(soup, url, fetch_detail=_hkgbc_fetch)
         method = "hkgbc"
+        try:
+            from parsers.hkgbc_detail import enrich_hkgbc_events, is_hkgbc_detail_url
+            if any(is_hkgbc_detail_url((e or {}).get("url")) for e in raw):
+                raw = enrich_hkgbc_events(raw, _hkgbc_fetch)
+                method = "hkgbc+detail"
+        except Exception as ex:
+            log(f"  hkgbc detail enrich skipped: {type(ex).__name__}")
     elif "ciphe.org.hk" in url:
         from parsers.ciphe import extract_ciphe
         raw = extract_ciphe(soup, url)
@@ -1434,6 +1473,21 @@ def process_source(src):
         from parsers.hkicm import extract_hkicm
         raw = extract_hkicm(soup, url)
         method = "hkicm"
+        try:
+            from parsers.hkicm import enrich_hkicm_events
+            raw = enrich_hkicm_events(raw, lambda u: fetch_html(u, use_playwright=False))
+            method = "hkicm+detail"
+        except Exception as ex:
+            log(f"  hkicm detail enrich skipped: {type(ex).__name__}")
+    elif "hkis.org.hk" in url:
+        from parsers.hkis import extract_hkis, enrich_hkis_events
+        raw = extract_hkis(soup, url)
+        method = "hkis-list"
+        try:
+            raw = enrich_hkis_events(raw, lambda u: fetch_html(u, use_playwright=False))
+            method = "hkis-list+detail"
+        except Exception as ex:
+            log(f"  hkis detail enrich skipped: {type(ex).__name__}")
     elif "tqm.com.hk" in url:
         from parsers.tqm import extract_tqm, enrich_tqm_course_details
         raw = extract_tqm(soup, url)

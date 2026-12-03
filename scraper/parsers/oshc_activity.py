@@ -11,6 +11,7 @@ H&S type set only when title/content justifies occupational safety/health.
 from __future__ import annotations
 
 import re
+import time
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urljoin
 
@@ -294,3 +295,139 @@ def parse_oshc_activity_html(html: str, base: str) -> List[Dict[str, Any]]:
     except Exception:
         return []
     return extract_oshc_activity(soup, base)
+
+
+CPD_UNIT_LABEL_RE = re.compile(
+    r"(?:\*?CPD\s+units?\s+under(?:\s+the)?\s+Hong Kong Safety and Health Certification Scheme"
+    r"|\*?CPD\s+unit\s+under\s+Hong Kong Safety and Health Certification Scheme)\s*[:：]?\s*"
+    r"(\d+(?:\.\d+)?)"
+    r"|(\d+(?:\.\d+)?)\s*CPD\s+units?\s+under\s+relevant\s+accreditation",
+    re.I,
+)
+
+
+def parse_oshc_official_hours(text: Optional[str]) -> Optional[float]:
+    """Labelled OSHC CPD units under the official certification scheme only."""
+    if not text:
+        return None
+    blob = re.sub(r"\s+", " ", str(text))
+    m = CPD_UNIT_LABEL_RE.search(blob)
+    if not m:
+        return None
+    raw = m.group(1) or m.group(2)
+    try:
+        v = float(raw)
+    except (TypeError, ValueError):
+        return None
+    if not (0 < v <= 24):
+        return None
+    return int(v) if v == int(v) else v
+
+
+def parse_oshc_activity_detail(html: str) -> Dict[str, Any]:
+    """Parse one official sms.oshc.hk activityE/I detail page (labelled IDs)."""
+    soup = BeautifulSoup(html or "", "html.parser")
+
+    def _by_id(*ids: str) -> str:
+        for i in ids:
+            el = soup.find(id=i)
+            if el:
+                t = el.get_text(" ", strip=True)
+                if t:
+                    return t
+        return ""
+
+    date_s = _by_id("LbDate")
+    time_s = _by_id("LbTime")
+    venue = _by_id("LbVenue")
+    cpd_s = _by_id("LbCPD", "DivCPD2")
+    text = soup.get_text(" ", strip=True)
+    hours = parse_oshc_official_hours(cpd_s or text)
+    from fetch import parse_date, parse_time_range  # type: ignore
+
+    time_clean = re.sub(r"\([^)]*\)", " ", time_s) if time_s else ""
+    trange = parse_time_range(time_clean) if time_clean.strip() else None
+    mode = None
+    low = (venue + " " + text[:800]).lower()
+    title = ""
+    h = soup.find(["h1", "h2"])
+    if h:
+        title = h.get_text(" ", strip=True)
+    if re.search(r"(?i)\[attend in person\]|實體|physical seminar", title or text[:400]):
+        if re.search(r"(?i)\[attend online\]|online open seminar|網上公開", title or ""):
+            mode = "HYBRID"
+        else:
+            mode = "FACE_TO_FACE"
+    elif re.search(r"(?i)online open seminar|\[attend online\]|網上公開講座", title or text[:400]):
+        mode = "ONLINE"
+    closed_s = _by_id("LbClosed")
+    closed = bool(
+        re.search(
+            r"(?i)has been closed|application is closed|already closed|截止報名|已截止報名|名額已滿|額滿",
+            closed_s or "",
+        )
+        and not re.search(r"(?i)will be closed on", closed_s or "")
+    )
+    out: Dict[str, Any] = {
+        "date": parse_date(date_s) if date_s else None,
+        "venue": venue or None,
+        "venueSource": "event_detail" if venue else None,
+        "cpd_hours": hours,
+        "mode": mode,
+        "modeText": venue or None,
+        "registration_closed": closed,
+        "detail_ok": bool(date_s or time_s or venue or hours),
+    }
+    if trange:
+        out["start_time"] = trange[0]
+        out["end_time"] = trange[1]
+        out["time"] = f"{trange[0]}-{trange[1]}"
+    return out
+
+
+def apply_oshc_activity_detail(event: Dict[str, Any], detail: Dict[str, Any]) -> Dict[str, Any]:
+    if not event or not detail or not detail.get("detail_ok"):
+        return event
+    if detail.get("start_time") and detail.get("end_time") and not (event.get("start_time") and event.get("end_time")):
+        event["start_time"] = detail["start_time"]
+        event["end_time"] = detail["end_time"]
+        event["time"] = detail.get("time")
+    if detail.get("cpd_hours") is not None:
+        event["cpd_hours"] = detail["cpd_hours"]
+    if detail.get("venue") and not event.get("venue"):
+        event["venue"] = detail["venue"]
+        event["venueSource"] = "event_detail"
+    if detail.get("mode") and not event.get("mode"):
+        event["mode"] = detail["mode"]
+        event["modeText"] = detail.get("modeText")
+    if detail.get("registration_closed"):
+        event["registration_closed"] = True
+    return event
+
+
+def enrich_oshc_activity_details(
+    events: List[Dict[str, Any]],
+    fetch_html,
+    *,
+    sleep_s: float = 0.2,
+    max_fetches: int = 40,
+) -> List[Dict[str, Any]]:
+    """Fetch official activity detail pages already linked on discovered events."""
+    fetches = 0
+    for ev in events or []:
+        url = ev.get("url") or ev.get("registration_destination") or ""
+        if not ACTIVITY_URL_RE.search(url):
+            continue
+        if fetches >= max_fetches:
+            break
+        try:
+            html = fetch_html(url)
+        except Exception:
+            continue
+        fetches += 1
+        if sleep_s:
+            time.sleep(sleep_s)
+        if not html:
+            continue
+        apply_oshc_activity_detail(ev, parse_oshc_activity_detail(html))
+    return events
