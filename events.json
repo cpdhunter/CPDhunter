@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T01:32+08:00",
+ "updated": "2026-12-03T18:41+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
    "n": 4,
-   "method": "oshc-activity",
+   "method": "oshc-activity+detail",
    "page_title": "OSHC",
    "raw_candidates": 4,
    "rejects": {}
@@ -16,7 +16,7 @@
    "status": "OK_WITH_EVENTS",
    "ok": true,
    "n": 11,
-   "method": "oshc-table",
+   "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
@@ -35,14 +35,14 @@
   },
   {
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "status": "VERIFIED_EMPTY",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 10,
    "method": "csb-table",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
-   "raw_candidates": 14,
+   "raw_candidates": 12,
    "rejects": {
-    "date_range": 14
+    "date_range": 2
    }
   },
   {
@@ -84,9 +84,9 @@
    "n": 0,
    "method": "rstcs",
    "page_title": "CIC",
-   "raw_candidates": 3,
+   "raw_candidates": 2,
    "rejects": {
-    "date_range": 3
+    "date_range": 2
    }
   },
   {
@@ -105,12 +105,12 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 47,
+   "n": 44,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 50,
+   "raw_candidates": 51,
    "rejects": {
-    "social": 3
+    "social": 7
    }
   },
   {
@@ -150,22 +150,23 @@
    "status": "OK_WITH_EVENTS",
    "ok": true,
    "n": 17,
-   "method": "generic",
+   "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
-   "raw_candidates": 20,
+   "raw_candidates": 30,
    "rejects": {
-    "date_range": 3
+    "date_range": 13
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 11,
-   "method": "hkgbc",
+   "n": 10,
+   "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
+    "paid": 1,
     "date_range": 29
    }
   },
@@ -193,7 +194,7 @@
    "status": "OK_WITH_EVENTS",
    "ok": true,
    "n": 3,
-   "method": "hkicm",
+   "method": "hkicm+detail",
    "page_title": "Learning / CPD - HKICM",
    "raw_candidates": 3,
    "rejects": {}
@@ -216,22 +217,22 @@
    "source": "IStructE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 1,
    "method": "generic",
    "page_title": "Events - The Institution of Structural Engineers",
-   "raw_candidates": 4,
+   "raw_candidates": 2,
    "rejects": {
     "date_range": 1
    }
   },
   {
    "source": "IET Online Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 1,
    "method": "generic",
    "page_title": "IET events and courses search",
-   "raw_candidates": 0,
+   "raw_candidates": 1,
    "rejects": {}
   },
   {
@@ -786,8 +787,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -842,8 +843,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026).pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -1207,8 +1208,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -2451,8 +2452,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -2787,8 +2788,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -4754,8 +4755,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -5026,8 +5027,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -5908,36 +5909,6 @@
    }
   },
   {
-   "id": "a2ff55574083e",
-   "name": "RCx CPD Webinar - Unlocking Building Performance Through Data-Driven RCx and ASHRAE Best Practices",
-   "org": "HKGBC",
-   "date": "2026-12-03",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1092",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/r/YwwRD1J6Zx",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
-   }
-  },
-  {
    "id": "ad496e0b5adf4",
    "name": "fibUK: Developments in structural concrete conference 2026",
    "org": "IStructE Events",
@@ -5963,7 +5934,7 @@
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "http_404"
    }
   },
   {
@@ -5977,7 +5948,7 @@
    "hrs_source": "duration",
    "type": "Technical",
    "disc": [
-    "General"
+    "Information"
    ],
    "url": "https://hkie.org.hk/events/event-detail/6b0cf2c01f1d426669cf6590/",
    "region": "HK",
@@ -6084,6 +6055,39 @@
    "mode": "ONLINE"
   },
   {
+   "id": "a2ff55574083e",
+   "name": "RCx CPD Webinar - Unlocking Building Performance Through Data-Driven RCx and ASHRAE Best Practices",
+   "org": "HKGBC",
+   "date": "2026-12-03",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1092",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKGBC 綠建環評",
+   "group": "HKGBC",
+   "auto": true,
+   "venue": "This event will be conducted in the form of webinar. (An email reminder with Zoom Webinar ID will be provided at around a week before the event)",
+   "modeText": "This event will be conducted in the form of webinar. (An email reminder with Zoom Webinar ID will be provided at around a week before the event)",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/r/YwwRD1J6Zx",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
+   }
+  },
+  {
    "id": "abca57a6e638a",
    "name": "SPACE BIC by ERATOSTHENES",
    "org": "IET Cyprus",
@@ -6113,8 +6117,8 @@
   },
   {
    "id": "a0f3dbfa250f2",
-   "name": "Physical Seminar on Construction Lifting Safety",
-   "org": "OSHC",
+   "name": "Physical Seminar on \"Construction Lifting Safety\"",
+   "org": "Occupational Safety and Health Council",
    "date": "2026-12-04",
    "time": "",
    "hrs": null,
@@ -6128,8 +6132,8 @@
    "region": "HK",
    "online": null,
    "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
    "auto": true,
    "registration": {
     "mechanism": "REGISTRATION_CLOSED",
@@ -6145,10 +6149,10 @@
    "name": "HKUST & HKUST(GZ) - Two-City Conference - Building Sustainable Cities: Northern Metropolis Development",
    "org": "HKGBC",
    "date": "2026-12-04",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
+   "time": "09:00-18:00",
+   "hrs": 9.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -6160,6 +6164,9 @@
    "source": "HKGBC 綠建環評",
    "group": "HKGBC",
    "auto": true,
+   "venue": "Citi Lecture Theater A, The Hong Kong University of Science and Technology (Address: Clear Water Bay, Kowloon, Hong Kong)",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "OTHER_PUBLIC_FORM",
     "destination": "https://minerals.hk/twocityconf/enrolment/",
@@ -6167,64 +6174,6 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "MEDIUM",
     "discoveryMethod": "hkgbc_detail_pos_text,in_detail,title_close"
-   }
-  },
-  {
-   "id": "af4b0c36e0e48",
-   "name": "From Site Supervision to Smart Safety: Practical Safety Management for Building Works and Minor Works",
-   "org": "HKIS CPD",
-   "date": "2026-12-04",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6865",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a42981dde141e",
-   "name": "Environment and Conservation Fund Green Building Education and Capacity Building Programmes - Micro-credential Topical Course - Biodiversity and Nature-based Solutions",
-   "org": "HKGBC",
-   "date": "2026-12-04",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1094",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/r/sdFJdLK58L",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
    }
   },
   {
@@ -6254,6 +6203,39 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "MEDIUM",
     "discoveryMethod": "page_scan_pos_text,in_detail"
+   }
+  },
+  {
+   "id": "a42981dde141e",
+   "name": "Environment and Conservation Fund Green Building Education and Capacity Building Programmes - Micro-credential Topical Course - Biodiversity and Nature-based Solutions",
+   "org": "HKGBC",
+   "date": "2026-12-04",
+   "time": "16:00-18:00",
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1094",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKGBC 綠建環評",
+   "group": "HKGBC",
+   "auto": true,
+   "venue": "Room 109-110, Jockey Club Environmental Building (Address: 77 Tat Chee Avenue, Kowloon Tong) or Online",
+   "modeText": "Room 109-110, Jockey Club Environmental Building (Address: 77 Tat Chee Avenue, Kowloon Tong) or Online",
+   "venueSource": "event_detail",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/r/sdFJdLK58L",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
    }
   },
   {
@@ -6331,6 +6313,42 @@
    "mode": "HYBRID"
   },
   {
+   "id": "af4b0c36e0e48",
+   "name": "From Site Supervision to Smart Safety: Practical Safety Management for Building Works and Minor Works",
+   "org": "HKIS",
+   "date": "2026-12-04",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6865",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": null,
+    "status": "CLOSED",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate",
+    "requiresManualCompletion": true
+   },
+   "venue": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong",
+   "modeText": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong",
+   "attendanceMode": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a6fca3814221b",
    "name": "Physical Seminar on Construction Lifting Safety (4 December 2026)",
    "org": "OSHC",
@@ -6359,6 +6377,35 @@
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok"
+  },
+  {
+   "id": "a3f667b030dd0",
+   "name": "Project Management Practices in the C'bean- PM17 Seminar",
+   "org": "IET Online Events",
+   "date": "2026-12-05",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://events.theiet.org/events/project-management-practices-in-the-cbean-pm17-seminar/",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "IET Online Events",
+   "group": "IET",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
   },
   {
    "id": "ac0004c286bb2",
@@ -6480,7 +6527,8 @@
    "description": "Technical Visit to West New Territories Landfill Extension (WENTX) Date, Time & Assembly Venue 5 December 2026, 09:00am – 12:00nn WENTX Tuen Mun Site Programme Highlight The West New Territories Landfill Extension (WENTX) is a major environmental infrastructure project undertaken by the Environmental Protection Department to meet the waste disposal needs of Hong Kong. Located at Nim Wan, Tuen Mun, adjacent to the existing West New Territories Landfill, the project involves extensive site formation, reclamation, seawall construction, leachate management systems, and the development of engineered landfill cells. Under the NEC4 Design, Build and Operate (DBO) contract, the project adopts innovative design approaches, including a deep bowl configuration to optimise utilisation of land while minimising environmental and visual impacts. A key highlight of this technical visit will be the leachate treatment facilities at WENTX, where participants will gain insights into the design, treatment processes, advanced treatment technologies and engineering challenges associated with managing landfill leachate. The visit will also provide opportunity to understand large-scale landfill development in a sensitive coastal environment, including site formation works, liner construction, sustainable waste management infrastructure and environmental protection measures, etc. The technical visit will commence with a project presentation covering the background, scope of works, key engineering challenges and current progress and followed by a guided site walk to the designated areas of the leachate treatment facilities. Participants will also be able to appreciate the scale of the landfill development in progress. Fee Free of charge Registration & Enquiries - Participants must hold a valid Green Card and bring their own Personal Protective Equipment (including safety helmet, reflective vest, and safety shoes) for site access. - The number of participants is limited to 20, on a first-come,",
    "venueSource": "event_detail",
    "division": "Civil Division",
-   "civil_related": true
+   "civil_related": true,
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a5789f9eee521",
@@ -6588,7 +6636,8 @@
    "venue": "Factory in Jinwan District, Zhuhai, Guangdong, China",
    "description": "Technical Visit to ATAL Design and Manufacture Center in Zhuhai Date: 5 December 2026 (Saturday) Time: 9:00am – 5:30pm (Registration: 8:45am, assembly at Kowloon Tong Station) Venue: Factory in Jinwan District, Zhuhai, Guangdong, China Programme Highlights: Hong Kong Government has been taking lead in adopting the advanced construction technologies including Multi-trade integrated Mechanical, Electrical and Plumbing (MiMEP) in the public works, and the MiMEP installation has now been extending to private projects. ATAL Building Services Engineering Limited is one of the pioneers in this field and established MiMEP Design & Manufacturing Centre as well as MiMEP High Productivity Research Centre in Zhuhai. The workshop has five production lines and ten functional areas, manufacturing the products in support of Hong Kong’s Modular Integrated Construction. During the visit, members will have the opportunity to see the production lines, and share the project experience with ATAL representatives on MiMEP technology and installation. Application Fee: This technical visit is free of charge Language: Cantonese with English Terminology CPD Certificate: CPD attendance certificate (6-hour credit) will be distributed to the participants after the visit by email. The organizer reserves the right to disqualify and terminate those non-properly registered participants to attend the visit. Registration & Enquiry: The visit is free of charge and prior registration is required. For registration, please register via the enrolment website: https://forms.gle/QFJz8Z5juDkk1WvcA The maximum number of participants is 30. Registration will be accepted on a first-come-first-served basis and priority will be given to members of organizers. Successful members will be informed by confirmation emails not later than 24 November 2026 . For any enquiries, please contact Mr. Rocky Fung at 9864 8797 or email: hkiebsd.seminar@gmail.com.",
    "venueSource": "event_detail",
-   "division": "Building Services Division"
+   "division": "Building Services Division",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "adcd2fbde63bb",
@@ -6660,8 +6709,8 @@
   },
   {
    "id": "ac9369b2c4304",
-   "name": "OH Conference with Heart Caring Charter Signing Ceremony - “Caring Hearts at Work: Preventing Cardiovascular and Cerebrovascular Diseases” [Attend in person]",
-   "org": "OSHC",
+   "name": "OH Conference with Heart Caring Charter Signing Ceremony - \"Caring Hearts at Work: Preventing Cardiovascular and Cerebrovascular Diseases\" [Attend in person]",
+   "org": "Occupational Safety and Health Council",
    "date": "2026-12-07",
    "time": "",
    "hrs": null,
@@ -6675,15 +6724,18 @@
    "region": "HK",
    "online": null,
    "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
    "auto": true,
    "mode": "FACE_TO_FACE",
    "sources": [
-    "OSHC Seminars & Conferences"
+    "公務員事務局 職安健活動 (勞工處/OSHC)"
    ],
    "merged_sources": [
-    "OSHC Seminars & Conferences"
+    "公務員事務局 職安健活動 (勞工處/OSHC)"
+   ],
+   "merge_conflicts": [
+    "mode"
    ],
    "registration": {
     "mechanism": "REGISTRATION_CLOSED",
@@ -6838,6 +6890,10 @@
    "source": "HKGBC 綠建環評",
    "group": "HKGBC",
    "auto": true,
+   "venue": "深圳大學科技大樓 （地址：廣東省深圳市南山區南海大道3688號）",
+   "modeText": "深圳大學科技大樓 （地址：廣東省深圳市南山區南海大道3688號）",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
@@ -6911,8 +6967,8 @@
   },
   {
    "id": "a171d613d3cba",
-   "name": "Online Open Seminar on Professional Ethics and Integrity of Safety Officers",
-   "org": "OSHC",
+   "name": "Online Open Seminar on \"Professional Ethics and Integrity of Safety Officers\"",
+   "org": "Occupational Safety and Health Council",
    "date": "2026-12-08",
    "time": "",
    "hrs": null,
@@ -6922,21 +6978,21 @@
    "disc": [
     "General"
    ],
-   "url": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=8741",
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
    "region": "HK",
-   "online": true,
+   "online": null,
    "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
    "auto": true,
    "mode": "ONLINE",
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=8741",
-    "status": "CLOSED",
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
+    "status": "OPEN",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
+    "discoveryMethod": "event_url_oshc_activity"
    }
   },
   {
@@ -6964,8 +7020,8 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -7330,8 +7386,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026).pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -7370,6 +7426,41 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal"
+   }
+  },
+  {
+   "id": "a2f254477f30c",
+   "name": "AI 令建築師及測量師失業兼要 AI (捱) 世界 ?",
+   "org": "HKIS",
+   "date": "2026-12-10",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6892",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "YSG",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -7834,7 +7925,8 @@
    "description": "香港工程導賞行系列（CV26-04） 粉嶺龍躍頭村外一帶的創新工程：1. S960超高強度鋼建造行人天橋； 2. 無障礙通道升降塔的創新建造方法； 3. 河道的綠化維護水道 Registration Link: https://forms.gle/F92S5UPL3J2WB6AG6",
    "venueSource": "event_detail",
    "division": "Civil Division",
-   "civil_related": true
+   "civil_related": true,
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a7f2a91625f59",
@@ -8063,9 +8155,9 @@
    "org": "HKICM",
    "date": "2026-12-12",
    "time": "10:00-12:00",
-   "hrs": 2.0,
-   "hrs_est": true,
-   "hrs_source": "duration",
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "H&S",
    "disc": [
     "General"
@@ -8087,6 +8179,44 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "Civil Aviation Department Headquarters – Aviation Education Path, Hong Kong International Airport",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a53599c80cff4",
+   "name": "Visit to TGT Smart Data Centre: AIoT Powering Hong Kong’s Digital Future",
+   "org": "HKIS",
+   "date": "2026-12-12",
+   "time": "10:15-11:45",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6897",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "No.22, Chun Cheong Street, Tseung Kwan O Industrial Estate, Hong Kong",
+   "modeText": "No.22, Chun Cheong Street, Tseung Kwan O Industrial Estate, Hong Kong",
+   "attendanceMode": "No.22, Chun Cheong Street, Tseung Kwan O Industrial Estate, Hong Kong",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -8417,6 +8547,35 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "afc8e979ff3df",
+   "name": "Seminar on \"Prevention and Handling of Workplace Violence\"",
+   "org": "Civil Service Bureau",
+   "date": "2026-12-14",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.csb.gov.hk/english/oshcs/events/files/1412.2026R.pdf",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.csb.gov.hk/english/oshcs/events/files/1412.2026R.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "PDF_FLYER",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_pdf_flyer"
+   }
+  },
+  {
    "id": "afeae72bf67f8",
    "name": "Global BIM Manager Professional Training Course",
    "org": "HKIE",
@@ -8446,9 +8605,44 @@
    }
   },
   {
+   "id": "aa259c23b4a85",
+   "name": "Building Sustainable Communities at Scale: Lessons from Swire Properties for Urban Development",
+   "org": "HKIS",
+   "date": "2026-12-14",
+   "time": "18:30-20:00",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6898",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "HKIS",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
    "id": "ad3a9fe5e7c86",
-   "name": "Online Open Seminar on Safety for Marine Industry and Coastal Land-based Construction Work",
-   "org": "OSHC",
+   "name": "Online Open Seminar on \"Safety for Marine Industry and Coastal Land-based Construction Work\"",
+   "org": "Occupational Safety and Health Council",
    "date": "2026-12-15",
    "time": "",
    "hrs": null,
@@ -8458,21 +8652,110 @@
    "disc": [
     "General"
    ],
-   "url": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=7429",
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
    "region": "HK",
-   "online": true,
+   "online": null,
    "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
    "auto": true,
    "mode": "ONLINE",
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=7429",
-    "status": "CLOSED",
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
+    "status": "OPEN",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
+    "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
+   "id": "a0467cfef1c08",
+   "name": "Essentials of NEC4 Engineering Construction Contract (ECC)",
+   "org": "HKIE",
+   "date": "2026-12-15",
+   "time": "09:00-17:00",
+   "hrs": 8.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/cpd-courses/essentials-of-nec4-engineering-construction-contract-ecc-4/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE CPD Calendar",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeePTX0FOAtykLZya98GGUnHNJ6Qep2vSFutiZq7H1TLTyNkQ/viewform",
+    "formId": "1FAIpQLSeePTX0FOAtykLZya98GGUnHNJ6Qep2vSFutiZq7H1TLTyNkQ",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1848171669",
+      "profileField": "englishName",
+      "label": "English Name (same as appeared on the certificate)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.269026720",
+      "profileField": "organisation",
+      "label": "Company",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1605964021",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.726516072",
+      "profileField": null,
+      "label": "Address",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1185874682",
+      "profileField": "phone",
+      "label": "Mobile",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.505595179",
+      "profileField": null,
+      "label": "",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.111158153",
+      "profileField": null,
+      "label": "Have you participated in other workshops organized by the organizer?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.848084745",
+      "profileField": null,
+      "label": "How did you know about this workshop?",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,in_detail"
    }
   },
   {
@@ -8480,10 +8763,10 @@
    "name": "Environment and Conservation Fund Green Building Education and Capacity Building Programmes - Micro-credential Topical Course - Building Whole Life Cycle Carbon Assessment (WLCA): From Data to Report (Hands-on Workshop)",
    "org": "HKGBC",
    "date": "2026-12-15",
-   "time": "",
-   "hrs": null,
+   "time": "16:00-18:00",
+   "hrs": 2,
    "hrs_est": false,
-   "hrs_source": "not_stated",
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "General"
@@ -8495,6 +8778,10 @@
    "source": "HKGBC 綠建環評",
    "group": "HKGBC",
    "auto": true,
+   "venue": "Room 109-110, Jockey Club Environmental Building (Address: 77 Tat Chee Avenue, Kowloon Tong) or Online",
+   "modeText": "Room 109-110, Jockey Club Environmental Building (Address: 77 Tat Chee Avenue, Kowloon Tong) or Online",
+   "venueSource": "event_detail",
+   "mode": "HYBRID",
    "registration": {
     "mechanism": "MICROSOFT_FORMS",
     "destination": "https://forms.cloud.microsoft/r/dHHfUqmRNq",
@@ -8509,10 +8796,10 @@
    "name": "SCCT-HKCI - Joint SCCT-HKCI International Conference on Concrete Technologies 2026",
    "org": "HKGBC",
    "date": "2026-12-16",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
+   "time": "08:30-17:30",
+   "hrs": 9.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
    "type": "Technical",
    "disc": [
     "General"
@@ -8524,6 +8811,8 @@
    "source": "HKGBC 綠建環評",
    "group": "HKGBC",
    "auto": true,
+   "venue": "Chiang Chen Studio Theatre, The Hong Kong Polytechnic University",
+   "venueSource": "event_detail",
    "registration": {
     "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
@@ -8608,8 +8897,8 @@
    "date": "2026-12-16",
    "time": "18:30-20:00",
    "hrs": 1.5,
-   "hrs_est": true,
-   "hrs_source": "duration",
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -8621,6 +8910,9 @@
    "source": "HKICM Learning / CPD",
    "group": "HKICM",
    "auto": true,
+   "venue": "1) Chan Yat Mei Sophie Room, 9/F, HKIE Headquarters",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSegfzOVwyPqjKskPm5iiTv3sR8UN1RkC4WNI2q9Dx_RZu4OoQ/viewform",
@@ -8631,6 +8923,35 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_google_forms,pos_text"
+   }
+  },
+  {
+   "id": "a29e4c0f7f483",
+   "name": "Seminar on \"Prevention of Slip, Trip or Fall Accidents\"",
+   "org": "Civil Service Bureau",
+   "date": "2026-12-17",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.csb.gov.hk/english/oshcs/events/files/17122026R.pdf",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.csb.gov.hk/english/oshcs/events/files/17122026R.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "PDF_FLYER",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_pdf_flyer"
    }
   },
   {
@@ -8676,8 +8997,8 @@
    "date": "2026-12-17",
    "time": "19:00-20:30",
    "hrs": 1.5,
-   "hrs_est": true,
-   "hrs_source": "duration",
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "Civil"
@@ -8805,12 +9126,15 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_google_forms,pos_text"
-   }
+   },
+   "venue": "Lecture Theatre (G/F), Hong Kong Institute of Construction - Kowloon Bay Campus, 44 Tai Yip Street, Kowloon Bay, Kowloon",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a47c547b943f8",
    "name": "[Joyful@Healthy Workplace, Property Management, Environmental Hygiene and Recycling Safety and Health Committee] Security Guards: Stretch and Kick Away Lower Limb Strain Online Seminar",
-   "org": "OSHC",
+   "org": "Occupational Safety and Health Council",
    "date": "2026-12-18",
    "time": "",
    "hrs": null,
@@ -8822,10 +9146,10 @@
    ],
    "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9954",
    "region": "HK",
-   "online": true,
+   "online": null,
    "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
    "auto": true,
    "mode": "ONLINE",
    "registration": {
@@ -9129,6 +9453,125 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "aeb3ad5d38d32",
+   "name": "Technical Visit to the Shenzhen Metro Line 27 Phase 1 Construction Site (Contract Section 3) and the SUCDRI, a member institute of STEC",
+   "org": "Geotechnical Division",
+   "date": "2026-12-19",
+   "time": "08:00-17:00",
+   "hrs": 9.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "Geotechnical",
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b10d8ff1f1d426669d13c40/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSe0hYkrWZ1Jutl9s98NoHLjN7ROchNeMw5emR59-ihL-T_q8w/viewform",
+    "formId": "1FAIpQLSe0hYkrWZ1Jutl9s98NoHLjN7ROchNeMw5emR59-ihL-T_q8w",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.2092238618",
+      "profileField": null,
+      "label": "Title",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1709888890",
+      "profileField": null,
+      "label": "Surname",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1123857323",
+      "profileField": null,
+      "label": "Given name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1956352447",
+      "profileField": null,
+      "label": "Other name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1800253030",
+      "profileField": "phone",
+      "label": "Mobile no.",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1556369182",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.479301265",
+      "profileField": "organisation",
+      "label": "Organization",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.588393791",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1069594645",
+      "profileField": "hkieNumber",
+      "label": "HKIE membership no. \nFill in \"NA\" if you are not a member.",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.219579542",
+      "profileField": "primaryDiscipline",
+      "label": "Division (e.g. Geo.)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.2109138769",
+      "profileField": null,
+      "label": "Confirmation\nPlease carefully check all information provided above is correct before click on \"Submit\".",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Shenzhen Metro Line 27 construction site, followed by the SUCDRI, a member institute of STEC. Lunch and Transportation between Hong Kong and Shenzhen will be ar",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Programme Highlights: Contract Section 3 comprises Xuefu Hospital Station, Southern University of Science and Technology (SUSTech) Station and three tunnel sections. SUSTech is a two-level underground station with a central row of columns. Of its 503.95 m length, 106 m will be assembled from 53 rings of nine precast components each. The first precast base slab was installed recently. Beyond SUSTech, twin bored TBM tunnels will run northeast to Changlingpi Station. The right-hand bore will be about 1,036 m long and the left-hand bore 797 m. Both will have an internal diameter of 5.5 m. The tunnel boring machine for the left-hand tunnel is scheduled to launch on 1st quarter of 2027. Following the visit to Contract Section 3, participants will visit SUCDRI (Shanghai Urban Construction Design & Research Institute (Group) Co., Ltd.), the core design and consulting arm of Shanghai Tunnel Engineering Co., Ltd. (STEC). SUCDRI is one of only six design groups in China holding the ‘Three Comprehensive Grade-A plus Urban–Rural Planning Grade-A’ qualifications, covering engineering design, survey, consulting and planning. The visit will provide an opportunity to learn about SUCDRI’s professional expertise and experience in urban rail and underground infrastructure design, and to exchange views with its technical team. Registration & Enquiries Places are limited to 40. Please register in advance using the link below or the QR code on the right. The organiser will send the meeting time and assembly point to successful applicants. https://forms.gle/Jtm5xLfhPD4GFJiL7 Fee A contribution of approximately HK$200 per person is required to cover the return journey between Hong Kong and Shenzhen. The final amount is subject to confirmation. Reminder i) Attendees must hold a valid return home card “回鄉證” or passport with visa to Mainland. ii) Candidates may need to purchase travel insurance for their own if necessary. Please check your travel documents for the return journey and follow the",
+   "venueSource": "event_detail",
+   "division": "Geotechnical Division",
+   "civil_related": true,
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a4457f0feec8a",
    "name": "Technical Visit to Lift and Pedestrian Walkway System between Pik Wan Road and Lei Yue Mun Road, Yau Tong (Contract No. CV/2023/03)",
    "org": "Civil Division",
@@ -9248,7 +9691,8 @@
    "description": "Technical Visit to Lift and Pedestrian Walkway System between Pik Wan Road and Lei Yue Mun Road, Yau Tong (Contract No. CV/2023/03) Date, Time & Assembly Venue 19 December 2026, 09:00am – 11:00am Yau Tong Construction Site Programme Highlight The Site Formation and Infrastructure Works for Public Housing Developments at Pik Wan Road, Yau Tong is a major CEDD project designed to provide formed land and supporting infrastructure for the future public housing developments in the area. The project comprises two contracts. Contract No. CV/2019/03 covers site formation works, construction of associated retaining structures and slopes, road widening and improvement works, as well as ancillary drainage, sewerage, water supply and landscaping works, in which completed in 2024. Contract No. CV/2023/03 involves the construction of a Lift and Pedestrian Walkway System between Pik Wan Road and Lei Yue Mun Road, including three lift towers, three footbridges and connecting footpaths, to enhance pedestrian connectivity in the district. The project presents several engineering challenges arising from the constrained urban site, varying ground conditions, interface with other projects, and the need to minimise disruption to nearby residents and road users. Participants will gain insights into the design and construction approaches adopted for the retaining structures, slope works, road improvement works, and the pedestrian connectivity solutions. The technical visit will commence with a project presentation covering the background, scope of works, key engineering challenges and current progress, followed by a guided site walk to observe the major construction activities in progress, and conclude with an on-site Q&A session with the project team. Fee Free of charge Registration & Enquiries - Participants must hold a valid Green Card and bring their own Personal Protective Equipment (including safety helmet, reflective vest, and safety shoes) for site access. - Due to the limited work",
    "venueSource": "event_detail",
    "division": "Civil Division",
-   "civil_related": true
+   "civil_related": true,
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "ae9ee9e2ca741",
@@ -9409,6 +9853,64 @@
    "venueSource": "event_detail",
    "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "ad0205a256a95",
+   "name": "Talk on \"Infection Control in the Workplace\"",
+   "org": "Labour Department",
+   "date": "2026-12-21",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "PDF_FLYER",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_pdf_flyer"
+   }
+  },
+  {
+   "id": "a3bbebd7dbc9f",
+   "name": "Seminar on \"Chemical Safety in the Workplace and Personal Protective Equipment\"",
+   "org": "Civil Service Bureau",
+   "date": "2026-12-21",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.csb.gov.hk/english/oshcs/events/files/21122026R.pdf",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.csb.gov.hk/english/oshcs/events/files/21122026R.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "PDF_FLYER",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_pdf_flyer"
+   }
   },
   {
    "id": "a30a0eec7f93c",
@@ -9614,8 +10116,8 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -9721,9 +10223,9 @@
    "org": "OSHC",
    "date": "2027-01-05",
    "time": "",
-   "hrs": null,
+   "hrs": 1.5,
    "hrs_est": false,
-   "hrs_source": "not_stated",
+   "hrs_source": "organiser",
    "type": "H&S",
    "disc": [
     "General"
@@ -9735,6 +10237,9 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
    "mode": "ONLINE",
    "registration": {
     "mechanism": "OSHC_PORTAL",
@@ -9819,6 +10324,41 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal"
+   }
+  },
+  {
+   "id": "a29502a782c83",
+   "name": "Agentic AI Applications in Quantity Surveying",
+   "org": "HKIS",
+   "date": "2027-01-05",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6905",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "QSD",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -9966,8 +10506,8 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -9990,6 +10530,76 @@
    "source": "HKIS CPD",
    "group": "HKIS",
    "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
+   "id": "a5755ebbfd64e",
+   "name": "參觀上海中海慧智廣場項目C65科研樓宇",
+   "org": "HKIS",
+   "date": "2027-01-09",
+   "time": "10:00-12:00",
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6901",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "徐匯區龍啟路588號辦公大堂（地鐵11號線雲錦路4號口出站步行800米即達)",
+   "modeText": "徐匯區龍啟路588號辦公大堂（地鐵11號線雲錦路4號口出站步行800米即達)",
+   "attendanceMode": "徐匯區龍啟路588號辦公大堂（地鐵11號線雲錦路4號口出站步行800米即達)",
+   "venueSource": "event_detail",
+   "division": "HKIS",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
+   "id": "ac2af90b897e4",
+   "name": "Visit to International Gateway Centre (IGC)",
+   "org": "HKIS",
+   "date": "2027-01-09",
+   "time": "10:00-12:00",
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6899",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "1 Wui Man Road, West Kowloon, Hong Kong",
+   "modeText": "1 Wui Man Road, West Kowloon, Hong Kong",
+   "attendanceMode": "1 Wui Man Road, West Kowloon, Hong Kong",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
@@ -10059,8 +10669,8 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -10236,14 +10846,84 @@
    }
   },
   {
+   "id": "aed9dbf72a91b",
+   "name": "物業設施管理從保養開『齒』",
+   "org": "HKIS",
+   "date": "2027-01-11",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6908",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "By online media - ZOOM",
+   "modeText": "By online media - ZOOM",
+   "attendanceMode": "By online media - ZOOM",
+   "venueSource": "event_detail",
+   "division": "HKIS",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
+   "id": "a5c1a4f92b218",
+   "name": "QSD PQSL Contract Administration Series 2027 (1) – Time Is Money? Understanding EOT and Prolongation Cost Claims",
+   "org": "HKIS",
+   "date": "2027-01-11",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6904",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "By online media - ZOOM",
+   "modeText": "By online media - ZOOM",
+   "attendanceMode": "By online media - ZOOM",
+   "venueSource": "event_detail",
+   "division": "QSD",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
    "id": "ad8d16b0912fa",
    "name": "Online Open Seminar on Innovative Applications of Drones in OSH",
    "org": "OSHC",
    "date": "2027-01-12",
    "time": "",
-   "hrs": null,
+   "hrs": 1.5,
    "hrs_est": false,
-   "hrs_source": "not_stated",
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "General"
@@ -10255,6 +10935,9 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
    "mode": "ONLINE",
    "registration": {
     "mechanism": "OSHC_PORTAL",
@@ -10428,8 +11111,8 @@
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -10465,24 +11148,29 @@
    }
   },
   {
-   "id": "a81978cd22836",
+   "id": "a338315486362",
    "name": "Physical Seminar on Work and Cardiovascular and Cerebrovascular Diseases (14/1/2027)",
    "org": "OSHC",
    "date": "2027-01-14",
    "time": "19:00-21:30",
-   "hrs": 2.5,
-   "hrs_est": true,
+   "hrs": 1.25,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "General"
    ],
    "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
    "region": "HK",
-   "online": false,
+   "online": null,
    "free": null,
-   "source": "OSHC 職安局 研討會",
+   "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
+   "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
+   "modeText": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
@@ -10492,14 +11180,18 @@
     "discoveryMethod": "oshc_activity_closed_text",
     "requiresManualCompletion": true
    },
-   "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
    "sources": [
-    "OSHC 職安局 研討會",
-    "OSHC Seminars & Conferences"
+    "OSHC Seminars & Conferences",
+    "OSHC 職安局 研討會"
    ],
    "merged_sources": [
-    "OSHC 職安局 研討會",
-    "OSHC Seminars & Conferences"
+    "OSHC Seminars & Conferences",
+    "OSHC 職安局 研討會"
+   ],
+   "merged_fields": [
+    "name",
+    "time",
+    "registration"
    ]
   },
   {
@@ -10528,8 +11220,148 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
+   "id": "a346e27a18377",
+   "name": "Drainage Design in High Rise Buildings",
+   "org": "HKIS",
+   "date": "2027-01-15",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6907",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "By Online Media – Zoom",
+   "modeText": "By Online Media – Zoom",
+   "attendanceMode": "By Online Media – Zoom",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
+   "id": "aabbc4e5a7dc7",
+   "name": "[Online ZOOM Option] Principle of fire protection and product selection",
+   "org": "HKIS",
+   "date": "2027-01-16",
+   "time": "09:00-10:00",
+   "hrs": 1,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6909",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "By online media - ZOOM",
+   "modeText": "By online media - ZOOM",
+   "attendanceMode": "By online media - ZOOM",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
+   "id": "a546a941b8543",
+   "name": "[Face-to-face Option] Making Construction Better through Installation safety & Quality Assurance",
+   "org": "HKIS",
+   "date": "2027-01-16",
+   "time": "09:00-12:00",
+   "hrs": 2.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6895",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "Unit B, Ground Floor, Yau Tak Industrial Bldg, 10 Tin Hau Road, Tuen Mun",
+   "modeText": "Unit B, Ground Floor, Yau Tak Industrial Bldg, 10 Tin Hau Road, Tuen Mun",
+   "attendanceMode": "Unit B, Ground Floor, Yau Tak Industrial Bldg, 10 Tin Hau Road, Tuen Mun",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
+   "id": "af18d8136096e",
+   "name": "Site Visit - HKBH East Kowloon Medical Centre",
+   "org": "HKIS",
+   "date": "2027-01-16",
+   "time": "11:00-13:00",
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6903",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "HKBH East Kowloon Medical Centre, 8 Yan Yip Street, Kwun Tong, Kowloon",
+   "modeText": "HKBH East Kowloon Medical Centre, 8 Yan Yip Street, Kwun Tong, Kowloon",
+   "attendanceMode": "HKBH East Kowloon Medical Centre, 8 Yan Yip Street, Kwun Tong, Kowloon",
+   "venueSource": "event_detail",
+   "division": "PFMD",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -10708,9 +11540,9 @@
    "org": "OSHC",
    "date": "2027-01-19",
    "time": "",
-   "hrs": null,
+   "hrs": 1,
    "hrs_est": false,
-   "hrs_source": "not_stated",
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "General"
@@ -10722,6 +11554,9 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
    "mode": "ONLINE",
    "registration": {
     "mechanism": "OSHC_PORTAL",
@@ -10835,10 +11670,10 @@
    "name": "Online Open Seminar on Professional Ethics and Integrity of Safety Officers",
    "org": "OSHC",
    "date": "2027-01-26",
-   "time": "",
-   "hrs": null,
+   "time": "18:45-20:00",
+   "hrs": 1.25,
    "hrs_est": false,
-   "hrs_source": "not_stated",
+   "hrs_source": "organiser",
    "type": "H&S",
    "disc": [
     "General"
@@ -10850,25 +11685,29 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
-   "mode": "ONLINE",
    "registration": {
     "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=8741",
     "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE"
   },
   {
    "id": "a1f6c5e20e35e",
    "name": "Visit to Christ The King Chapel (基督君王小堂)",
-   "org": "HKIS CPD",
+   "org": "HKIS",
    "date": "2027-01-30",
-   "time": "",
-   "hrs": null,
+   "time": "09:00-12:00",
+   "hrs": 3,
    "hrs_est": false,
-   "hrs_source": "not_stated",
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "General"
@@ -10876,18 +11715,25 @@
    "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6896",
    "region": "HK",
    "online": null,
-   "free": null,
+   "free": false,
    "source": "HKIS CPD",
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "UNKNOWN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
+    "discoveryMethod": "page_no_candidate",
+    "requiresManualCompletion": true
+   },
+   "venue": "No. 33 Caroline Hill Road, Causeway Bay, Hong Kong",
+   "modeText": "No. 33 Caroline Hill Road, Causeway Bay, Hong Kong",
+   "attendanceMode": "No. 33 Caroline Hill Road, Causeway Bay, Hong Kong",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a8238b916ed80",
@@ -10943,8 +11789,8 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -10972,8 +11818,43 @@
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_scan_pdf,pos_text"
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
+   }
+  },
+  {
+   "id": "ad4ad3be65782",
+   "name": "QSD PQSL Estimating Series 2027 (1) – Pre-Contract Estimates and Cost Plans",
+   "org": "HKIS",
+   "date": "2027-02-22",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6906",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "By online media - ZOOM",
+   "modeText": "By online media - ZOOM",
+   "attendanceMode": "By online media - ZOOM",
+   "venueSource": "event_detail",
+   "division": "QSD",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -11010,6 +11891,41 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal"
+   }
+  },
+  {
+   "id": "a1c98034d0790",
+   "name": "BIM and AI Applications for Quantity Surveyors",
+   "org": "HKIS",
+   "date": "2027-02-24",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6910",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "QSD",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "LOW",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
    }
   },
   {
@@ -11068,6 +11984,10 @@
    "source": "HKGBC 綠建環評",
    "group": "HKGBC",
    "auto": true,
+   "venue": "IMPACT Exhibition Centre, Bangkok, Thailand (Address: 99 Popular Road, Ban Mai, Pak Kret District, Nonthaburi 11120, Thailand)",
+   "modeText": "IMPACT Exhibition Centre, Bangkok, Thailand (Address: 99 Popular Road, Ban Mai, Pak Kret District, Nonthaburi 11120, Thailand)",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
