@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:41+08:00",
+ "updated": "2026-12-04T05:40+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -49,10 +49,10 @@
    "source": "CIC 建造業議會 Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "method": "playwright+cic-list",
    "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 7,
+   "raw_candidates": 6,
    "rejects": {
     "date_range": 5
    }
@@ -105,10 +105,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 44,
+   "n": 43,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 51,
+   "raw_candidates": 50,
    "rejects": {
     "social": 7
    }
@@ -161,13 +161,13 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 10,
+   "n": 9,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "paid": 1,
-    "date_range": 29
+    "date_range": 30
    }
   },
   {
@@ -217,10 +217,10 @@
    "source": "IStructE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 1,
+   "n": 3,
    "method": "generic",
    "page_title": "Events - The Institution of Structural Engineers",
-   "raw_candidates": 2,
+   "raw_candidates": 4,
    "rejects": {
     "date_range": 1
    }
@@ -783,7 +783,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -839,7 +839,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026).pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -1204,7 +1204,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -2448,7 +2448,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -2784,7 +2784,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -4751,7 +4751,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -5023,7 +5023,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -7016,7 +7016,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -7382,7 +7382,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026).pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -10112,7 +10112,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -10502,7 +10502,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -10665,7 +10665,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -11107,7 +11107,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -11149,10 +11149,10 @@
   },
   {
    "id": "a338315486362",
-   "name": "Physical Seminar on Work and Cardiovascular and Cerebrovascular Diseases (14/1/2027)",
+   "name": "Physical Seminar on Work and Cardiovascular and Cerebrovascular Diseases",
    "org": "OSHC",
    "date": "2027-01-14",
-   "time": "19:00-21:30",
+   "time": "",
    "hrs": 1.25,
    "hrs_est": false,
    "hrs_source": "organiser",
@@ -11177,22 +11177,8 @@
     "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
-    "requiresManualCompletion": true
-   },
-   "sources": [
-    "OSHC Seminars & Conferences",
-    "OSHC 職安局 研討會"
-   ],
-   "merged_sources": [
-    "OSHC Seminars & Conferences",
-    "OSHC 職安局 研討會"
-   ],
-   "merged_fields": [
-    "name",
-    "time",
-    "registration"
-   ]
+    "discoveryMethod": "oshc_activity_closed_text"
+   }
   },
   {
    "id": "a6b96c1a86c53",
@@ -11216,7 +11202,7 @@
    "auto": true,
    "mode": "ONLINE",
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -11568,6 +11554,35 @@
    }
   },
   {
+   "id": "a96b1f7a01a1d",
+   "name": "President's inaugural address 2027",
+   "org": "IStructE Events",
+   "date": "2027-01-21",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.istructe.org/events/hq/2027/president-inaugural-address/",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "IStructE Events",
+   "group": "IStructE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "a337dd90b7acb",
    "name": "2027 Semiconductor Asia AI Summit (SAAIS)",
    "org": "Other Organiser(s)",
@@ -11765,6 +11780,35 @@
    }
   },
   {
+   "id": "a94fc85f1105c",
+   "name": "Resilient leadership: thriving in the face of uncertainty - February 2027",
+   "org": "IStructE Events",
+   "date": "2027-02-02",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.istructe.org/events/hq/2027/resilient-leadership/",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "IStructE Events",
+   "group": "IStructE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "aaa0148f364a4",
    "name": "QSD PQSL Estimating Series 2027 (1) – Pre-Contract Estimates and Cost Plans",
    "org": "HKIS CPD",
@@ -11785,7 +11829,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
@@ -11814,7 +11858,7 @@
    "group": "HKIS",
    "auto": true,
    "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": "https://www.hkis.org.hk/en/pdf/Standard_Reservation_Form_2026.pdf",
     "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
