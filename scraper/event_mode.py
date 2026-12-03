@@ -148,10 +148,11 @@ ENGLISH_STREET_RE = re.compile(
 )
 NAMED_PLACE_RE = re.compile(
     r"演講廳|講座室|職業健康診所|太空館|圖書館|會議展覽中心|會展中心|"
-    r"培訓中心|會議室|會議廳|"
+    r"培訓中心|會議室|會議廳|工廠|廠房|堆填區|交匯處|工地|"
     r"\bconvention\s+cent(?:re|er)\b|\bexhibition\s+cent(?:re|er)\b|"
     r"\bauditorium\b|\blecture\s+(?:room|theatre|theater|hall)\b|"
-    r"\b(?:training|conference)\s+cent(?:re|er)\b|\bconference\s+room\b",
+    r"\b(?:training|conference)\s+cent(?:re|er)\b|\bconference\s+room\b|"
+    r"\bfactory\b|\blandfill\b|\bplant\b|\bshipyard\b|\bsite\b",
     re.I,
 )
 LECTURE_ROOM_RE = re.compile(
