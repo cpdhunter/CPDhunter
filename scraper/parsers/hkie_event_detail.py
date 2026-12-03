@@ -52,6 +52,7 @@ DIVISION_MAP = (
     ("building division", ["Building"]),
     ("civil division", ["Civil"]),
     ("mechanical division", ["Mechanical"]),
+    ("information technology division", ["Information"]),
     ("information division", ["Information"]),
     ("fire division", ["Fire"]),
     ("gas division", ["Gas"]),
