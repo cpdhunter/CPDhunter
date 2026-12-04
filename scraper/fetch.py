@@ -1986,6 +1986,20 @@ def merge_confirmed_duplicates(preferred, other):
         for key in ("modeText", "attendanceMode"):
             if other.get(key) not in (None, ""):
                 out[key] = other[key]
+    elif (
+        o_rank >= p_rank
+        and o_mode not in (None, "", "UNKNOWN")
+        and out.get("mode") in (None, "", "UNKNOWN")
+        and other.get("mode") not in (None, "", "UNKNOWN")
+    ):
+        # Prefer an explicit mode from the peer when the survivor only has
+        # inferred venue-level evidence and no stamped mode yet.
+        out["mode"] = other.get("mode")
+        if "mode" not in merged_fields:
+            merged_fields.append("mode")
+        for key in ("modeText", "attendanceMode"):
+            if other.get(key) not in (None, ""):
+                out[key] = other[key]
 
     # HOURS: official stated > estimated > unknown. Official 1h is not replaced by estimated 2h.
     if _hours_score(other) > _hours_score(out):
