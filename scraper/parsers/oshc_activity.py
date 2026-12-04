@@ -345,28 +345,51 @@ def parse_oshc_activity_detail(html: str) -> Dict[str, Any]:
     hours = parse_oshc_official_hours(cpd_s or text)
     from fetch import parse_date, parse_time_range  # type: ignore
 
-    time_clean = re.sub(r"\([^)]*\)", " ", time_s) if time_s else ""
-    trange = parse_time_range(time_clean) if time_clean.strip() else None
+    # Official LbTime may wrap the range in parentheses, e.g.
+    # "(6:45-8:00 PM) (Registration time start at 6:40 p.m.)".
+    # Never strip every (...) first — that deletes the real start/end.
+    # Drop registration-open phrases, then extract the first clock range.
+    time_work = time_s or ""
+    time_work = re.sub(
+        r"(?i)\(?\s*registration(?:\s+time)?\s+starts?\s+at\s+[^)]*\)?",
+        " ",
+        time_work,
+    )
+    time_work = re.sub(r"(?i)\bregistration(?:\s+time)?\s+starts?\s+at\b.*$", " ", time_work)
+    start_t, end_t = _extract_times(time_work)
+    trange = (start_t, end_t) if start_t and end_t else None
+    if trange is None and time_work.strip():
+        # Fallback for formats parse_time_range already understands.
+        time_clean = re.sub(r"\((?![^)]*\d:\d)[^)]*\)", " ", time_work)
+        trange = parse_time_range(time_clean) if time_clean.strip() else None
     mode = None
-    low = (venue + " " + text[:800]).lower()
     title = ""
     h = soup.find(["h1", "h2"])
     if h:
         title = h.get_text(" ", strip=True)
-    if re.search(r"(?i)\[attend in person\]|實體|physical seminar", title or text[:400]):
-        if re.search(r"(?i)\[attend online\]|online open seminar|網上公開", title or ""):
+    if not title:
+        title = _by_id("LbActivity", "LbTitle", "LbActName", "lblTitle")
+    mode_blob = " ".join(x for x in (title, venue, text[:800]) if x)
+    if re.search(r"(?i)\[attend in person\]|實體|physical seminar", mode_blob):
+        if re.search(r"(?i)\[attend online\]|online open seminar|網上公開", mode_blob):
             mode = "HYBRID"
         else:
             mode = "FACE_TO_FACE"
-    elif re.search(r"(?i)online open seminar|\[attend online\]|網上公開講座", title or text[:400]):
+    elif re.search(
+        r"(?i)online open seminar|\[attend online\]|網上公開講座|\bonline seminar\b",
+        mode_blob,
+    ):
         mode = "ONLINE"
     closed_s = _by_id("LbClosed")
+    closed_blob = f"{closed_s} {text}"
     closed = bool(
         re.search(
-            r"(?i)has been closed|application is closed|already closed|截止報名|已截止報名|名額已滿|額滿",
-            closed_s or "",
+            r"(?i)has been closed|application is closed|already closed|"
+            r"the seminar\s*/\s*conference is full|is full\.?$|"
+            r"截止報名|已截止報名|名額已滿|額滿",
+            closed_blob or "",
         )
-        and not re.search(r"(?i)will be closed on", closed_s or "")
+        and not re.search(r"(?i)will be closed on|enrolment will be closed", closed_s or "")
     )
     out: Dict[str, Any] = {
         "date": parse_date(date_s) if date_s else None,
