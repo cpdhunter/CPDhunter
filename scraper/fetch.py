@@ -1633,6 +1633,74 @@ def _title_sim(a, b):
     from difflib import SequenceMatcher
     return SequenceMatcher(None, na, nb).ratio()
 
+
+# Labour / CSB bilingual public-talk pairs. Same date + same clock time +
+# paired EN/ZH topic is strong identity without loosening the 0.90 title
+# threshold. Chinese/English title difference alone is never enough.
+_LABOUR_CSB_TOPIC_PAIRS = (
+    (("infection control",), ("感染控制",)),
+    (("manual handling", "back injur"), ("體力處理", "背部勞損")),
+    (("upper limb",), ("上肢勞損",)),
+    (("workplace violence",), ("職場暴力", "工作間暴力")),
+    (("slip", "trip", "fall"), ("滑倒", "絆倒", "跌倒")),
+    (("chemical safety",), ("化學品安全",)),
+    (("security guard",), ("保安員",)),
+)
+
+
+def _labour_csb_source_family(event):
+    org = _norm_org(event.get("org"))
+    if org in ("labour", "csb"):
+        return True
+    src = event.get("source") or ""
+    low = src.lower()
+    return (
+        "labour" in low
+        or "勞工" in src
+        or "公務員" in src
+        or "csb" in low
+        or "civil service" in low
+    )
+
+
+def _cjk_ratio(text):
+    s = text or ""
+    if not s:
+        return 0.0
+    return len(re.findall(r"[\u4e00-\u9fff]", s)) / max(len(s), 1)
+
+
+def _labour_csb_topic_pair(a_name, b_name):
+    a = (a_name or "").lower()
+    b = (b_name or "").lower()
+    for en_keys, zh_keys in _LABOUR_CSB_TOPIC_PAIRS:
+        en_hit_a = any(k in a for k in en_keys)
+        en_hit_b = any(k in b for k in en_keys)
+        zh_hit_a = any(k in (a_name or "") for k in zh_keys)
+        zh_hit_b = any(k in (b_name or "") for k in zh_keys)
+        if (en_hit_a and zh_hit_b) or (en_hit_b and zh_hit_a):
+            return True
+    return False
+
+
+def _bilingual_labour_csb_pair(a, b):
+    """True only with strong Labour/CSB bilingual corroboration."""
+    if not (_labour_csb_source_family(a) and _labour_csb_source_family(b)):
+        return False
+    if (a.get("date") or "") != (b.get("date") or ""):
+        return False
+    ta = (a.get("time") or "").strip()
+    tb = (b.get("time") or "").strip()
+    if not ta or not tb or ta != tb:
+        return False
+    na, nb = a.get("name") or "", b.get("name") or ""
+    # Require one predominantly CJK title and one Latin title.
+    ra, rb = _cjk_ratio(na), _cjk_ratio(nb)
+    if not ((ra >= 0.3 and rb < 0.15) or (rb >= 0.3 and ra < 0.15)):
+        return False
+    return _labour_csb_topic_pair(na, nb)
+
+
 def _strong_signal(a, b):
     ua, ub = a.get("url",""), b.get("url","")
     if ua and ub and ua == ub and ("event" in ua.lower() or "activity" in ua.lower() or "detail" in ua.lower()):
@@ -2011,7 +2079,8 @@ def dedup_events(events):
             # Same official activity ID on the same date/organiser is strong
             # identity, not a loosening of the 0.90 fuzzy title threshold.
             same_activity = bool(ida and idb and ida == idb)
-            if not same_activity:
+            bilingual = _bilingual_labour_csb_pair(e, o)
+            if not same_activity and not bilingual:
                 sim = _title_sim(e.get("name"), o.get("name"))
                 if sim < 0.90:
                     continue
