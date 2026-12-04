@@ -28,6 +28,7 @@ from title_quality import (
     title_quality_reason,
     CIC_EVENT_TYPE_LABELS,
 )
+from social_filter import reject_social_reason
 
 try:
     from playwright.sync_api import sync_playwright
@@ -142,6 +143,16 @@ def fetch_html(url, use_playwright=False, session=None):
         if r.status_code in (401,403,404): break
         time.sleep(5)
     raise StepError(last or "讀取網頁失敗")
+
+def fetch_bytes(url, session=None):
+    """GET public bytes (official flyers). Never login or submit."""
+    if not allowed(url):
+        raise StepError("robots.txt 唔准讀取")
+    http = session or requests
+    r = http.get(url, headers=HEADERS, timeout=40, verify=True)
+    if r.status_code != 200:
+        raise StepError(f"讀取檔案失敗：HTTP {r.status_code}")
+    return r.content
 
 def parse_date(s):
     if not s: return None
@@ -837,12 +848,16 @@ def extract_csb(soup, base):
             if len(tds) < 2: continue
             date_s = tds[0].get_text(strip=True)
             title = tds[1].get_text(strip=True)
+            # Never treat a time or date cell as the activity title.
+            if is_time_only_title(title) or is_date_only_title(title):
+                continue
             d = parse_date(date_s)
             if d and title:
                 a = tds[1].find("a", href=True)
                 href = (a.get("href") or "").strip() if a else ""
                 url = urljoin(base, href) if href else base
-                out.append({"title": title, "date": d, "url": url, "organizer": tds[2].get_text(strip=True) if len(tds)>2 else "CSB/Labour"})
+                organizer = tds[2].get_text(strip=True) if len(tds)>2 else "CSB/Labour"
+                out.append({"title": title, "date": d, "url": url, "organizer": organizer})
     return out
 
 
@@ -1088,10 +1103,8 @@ def clean(e, src, rejects, today=None):
         if src["region"] != "HK" and e.get("is_online") is False:
             rejects["overseas_physical"] = rejects.get("overseas_physical", 0) + 1
             return None
-        if any(x in title.lower() for x in ["dinner", "agm", "sport", "social", "gala", "banquet"]):
-            rejects["social"] = rejects.get("social", 0) + 1
-            return None
-        if re.search(r"(?i)\bparty\b|fun day|\bbouldering\b|\bcantopop\b|\bbadminton\b|table tennis", title):
+        social_reason = reject_social_reason(title, e.get("description") or "")
+        if social_reason:
             rejects["social"] = rejects.get("social", 0) + 1
             return None
         typ = e.get("type") or classify_rule(title)
@@ -1181,16 +1194,33 @@ def clean(e, src, rejects, today=None):
                 "discoveryMethod": "source_parser",
                 "requiresManualCompletion": True,
             }
+        if e.get("course_code"):
+            out["course_code"] = str(e["course_code"])[:32]
+        if e.get("registration_closing_date"):
+            out["registration_closing_date"] = str(e["registration_closing_date"])[:10]
         if e.get("registration_closed") is True:
             existing_reg = out.get("registration") if isinstance(out.get("registration"), dict) else {}
+            dest = existing_reg.get("destination")
+            if isinstance(dest, str) and re.search(r"Standard_Reservation_Form", dest, re.I):
+                dest = None
             out["registration"] = {
                 **existing_reg,
                 "mechanism": "REGISTRATION_CLOSED",
-                "destination": existing_reg.get("destination"),
+                "destination": dest,
                 "status": "CLOSED",
                 "sourceUrlClass": existing_reg.get("sourceUrlClass") or "OFFICIAL_LISTING",
                 "confidence": "HIGH",
                 "discoveryMethod": existing_reg.get("discoveryMethod") or "source_parser",
+                "requiresManualCompletion": True,
+            }
+        elif e.get("registration_open") is True and not out.get("registration"):
+            out["registration"] = {
+                "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+                "destination": None,
+                "status": "OPEN",
+                "sourceUrlClass": "OFFICIAL_LISTING",
+                "confidence": "HIGH",
+                "discoveryMethod": "source_parser",
                 "requiresManualCompletion": True,
             }
         # Optional evidence fields for conservative mode classification (non-PII).
@@ -1392,6 +1422,22 @@ def process_source(src):
     elif "csb.gov.hk" in url:
         raw = extract_csb(soup, url)
         method = "csb-table"
+        try:
+            from parsers.oshc_activity import enrich_oshc_activity_details, ACTIVITY_URL_RE
+            if any(ACTIVITY_URL_RE.search((e or {}).get("url") or "") for e in raw):
+                raw = enrich_oshc_activity_details(raw, lambda u: fetch_html(u, use_playwright=False))
+                method = "csb-table+oshc-detail"
+        except Exception as ex:
+            log(f"  csb oshc-detail enrich skipped: {type(ex).__name__}")
+        try:
+            from parsers.csb_pdf import enrich_csb_official_pdfs
+            raw = enrich_csb_official_pdfs(raw, fetch_bytes)
+            if method == "csb-table":
+                method = "csb-table+pdf"
+            else:
+                method = method + "+pdf"
+        except Exception as ex:
+            log(f"  csb pdf enrich skipped: {type(ex).__name__}")
     elif "oshsreg.gov.hk" in url or "labour.gov.hk" in url:
         raw = extract_labour(soup, url)
         method = "labour-list"
@@ -1560,11 +1606,22 @@ def process_source(src):
 
 def _norm_org(org):
     o = (org or "").lower()
-    if "oshc" in o or "職安局" in o:
+    if (
+        "oshc" in o
+        or "職安局" in o
+        or "occupational safety and health council" in o
+    ):
         return "oshc"
     if "csb" in o or "公務員" in o or "civil service" in o:
         return "csb"
+    if "labour" in o or "labor dept" in o or "勞工處" in o:
+        return "labour"
     return re.sub(r"[^a-z0-9]", "", o)[:40]
+
+def _oshc_activity_id(url):
+    m = re.search(r"(?i)activityid=(\d+)", url or "")
+    return m.group(1) if m else None
+
 
 def _norm_title(t):
     return re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", (t or "").lower())
@@ -1599,9 +1656,13 @@ def _strong_signal(a, b):
 def _prefer_source(a, b):
     sa = (a.get("source") or "").lower()
     sb = (b.get("source") or "").lower()
-    if "oshc seminars" in sa and ("公務員" in sb or "csb" in sb or "civil service" in sb):
+    def _oshc_family(s):
+        return "oshc" in s or "職安局" in s
+    def _csb_family(s):
+        return "公務員" in s or "csb" in s or "civil service" in s
+    if _oshc_family(sa) and _csb_family(sb):
         return a
-    if "oshc seminars" in sb and ("公務員" in sa or "csb" in sa or "civil service" in sa):
+    if _oshc_family(sb) and _csb_family(sa):
         return b
     def score(x):
         s = 0
@@ -1942,11 +2003,20 @@ def dedup_events(events):
                 continue
             if _norm_org(e.get("org")) != _norm_org(o.get("org")):
                 continue
-            sim = _title_sim(e.get("name"), o.get("name"))
-            if sim < 0.90:
+            # Different official activity IDs are different events
+            # (e.g. OH Conference attend-in-person vs attend-online).
+            ida, idb = _oshc_activity_id(e.get("url")), _oshc_activity_id(o.get("url"))
+            if ida and idb and ida != idb:
                 continue
-            if not _strong_signal(e, o):
-                continue
+            # Same official activity ID on the same date/organiser is strong
+            # identity, not a loosening of the 0.90 fuzzy title threshold.
+            same_activity = bool(ida and idb and ida == idb)
+            if not same_activity:
+                sim = _title_sim(e.get("name"), o.get("name"))
+                if sim < 0.90:
+                    continue
+                if not _strong_signal(e, o):
+                    continue
             preferred = _prefer_source(best, o)
             other = o if preferred is best else best
             best = merge_confirmed_duplicates(preferred, other)
@@ -2063,21 +2133,36 @@ def main():
 
     cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS_PAST)).isoformat()
     stale_bad = 0
+    stale_social = 0
     for e in old:
         if e.get("auto") and e.get("date", "") >= cutoff and e.get("id") not in found:
             # Do not preserve contaminated titles from prior scrapes (title fixes change IDs).
             if not is_good_title(e.get("name") or ""):
                 stale_bad += 1
                 continue
+            if reject_social_reason(e.get("name") or "", e.get("description") or ""):
+                stale_social += 1
+                continue
             found[e["id"]] = e
     if stale_bad:
         log(f"Dropped {stale_bad} stale contaminated title(s) from previous events.json")
+    if stale_social:
+        log(f"Dropped {stale_social} stale social/sport/networking event(s) from previous events.json")
     for e in load(MANUAL, []):
         if e.get("date", "") >= cutoff:
             e.setdefault("id", "m" + hashlib.sha1((e.get("url", "") + e["date"]).encode()).hexdigest()[:12])
             e["auto"] = False
             found[e["id"]] = e
     events = sorted(found.values(), key=lambda x: (x["date"], x.get("time") or ""))
+    try:
+        from parsers.hkis import drop_hkis_ghost_rows
+        before_ghosts = len(events)
+        events = drop_hkis_ghost_rows(events)
+        dropped_ghosts = before_ghosts - len(events)
+        if dropped_ghosts:
+            log(f"Dropped {dropped_ghosts} HKIS ghost code/deadline row(s)")
+    except Exception as ex:
+        log(f"HKIS ghost-row cleanup skipped: {type(ex).__name__}: {ex}")
     raw_count = len(events)
     events = dedup_events(events)
     log(f"Dedup: {raw_count} -> {len(events)}")
