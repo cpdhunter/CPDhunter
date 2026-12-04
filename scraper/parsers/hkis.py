@@ -186,12 +186,21 @@ def extract_hkis(soup: BeautifulSoup, base: str) -> List[dict]:
             "organizer": "HKIS",
             "division": rec.get("Division") or None,
         }
+        code = _clean(rec.get("Code") or "")
+        if code and (CODE_TITLE_RE.match(code) or re.match(r"^\d{6,8}[A-Z]?$", code)):
+            ev["course_code"] = code
         if trange:
             ev["start_time"] = trange[0]
             ev["end_time"] = trange[1]
             ev["time"] = f"{trange[0]}-{trange[1]}"
+        closing = _closing_date_from_status(status)
+        if closing:
+            ev["registration_closing_date"] = closing
         if STATUS_CLOSED_RE.search(status or ""):
             ev["registration_closed"] = True
+            ev["registration_status_text"] = status
+        elif re.match(r"(?i)^\s*open\b", status or ""):
+            ev["registration_open"] = True
             ev["registration_status_text"] = status
         key = (date, url)
         if key in seen:
@@ -212,6 +221,7 @@ def parse_hkis_detail(html: str) -> Dict[str, Any]:
     trange = _parse_time(fields.get("Event Time"))
     fee = fields.get("Fee")
     title = _clean(fields.get("Event Name"))
+    code = _clean(fields.get("Code") or fields.get("CPD Code") or "")
     out: Dict[str, Any] = {
         "title": title or None,
         "date": date,
@@ -225,6 +235,7 @@ def parse_hkis_detail(html: str) -> Dict[str, Any]:
         "is_free": _fee_is_free(fee),
         "detail_ok": bool(fields),
         "registration_closing_date": _parse_date(fields.get("Registration Closing Date")),
+        "course_code": code if code and (CODE_TITLE_RE.match(code) or re.match(r"^\d{6,8}[A-Z]?$", code)) else None,
     }
     if trange:
         out["start_time"] = trange[0]
@@ -257,6 +268,10 @@ def apply_hkis_detail(event: Dict[str, Any], detail: Dict[str, Any]) -> Dict[str
         event["division"] = detail["division"]
     if detail.get("is_free") is not None:
         event["is_free"] = detail["is_free"]
+    if detail.get("course_code") and not event.get("course_code"):
+        event["course_code"] = detail["course_code"]
+    if detail.get("registration_closing_date") and not event.get("registration_closing_date"):
+        event["registration_closing_date"] = detail["registration_closing_date"]
     return event
 
 
@@ -288,3 +303,96 @@ def enrich_hkis_events(
 
 def is_generic_reservation_form(url: Optional[str]) -> bool:
     return bool(url and GENERIC_FORM_RE.search(url))
+
+
+CLOSING_ON_RE = re.compile(r"(?i)closing\s+on\s+(\d{4}-\d{2}-\d{2}|\d{1,2}\s+[A-Za-z]+\s+\d{4})")
+
+
+def _closing_date_from_status(status: Optional[str]) -> Optional[str]:
+    text = _clean(status)
+    if not text:
+        return None
+    m = CLOSING_ON_RE.search(text)
+    if not m:
+        return None
+    return _parse_date(m.group(1))
+
+
+def hkis_detail_id(url: Optional[str]) -> Optional[str]:
+    m = DETAIL_URL_RE.search(url or "")
+    return m.group(1) if m else None
+
+
+def is_code_title(title: Optional[str]) -> bool:
+    return bool(CODE_TITLE_RE.match(_clean(title)))
+
+
+def drop_hkis_ghost_rows(events: List[dict]) -> List[dict]:
+    """Drop HKIS ghost rows: course-code titles and closing-date duplicates.
+
+    One official detail URL is one logical activity. An untimed row whose date
+    is another row's registration deadline, or which merely restates the same
+    activity without a time, is not a second event.
+    """
+    if not events:
+        return events
+    groups: Dict[str, List[int]] = {}
+    for i, ev in enumerate(events):
+        did = hkis_detail_id(ev.get("url") if isinstance(ev, dict) else "")
+        if not did:
+            continue
+        groups.setdefault(did, []).append(i)
+
+    drop = set()
+    for _did, idxs in groups.items():
+        rows = [(i, events[i]) for i in idxs]
+        for i, ev in rows:
+            if is_code_title(ev.get("name") or ev.get("title") or ""):
+                drop.add(i)
+        if len(rows) < 2:
+            continue
+        closing_dates = set()
+        for _i, ev in rows:
+            cd = ev.get("registration_closing_date")
+            if cd:
+                closing_dates.add(str(cd)[:10])
+        real = []
+        for i, ev in rows:
+            if i in drop:
+                continue
+            title = ev.get("name") or ev.get("title") or ""
+            has_time = bool(str(ev.get("time") or "").strip()) or (
+                ev.get("start_time") and ev.get("end_time")
+            )
+            if title and not is_code_title(title) and has_time:
+                real.append((i, ev))
+        if not real:
+            # Keep the best non-code row; drop other untimed same-URL copies.
+            candidates = [(i, ev) for i, ev in rows if i not in drop]
+            if len(candidates) > 1:
+                candidates.sort(
+                    key=lambda pair: (
+                        bool(str(pair[1].get("time") or "").strip()),
+                        len(pair[1].get("name") or pair[1].get("title") or ""),
+                    ),
+                    reverse=True,
+                )
+                for i, _ev in candidates[1:]:
+                    drop.add(i)
+            continue
+        real_dates = {str(ev.get("date") or "")[:10] for _i, ev in real}
+        for i, ev in rows:
+            if i in drop or i in {r[0] for r in real}:
+                continue
+            ev_date = str(ev.get("date") or "")[:10]
+            has_time = bool(str(ev.get("time") or "").strip())
+            if ev_date in closing_dates and ev_date not in real_dates:
+                drop.add(i)
+                continue
+            if not has_time and ev_date not in real_dates:
+                # Same detail URL, untimed, different date than the timed event:
+                # this is the listing "Closing on" date reused as an event date.
+                drop.add(i)
+    if not drop:
+        return events
+    return [ev for i, ev in enumerate(events) if i not in drop]

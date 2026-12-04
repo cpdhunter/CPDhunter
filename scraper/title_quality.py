@@ -73,6 +73,13 @@ SKIP_TO_RE = re.compile(r"^Skip to\b.*", re.I)
 
 TITLE_SOFT_LIMIT = 500
 
+# HKIS / organiser course or reference codes used as a title (e.g. 2027005A).
+CODE_ONLY_TITLE_RE = re.compile(r"^\d{6,8}[A-Z]?$", re.I)
+DEADLINE_TITLE_RE = re.compile(
+    r"(?i)^(registration|application)?\s*(deadline|closing date|截止日期|報名截止)\s*$"
+)
+GENERIC_CPD_LABEL_RE = re.compile(r"(?i)^(cpd|cpd\s+(event|hours?|course|activity))\s*$")
+
 
 def normalize_ws(s: str) -> str:
     return re.sub(r"\s+", " ", (s or "")).strip()
@@ -168,6 +175,10 @@ def title_quality_reason(title: str) -> Optional[str]:
     t = normalize_ws(title)
     if not t:
         return "empty"
+    if CODE_ONLY_TITLE_RE.match(t):
+        return "course_code"
+    if DEADLINE_TITLE_RE.match(t) or GENERIC_CPD_LABEL_RE.match(t):
+        return "deadline_or_label"
     if is_time_only_title(t):
         return "time_only"
     if is_date_only_title(t):
