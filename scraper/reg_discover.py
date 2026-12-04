@@ -1243,10 +1243,15 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
         return out
 
     out = dict(existing)
-    # Always enhance discovery fields
-    for k in ("sourceUrlClass", "confidence", "discoveryMethod"):
+    rank = {"HIGH": 3, "MEDIUM": 2, "LOW": 1}
+    # Never downgrade existing HIGH official evidence (listing OPEN/CLOSED).
+    for k in ("sourceUrlClass", "discoveryMethod"):
         if discovered.get(k):
             out[k] = discovered[k]
+    disc_conf = discovered.get("confidence") or "LOW"
+    exist_conf = existing.get("confidence") or "LOW"
+    if rank.get(disc_conf, 0) > rank.get(exist_conf, 0):
+        out["confidence"] = disc_conf
 
     exist_mech = existing.get("mechanism")
     disc_mech = discovered.get("mechanism")
@@ -1275,7 +1280,6 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
             return out
 
     # Non-gforms existing: prefer higher-confidence discovery
-    rank = {"HIGH": 3, "MEDIUM": 2, "LOW": 1}
     if rank.get(discovered.get("confidence") or "LOW", 0) >= rank.get(
         existing.get("confidence") or "LOW", 0
     ):
