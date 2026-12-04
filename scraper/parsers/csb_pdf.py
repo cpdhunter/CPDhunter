@@ -164,7 +164,8 @@ def _apply_times(event: Dict[str, Any], parsed: Dict[str, Any]) -> None:
             event["time"] = parsed.get("time")
     if parsed.get("venue") and not event.get("venue"):
         event["venue"] = parsed["venue"]
-        event["venueSource"] = "official_pdf"
+        # Event-specific official flyer is detail evidence (not listing/footer).
+        event["venueSource"] = "event_detail"
 
 
 def enrich_csb_official_pdfs(
