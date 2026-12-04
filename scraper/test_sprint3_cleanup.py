@@ -82,7 +82,9 @@ BOARD_DESC = (
 TREE_DESC = (
     "Get into the festive spirit with our Handcrafted Christmas Tree Workshop! "
     "Guided by an experienced instructor, participants will learn how to create a "
-    "fresh Christmas tree decoration from scratch."
+    "fresh Christmas tree decoration from scratch. "
+    "CPD Certificate: CPD attendance certificate (2-hour credit) will be distributed "
+    "to the participants after the activity by email."
 )
 
 

@@ -2227,6 +2227,7 @@ def main():
     cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS_PAST)).isoformat()
     stale_bad = 0
     stale_social = 0
+    stale_hkgbc = 0
     for e in old:
         if e.get("auto") and e.get("date", "") >= cutoff and e.get("id") not in found:
             # Do not preserve contaminated titles from prior scrapes (title fixes change IDs).
@@ -2236,11 +2237,21 @@ def main():
             if reject_social_reason(e.get("name") or "", e.get("description") or ""):
                 stale_social += 1
                 continue
+            src_name = e.get("source") or ""
+            if (
+                "HKGBC" in src_name
+                or "hkgbc" in (e.get("url") or "").lower()
+                or (e.get("org") or "") == "HKGBC"
+            ) and reject_hkgbc_pseudo_event(e.get("name") or "", e.get("description") or ""):
+                stale_hkgbc += 1
+                continue
             found[e["id"]] = e
     if stale_bad:
         log(f"Dropped {stale_bad} stale contaminated title(s) from previous events.json")
     if stale_social:
         log(f"Dropped {stale_social} stale social/sport/networking event(s) from previous events.json")
+    if stale_hkgbc:
+        log(f"Dropped {stale_hkgbc} stale HKGBC award/deadline pseudo-event(s) from previous events.json")
     for e in load(MANUAL, []):
         if e.get("date", "") >= cutoff:
             e.setdefault("id", "m" + hashlib.sha1((e.get("url", "") + e["date"]).encode()).hexdigest()[:12])

@@ -92,6 +92,18 @@ _RECREATIONAL_RE = re.compile(
 )
 
 
+_CERT_BOILERPLATE_RE = re.compile(
+    r"(?i)cpd\s+(?:attendance\s+)?certificate|"
+    r"attendance\s+certificate|"
+    r"\b\d+(?:\.\d+)?-?hour(?:s)?\s+credit\b|"
+    r"cpd\s+attendance\s+certificate"
+)
+
+
+def _strip_certificate_boilerplate(text: str) -> str:
+    return _CERT_BOILERPLATE_RE.sub(" ", text or "")
+
+
 def classify_non_cpd_event(title: str, description: str = "") -> Optional[str]:
     """Return a social-class label, or None if this is not a social/sport event."""
     text = (title or "").strip()
@@ -102,9 +114,11 @@ def classify_non_cpd_event(title: str, description: str = "") -> Optional[str]:
 
     blob = f"{text} {description or ''}"
 
-    # Recreational craft activities: bare "workshop" is not enough to keep them.
+    # Recreational craft activities: bare "workshop" / a CPD attendance
+    # certificate line is not enough to keep them as professional MIXED.
     if _RECREATIONAL_RE.search(text) or _RECREATIONAL_RE.search(blob):
-        if _STRONG_TECHNICAL_RE.search(blob):
+        substance = _strip_certificate_boilerplate(blob)
+        if _STRONG_TECHNICAL_RE.search(substance):
             return MIXED_TECHNICAL_SOCIAL
         return RECREATIONAL_ONLY
 
