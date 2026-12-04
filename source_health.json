@@ -30,7 +30,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 21,
+  "consecutive_fail": 22,
   "last_success": "2026-11-18",
   "updated": "2026-12-04"
  },
@@ -67,7 +67,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 54,
+  "consecutive_fail": 55,
   "last_success": null,
   "updated": "2026-12-04"
  },
@@ -78,7 +78,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 8,
+  "consecutive_fail": 9,
   "last_success": null,
   "updated": "2026-12-04"
  },
@@ -127,8 +127,8 @@
    "would_select": "legacy",
    "material_benefit": false,
    "reason": "no_material_benefit",
-   "legacy_ms": 5.7,
-   "scrapling_ms": 33.48,
+   "legacy_ms": 11.37,
+   "scrapling_ms": 112.02,
    "adaptive_state_bytes": 0,
    "gates": {
     "A": "PASS",
@@ -143,12 +143,12 @@
  },
  "HKIE Events": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 43,
+  "last_n": 42,
   "last_method": "hkie-eventlist+detail",
   "last_error": null,
   "raw_candidates": 50,
   "rejects": {
-   "social": 7
+   "social": 8
   },
   "consecutive_fail": 0,
   "last_success": "2026-12-04",
@@ -174,7 +174,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 54,
+  "consecutive_fail": 55,
   "last_success": null,
   "updated": "2026-12-04"
  },
@@ -185,7 +185,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 54,
+  "consecutive_fail": 55,
   "last_success": null,
   "updated": "2026-12-04"
  },
@@ -204,11 +204,12 @@
  },
  "HKGBC 綠建環評": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 9,
+  "last_n": 7,
   "last_method": "hkgbc+detail",
   "last_error": null,
   "raw_candidates": 40,
   "rejects": {
+   "hkgbc_pseudo": 2,
    "paid": 1,
    "date_range": 30
   },
@@ -223,7 +224,7 @@
   "last_error": "Playwright 失敗：Error",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 54,
+  "consecutive_fail": 55,
   "last_success": null,
   "updated": "2026-12-04"
  },
@@ -234,7 +235,7 @@
   "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 28,
+  "consecutive_fail": 29,
   "last_success": "2026-11-15",
   "updated": "2026-12-04"
  },
@@ -245,7 +246,7 @@
   "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 28,
+  "consecutive_fail": 29,
   "last_success": null,
   "updated": "2026-12-04"
  },
@@ -280,7 +281,7 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 32,
+  "consecutive_fail": 33,
   "last_success": "2026-11-11",
   "updated": "2026-12-04"
  },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:25+08:00",
+ "updated": "2026-12-04T13:43+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -105,12 +105,12 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 43,
+   "n": 42,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
    "raw_candidates": 50,
    "rejects": {
-    "social": 7
+    "social": 8
    }
   },
   {
@@ -161,11 +161,12 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 9,
+   "n": 7,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
+    "hkgbc_pseudo": 2,
     "paid": 1,
     "date_range": 30
    }
@@ -2343,48 +2344,6 @@
    "mode": "FACE_TO_FACE"
   },
   {
-   "id": "ac4470acffc73",
-   "name": "Online Seminar on “ Office Practitioners: Effective Strategies for Managing Workplace Verbal Abuse” for Sedentary and Professional Services Industry",
-   "org": "OSHC",
-   "date": "2026-11-17",
-   "time": "15:30-16:45",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9921",
-   "region": "HK",
-   "online": true,
-   "free": null,
-   "source": "OSHC 職安局 研討會",
-   "group": "OSHC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9921",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
-    "requiresManualCompletion": true
-   },
-   "venue": "Online Seminar",
-   "mode": "ONLINE",
-   "sources": [
-    "OSHC 職安局 研討會",
-    "公務員事務局 職安健活動 (勞工處/OSHC)"
-   ],
-   "merged_sources": [
-    "OSHC 職安局 研討會",
-    "公務員事務局 職安健活動 (勞工處/OSHC)"
-   ],
-   "merged_fields": [
-    "mode"
-   ]
-  },
-  {
    "id": "a119423674472",
    "name": "Online Open Seminar on \"Exploring the Applications of Generative Artificial Intelligence (GenAI) in Occupational Health and Safety\"",
    "org": "Occupational Safety and Health Council",
@@ -2555,6 +2514,48 @@
     "confidence": "HIGH",
     "discoveryMethod": "ice_cloudflare_or_403"
    }
+  },
+  {
+   "id": "ac4470acffc73",
+   "name": "Online Seminar on “ Office Practitioners: Effective Strategies for Managing Workplace Verbal Abuse” for Sedentary and Professional Services Industry",
+   "org": "OSHC",
+   "date": "2026-11-17",
+   "time": "15:30-16:45",
+   "hrs": 1.0,
+   "hrs_est": true,
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9921",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC 職安局 研討會",
+   "group": "OSHC",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9921",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
+   "venue": "Online Seminar",
+   "mode": "ONLINE",
+   "sources": [
+    "OSHC 職安局 研討會",
+    "公務員事務局 職安健活動 (勞工處/OSHC)"
+   ],
+   "merged_sources": [
+    "OSHC 職安局 研討會",
+    "公務員事務局 職安健活動 (勞工處/OSHC)"
+   ],
+   "merged_fields": [
+    "mode"
+   ]
   },
   {
    "id": "a61aea65202a8",
@@ -6580,39 +6581,6 @@
    }
   },
   {
-   "id": "a171d613d3cba",
-   "name": "Online Open Seminar on \"Professional Ethics and Integrity of Safety Officers\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-12-08",
-   "time": "",
-   "hrs": 1.25,
-   "hrs_est": false,
-   "hrs_source": "organiser",
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "venue": "Online Seminar",
-   "modeText": "Online Seminar",
-   "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
-  },
-  {
    "id": "a30d451c38ea9",
    "name": "5-week course: finance",
    "org": "ICE",
@@ -6678,6 +6646,39 @@
    "venueSource": "event_detail",
    "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a171d613d3cba",
+   "name": "Online Open Seminar on \"Professional Ethics and Integrity of Safety Officers\"",
+   "org": "Occupational Safety and Health Council",
+   "date": "2026-12-08",
+   "time": "18:45-20:00",
+   "hrs": 1.25,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
+   "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
+   }
   },
   {
    "id": "a4a3f793ea222",
@@ -7646,95 +7647,6 @@
    "mode": "FACE_TO_FACE"
   },
   {
-   "id": "ad8ad5c14e7fb",
-   "name": "[HKIE-MMNC SYEA] Christmas Board Game & Dinner Gathering",
-   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "date": "2026-12-12",
-   "time": "17:00-22:00",
-   "hrs": 5.0,
-   "hrs_est": true,
-   "hrs_source": "duration",
-   "type": "Technical",
-   "disc": [
-    "Mechanical",
-    "Marine & Naval Architecture",
-    "Chemical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6b0da8261f1d426669cfb78a/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdvJgdm677y4bise2CMvmQQ9woMSAP1UCMr_oOiokViWIVXAg/viewform",
-    "formId": "1FAIpQLSdvJgdm677y4bise2CMvmQQ9woMSAP1UCMr_oOiokViWIVXAg",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.446622362",
-      "profileField": null,
-      "label": "姓名 Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1662539062",
-      "profileField": null,
-      "label": "你是否HKIE 會員? Are you HKIE Member?",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1434405792",
-      "profileField": "phone",
-      "label": "聯絡電話\nPhone Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.958017146",
-      "profileField": null,
-      "label": "出席人數 \nNo. of Participants",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.908738104",
-      "profileField": null,
-      "label": "Do you have any food allergies or dietary restrictions?\n你有任何食物過敏或飲食禁忌嗎？",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.921998921",
-      "profileField": null,
-      "label": "(If yes) Food allergies or dietary restrictions\n(如有) 食物過敏或飲食禁忌",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.827633022",
-      "profileField": null,
-      "label": "Remarks",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "觀塘",
-   "description": "Programme Highlights: Join fellow SYEA members for a relaxing and festive evening of board games, food, and casual networking to celebrate the Christmas season. Building on the popularity of our previous board game gathering, this session features \"Two Rooms and A Boom\" as the main board game alongside a variety of other party board games, dinner, and refreshments. The gathering offers an informal setting for young engineers, friends, and colleagues to unwind, connect, and enjoy a lively social evening together. Registration & Enquiries The fee is HK$275 per person and $150 for student member. P rior online registration is required. The number of participants is limited to 30. Applications will be accepted on a first-come-first-served basis, with SYEA members welcome to bring along friends or colleagues. Please submit your registration online via https://forms.gle/TGrGRTT9zqRMg2NM7 on or before 7 December 2026 23:59. For late registrations after the deadline, please contact the organiser directly. Remark: Food and drinks will be arranged based on confirmed registrations; please indicate any food allergies or dietary restrictions in the registration form.",
-   "venueSource": "event_detail",
-   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "mode": "ONLINE"
-  },
-  {
    "id": "aaa061dfcff78",
    "name": "Dragon's Back: \"Engine\" Light, \"Framing\" Trails 龍脊「機」遇・「築」光捕影 | Hiking & Photography Day 攝影打卡 x 遠足交流日",
    "org": "Young Members Committee",
@@ -7954,7 +7866,8 @@
    "group": "Labour Dept",
    "auto": true,
    "venue": "Lecture Hall, Hong Kong Space Museum, 10 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong",
-   "venueSource": "official_pdf",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "OTHER_PUBLIC_FORM",
     "destination": "https://www.csb.gov.hk/english/oshcs/events/files/1412.2026R.pdf",
@@ -8001,39 +7914,6 @@
    "venueSource": "event_detail",
    "division": "HKIS",
    "mode": "HYBRID"
-  },
-  {
-   "id": "ad3a9fe5e7c86",
-   "name": "Online Open Seminar on \"Safety for Marine Industry and Coastal Land-based Construction Work\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-12-15",
-   "time": "",
-   "hrs": 1.5,
-   "hrs_est": false,
-   "hrs_source": "organiser",
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "venue": "Online Seminar",
-   "modeText": "Online Seminar",
-   "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
   },
   {
    "id": "a0467cfef1c08",
@@ -8155,6 +8035,39 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
+   }
+  },
+  {
+   "id": "ad3a9fe5e7c86",
+   "name": "Online Open Seminar on \"Safety for Marine Industry and Coastal Land-based Construction Work\"",
+   "org": "Occupational Safety and Health Council",
+   "date": "2026-12-15",
+   "time": "18:45-20:15",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
+   "group": "Labour Dept",
+   "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
    }
   },
   {
@@ -8312,7 +8225,8 @@
    "group": "Labour Dept",
    "auto": true,
    "venue": "Lecture Theatre of Hong Kong Central Library, 66 Causeway Road, Causeway Bay, HK",
-   "venueSource": "official_pdf",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "OTHER_PUBLIC_FORM",
     "destination": "https://www.csb.gov.hk/english/oshcs/events/files/17122026R.pdf",
@@ -8641,6 +8555,7 @@
    "group": "Labour Dept",
    "auto": true,
    "venue": "Online Seminar",
+   "modeText": "Online Seminar",
    "venueSource": "event_detail",
    "mode": "ONLINE",
    "registration": {
@@ -9275,7 +9190,8 @@
    "group": "Labour Dept",
    "auto": true,
    "venue": "Lecture Hall, Hong Kong Space Museum, 10 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong",
-   "venueSource": "official_pdf",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "OTHER_PUBLIC_FORM",
     "destination": "https://www.csb.gov.hk/english/oshcs/events/files/21122026R.pdf",
@@ -9301,10 +9217,27 @@
    "url": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
    "region": "HK",
    "online": null,
-   "free": null,
+   "free": true,
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "group": "Labour Dept",
    "auto": true,
+   "venue": "勞工處粉嶺職業健康診所 講座室 新界粉嶺璧峰路2號 粉嶺健康中心7樓 (港鐵粉嶺站A1或C出口)",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
+   "sources": [
+    "公務員事務局 職安健活動 (勞工處/OSHC)",
+    "勞工處 職業健康公開講座"
+   ],
+   "merged_sources": [
+    "公務員事務局 職安健活動 (勞工處/OSHC)",
+    "勞工處 職業健康公開講座"
+   ],
+   "merged_fields": [
+    "venue",
+    "venueSource",
+    "mode",
+    "free"
+   ],
    "registration": {
     "mechanism": "OTHER_PUBLIC_FORM",
     "destination": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
@@ -9312,38 +9245,6 @@
     "sourceUrlClass": "PDF_FLYER",
     "confidence": "HIGH",
     "discoveryMethod": "event_url_pdf_flyer"
-   }
-  },
-  {
-   "id": "a76a97ad66abb",
-   "name": "工作間的感染控制",
-   "org": "Labour Dept",
-   "date": "2026-12-21",
-   "time": "15:30-16:45",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www1.oshsreg.gov.hk/ocrs/talk/view.xhtml?selectedTalkHdr=236",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "勞工處 職業健康公開講座",
-   "group": "Labour Dept",
-   "auto": true,
-   "venue": "勞工處粉嶺職業健康診所 講座室 新界粉嶺璧峰路2號 粉嶺健康中心7樓 (港鐵粉嶺站A1或C出口)",
-   "description": "一些員工在工作時會接觸到致病的微生物如細菌、病毒等。本講座簡介微生物進入人體的途徑及對健康的影響，並講解工作間的感染控制概念。",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "labour_oshsreg_listing_no_per_event_link"
    }
   },
   {
@@ -9532,39 +9433,6 @@
    }
   },
   {
-   "id": "a9bf93315bfa9",
-   "name": "Online Open Seminar on Lifting Operation Safety for Construction Industry",
-   "org": "OSHC",
-   "date": "2027-01-05",
-   "time": "",
-   "hrs": 1.5,
-   "hrs_est": false,
-   "hrs_source": "organiser",
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
-   "region": "HK",
-   "online": true,
-   "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
-   "auto": true,
-   "venue": "Online Seminar",
-   "modeText": "Online Seminar",
-   "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
-  },
-  {
    "id": "aeb2cb82d5195",
    "name": "Innovative Movable Bridge Design in Hong Kong: Engineering beyond Waterfront Crossings",
    "org": "Civil Division",
@@ -9638,6 +9506,39 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal"
+   }
+  },
+  {
+   "id": "a9bf93315bfa9",
+   "name": "Online Open Seminar on Lifting Operation Safety for Construction Industry",
+   "org": "OSHC",
+   "date": "2027-01-05",
+   "time": "18:45-20:15",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
    }
   },
   {
@@ -10071,39 +9972,6 @@
    "mode": "ONLINE"
   },
   {
-   "id": "ad8d16b0912fa",
-   "name": "Online Open Seminar on Innovative Applications of Drones in OSH",
-   "org": "OSHC",
-   "date": "2027-01-12",
-   "time": "",
-   "hrs": 1.5,
-   "hrs_est": false,
-   "hrs_source": "organiser",
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9956",
-   "region": "HK",
-   "online": true,
-   "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
-   "auto": true,
-   "venue": "Online Seminar",
-   "modeText": "Online Seminar",
-   "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9956",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
-  },
-  {
    "id": "ab92e3de75c47",
    "name": "EIHK - Training Course on Energy Audit for Building Energy Efficiency (21st Intake) (12, 14, 19 & 21 Jan 2027)",
    "org": "HKGBC",
@@ -10242,6 +10110,39 @@
    }
   },
   {
+   "id": "ad8d16b0912fa",
+   "name": "Online Open Seminar on Innovative Applications of Drones in OSH",
+   "org": "OSHC",
+   "date": "2027-01-12",
+   "time": "18:45-20:15",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9956",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9956",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
    "id": "a14468b9d6cc3",
    "name": "體力處理操作及預防背部勞損",
    "org": "Labour Dept",
@@ -10278,7 +10179,7 @@
    "name": "Physical Seminar on Work and Cardiovascular and Cerebrovascular Diseases",
    "org": "OSHC",
    "date": "2027-01-14",
-   "time": "",
+   "time": "19:00-21:30",
    "hrs": 1.25,
    "hrs_est": false,
    "hrs_source": "organiser",
@@ -10293,18 +10194,19 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
-   "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
-   "modeText": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
     "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
+   "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
+   "modeText": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a346e27a18377",
@@ -10633,7 +10535,7 @@
    "name": "Online Open Seminar on “Guidance Notes on Prevention of Carbon Monoxide Poisoning in Workplaces” and related OSH regulations",
    "org": "OSHC",
    "date": "2027-01-19",
-   "time": "",
+   "time": "19:00-20:00",
    "hrs": 1,
    "hrs_est": false,
    "hrs_source": "organiser",
