@@ -18,7 +18,69 @@ from typing import Any, Callable, Dict, List, Optional
 from bs4 import BeautifulSoup
 
 MAX_DETAIL_FETCHES = 40
+
 DETAIL_RE = re.compile(r"events-detail.*?eventId=\d+", re.I)
+
+# Pseudo-event classes for HKGBC listing rows that are not CPD sessions.
+PROFESSIONAL_CPD_EVENT = "PROFESSIONAL_CPD_EVENT"
+AWARD_CEREMONY = "AWARD_CEREMONY"
+SUBMISSION_DEADLINE_ONLY = "SUBMISSION_DEADLINE_ONLY"
+COMPETITION_CHALLENGE = "COMPETITION_CHALLENGE"
+MIXED_HKGBC = "MIXED"
+
+_DEADLINE_MARK_RE = re.compile(
+    r"(?i)\[\s*(?:registration|submission|nomination|application)\s+deadline\s*:"
+    r"|\b(?:registration|submission|nomination|application)\s+deadline\b"
+)
+_AWARD_RE = re.compile(
+    r"(?i)\bawards?\s+for\b|\bawards?\s+ceremony\b|"
+    r"香港環境卓越大獎|\benvironmental\s+excellence\b"
+)
+_CHALLENGE_RE = re.compile(
+    r"(?i)\bchallenge\b|\bcompetition\b|可持續發展挑戰|創意挑戰"
+)
+_LEARNING_RE = re.compile(
+    r"(?i)\b(?:seminar|conference|symposium|forum|workshop|training\s+course|"
+    r"webinar|lecture|briefing|micro-?course|education\s+and\s+capacity)\b|"
+    r"研討會|論壇|工作坊|培訓|課程|大會"
+)
+
+
+def classify_hkgbc_listing(title: str, description: str = "") -> str:
+    """Classify an HKGBC listing row for catalogue eligibility."""
+    text = (title or "").strip()
+    blob = f"{text} {description or ''}".strip()
+    if not text:
+        return SUBMISSION_DEADLINE_ONLY
+    has_deadline = bool(_DEADLINE_MARK_RE.search(text))
+    has_learning = bool(_LEARNING_RE.search(text) or _LEARNING_RE.search(blob))
+    has_award = bool(_AWARD_RE.search(text))
+    has_challenge = bool(_CHALLENGE_RE.search(text))
+
+    if has_deadline and not has_learning:
+        if has_challenge:
+            return COMPETITION_CHALLENGE
+        if has_award:
+            return AWARD_CEREMONY
+        return SUBMISSION_DEADLINE_ONLY
+
+    if has_learning and (has_award or has_challenge or has_deadline):
+        return MIXED_HKGBC
+
+    if has_challenge and not has_learning:
+        return COMPETITION_CHALLENGE
+    if has_award and not has_learning:
+        return AWARD_CEREMONY
+    return PROFESSIONAL_CPD_EVENT
+
+
+def reject_hkgbc_pseudo_event(title: str, description: str = "") -> Optional[str]:
+    """Return a reject class for award/deadline/challenge pseudo-events."""
+    cls = classify_hkgbc_listing(title, description)
+    if cls in {AWARD_CEREMONY, SUBMISSION_DEADLINE_ONLY, COMPETITION_CHALLENGE}:
+        return cls
+    return None
+
 
 
 def _clean(text: Optional[str]) -> str:

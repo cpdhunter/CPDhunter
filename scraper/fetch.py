@@ -29,6 +29,7 @@ from title_quality import (
     CIC_EVENT_TYPE_LABELS,
 )
 from social_filter import reject_social_reason
+from parsers.hkgbc_detail import reject_hkgbc_pseudo_event
 
 try:
     from playwright.sync_api import sync_playwright
@@ -1107,6 +1108,15 @@ def clean(e, src, rejects, today=None):
         if social_reason:
             rejects["social"] = rejects.get("social", 0) + 1
             return None
+        if (
+            "hkgbc" in (src.get("url") or "").lower()
+            or (e.get("organizer") or "") == "HKGBC"
+            or "HKGBC" in (src.get("name") or "")
+        ):
+            hkgbc_reason = reject_hkgbc_pseudo_event(title, e.get("description") or "")
+            if hkgbc_reason:
+                rejects["hkgbc_pseudo"] = rejects.get("hkgbc_pseudo", 0) + 1
+                return None
         typ = e.get("type") or classify_rule(title)
         discs = e.get("disciplines") or ["General"]
         if typ not in TYPES or not any(x in DISCS for x in discs):
