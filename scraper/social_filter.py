@@ -1,10 +1,12 @@
-"""Classify social / sport / networking-only events after title enrichment.
+"""Classify social / sport / networking / recreational-only events.
 
 Used by clean() and stale-row retention so social titles that appear only
 after HKIE detail enrichment cannot re-enter the catalogue.
 
 Do not treat a technical subject that merely contains words such as
 "sports" or "transport" as a social event.
+Do not auto-reject merely because "Christmas" appears — require social /
+recreational substance, or a craft workshop with no professional CPD content.
 """
 from __future__ import annotations
 
@@ -14,10 +16,17 @@ from typing import Optional
 SOCIAL_ONLY = "SOCIAL_ONLY"
 SPORT_ONLY = "SPORT_ONLY"
 NETWORKING_ONLY = "NETWORKING_ONLY"
+RECREATIONAL_ONLY = "RECREATIONAL_ONLY"
 MIXED_TECHNICAL_SOCIAL = "MIXED_TECHNICAL_SOCIAL"
 TECHNICAL_CPD = "TECHNICAL_CPD"
+PROFESSIONAL_DEVELOPMENT = "PROFESSIONAL_DEVELOPMENT"
 
-REJECT_CLASSES = frozenset({SOCIAL_ONLY, SPORT_ONLY, NETWORKING_ONLY})
+REJECT_CLASSES = frozenset({
+    SOCIAL_ONLY,
+    SPORT_ONLY,
+    NETWORKING_ONLY,
+    RECREATIONAL_ONLY,
+})
 
 # Technical / professional substance — keeps mixed conference+reception events.
 _TECHNICAL_RE = re.compile(
@@ -26,6 +35,16 @@ _TECHNICAL_RE = re.compile(
     r"lecture|briefing|forum|training\s+course|cpd\b|"
     r"site\s+visit|technical\s+visit)\b|"
     r"研討會|技術講座|技術研討|技術參觀|工作坊|會議"
+)
+
+# Stronger than bare "workshop" — used when recreational craft wording is present.
+_STRONG_TECHNICAL_RE = re.compile(
+    r"(?i)\b(?:technical\s+(?:seminar|visit|talk|webinar|briefing|workshop)|"
+    r"seminar|conference|symposium|congress|webinar|"
+    r"lecture|briefing|forum|training\s+course|cpd\b|"
+    r"site\s+visit|technical\s+visit|"
+    r"professional\s+development|engineering\s+workshop)\b|"
+    r"研討會|技術講座|技術研討|技術參觀|會議"
 )
 
 # Explicit technical subjects that mention sport / social as a topic, not an activity.
@@ -47,6 +66,9 @@ _SPORT_RE = re.compile(
 _SOCIAL_RE = re.compile(
     r"(?i)(?:christmas\s+party|new\s+year(?:'s)?\s+party|"
     r"cantopop|\bsocial\s+gathering\b|\bfamily\s+day\b|"
+    r"\bboard\s+games?\b|\bdinner\s+gathering\b|"
+    r"\bboard\s+game\s*&\s*dinner\b|"
+    r"festive\s+evening\s+of\s+board\s+games|"
     r"聖誕派對|聯歡晚会|聯歡晚會|聯歡)"
 )
 
@@ -58,6 +80,17 @@ _NETWORK_RE = re.compile(
     r"周年晚宴|周年酒會|(?<!開)酒會)"
 )
 
+# Craft / hobby workshops with no engineering CPD substance.
+_RECREATIONAL_RE = re.compile(
+    r"(?i)(?:handcrafted\s+christmas\s+tree|"
+    r"christmas\s+tree\s+workshop|"
+    r"floral\s+(?:arrangement|workshop)|"
+    r"cookery\s+(?:class|workshop)|"
+    r"\bcraft\s+workshop\b|"
+    r"diy\s+workshop|"
+    r"手作聖誕樹|花藝工作坊)"
+)
+
 
 def classify_non_cpd_event(title: str, description: str = "") -> Optional[str]:
     """Return a social-class label, or None if this is not a social/sport event."""
@@ -67,8 +100,16 @@ def classify_non_cpd_event(title: str, description: str = "") -> Optional[str]:
     if _TECHNICAL_SUBJECT_RE.search(text):
         return TECHNICAL_CPD
 
+    blob = f"{text} {description or ''}"
+
+    # Recreational craft activities: bare "workshop" is not enough to keep them.
+    if _RECREATIONAL_RE.search(text) or _RECREATIONAL_RE.search(blob):
+        if _STRONG_TECHNICAL_RE.search(blob):
+            return MIXED_TECHNICAL_SOCIAL
+        return RECREATIONAL_ONLY
+
     sport = bool(_SPORT_RE.search(text))
-    social = bool(_SOCIAL_RE.search(text))
+    social = bool(_SOCIAL_RE.search(text) or _SOCIAL_RE.search(blob))
     network = bool(_NETWORK_RE.search(text))
     if not (sport or social or network):
         return None
@@ -77,7 +118,6 @@ def classify_non_cpd_event(title: str, description: str = "") -> Optional[str]:
     if _TECHNICAL_RE.search(text):
         return MIXED_TECHNICAL_SOCIAL
 
-    blob = f"{text} {description or ''}"
     if _TECHNICAL_RE.search(blob) and (network or social):
         return MIXED_TECHNICAL_SOCIAL
 

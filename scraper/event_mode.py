@@ -122,6 +122,8 @@ REGISTRATION_CHANNEL_PATTERNS = [
     re.compile(r"\bonline\s+registrations?\b", re.I),
     re.compile(r"\bonline\s+enrolments?\b", re.I),
     re.compile(r"\bonline\s+enrollments?\b", re.I),
+    # "registration online" / "submit your registration online via …"
+    re.compile(r"\bregistrations?\s+online\b", re.I),
     re.compile(r"\bregister(?:ing|ed)?\s+online\b", re.I),
     re.compile(r"\benrol(?:s|ling|led|ment)?\s+online\b", re.I),
     re.compile(r"\benroll(?:s|ing|ed|ment)?\s+online\b", re.I),
@@ -129,6 +131,7 @@ REGISTRATION_CHANNEL_PATTERNS = [
     re.compile(r"\bonline\s+enroll(?:s|ment|ments)?\b", re.I),
     re.compile(r"\bonline\s+applications?\b", re.I),
     re.compile(r"\bapply(?:ing|ied)?\s+online\b", re.I),
+    re.compile(r"\bprior\s+online\s+registration\b", re.I),
     re.compile(r"網上報名(?:須知|表格|系統|連結|鏈接)?"),
     re.compile(r"網上登記(?:須知|表格|系統)?"),
     re.compile(r"網上註冊"),

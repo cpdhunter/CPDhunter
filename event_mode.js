@@ -154,6 +154,8 @@
     /\bonline\s+registrations?\b/gi,
     /\bonline\s+enrolments?\b/gi,
     /\bonline\s+enrollments?\b/gi,
+    // "registration online" / "submit your registration online via …"
+    /\bregistrations?\s+online\b/gi,
     /\bregister(?:ing|ed)?\s+online\b/gi,
     /\benrol(?:s|ling|led|ment)?\s+online\b/gi,
     /\benroll(?:s|ing|ed|ment)?\s+online\b/gi,
@@ -161,6 +163,7 @@
     /\bonline\s+enroll(?:s|ment|ments)?\b/gi,
     /\bonline\s+applications?\b/gi,
     /\bapply(?:ing|ied)?\s+online\b/gi,
+    /\bprior\s+online\s+registration\b/gi,
     /網上報名(?:須知|表格|系統|連結|鏈接)?/g,
     /網上登記(?:須知|表格|系統)?/g,
     /網上註冊/g,
