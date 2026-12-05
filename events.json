@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T13:43+08:00",
+ "updated": "2026-12-05T11:44+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {}
   },
   {
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 11,
+   "n": 10,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
-    "date_range": 579
+    "date_range": 580
    }
   },
   {
@@ -37,78 +37,62 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 10,
+   "n": 9,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 2
+    "date_range": 3
    }
   },
   {
    "source": "CIC 建造業議會 Events",
-   "status": "VERIFIED_EMPTY",
+   "status": "FAIL",
    "ok": false,
    "n": 0,
-   "method": "playwright+cic-list",
-   "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 5,
-   "rejects": {
-    "date_range": 5
-   }
+   "err": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）"
   },
   {
    "source": "CIC BIM Events",
-   "status": "EMPTY_UNVERIFIED",
+   "status": "FAIL",
    "ok": false,
    "n": 0,
-   "method": "cic-list",
-   "page_title": "系統維護通知",
-   "raw_candidates": 0,
-   "rejects": {}
+   "err": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）"
   },
   {
    "source": "CIC CITAC Upcoming Events",
-   "status": "EMPTY_UNVERIFIED",
+   "status": "FAIL",
    "ok": false,
    "n": 0,
-   "method": "cic-list",
-   "page_title": "系統維護通知",
-   "raw_candidates": 0,
-   "rejects": {}
+   "err": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）"
   },
   {
    "source": "CIC RSTCS 工作坊",
-   "status": "VERIFIED_EMPTY",
+   "status": "FAIL",
    "ok": false,
    "n": 0,
-   "method": "rstcs",
-   "page_title": "CIC",
-   "raw_candidates": 2,
-   "rejects": {
-    "date_range": 2
-   }
+   "err": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）"
   },
   {
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 7,
+   "n": 6,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 3
+    "date_range": 4
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 42,
+   "n": 41,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 50,
+   "raw_candidates": 49,
    "rejects": {
     "social": 8
    }
@@ -149,26 +133,26 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 17,
+   "n": 16,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 13
+    "date_range": 14
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 7,
+   "n": 5,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 30
+    "date_range": 32
    }
   },
   {
@@ -1847,8 +1831,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -2091,12 +2075,12 @@
    "group": "CIC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "CAPTCHA_BLOCKED",
     "destination": null,
     "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "sourceUrlClass": "CAPTCHA_BLOCKED",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_captcha_blocked"
    }
   },
   {
@@ -2828,12 +2812,12 @@
    "group": "CIC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "CAPTCHA_BLOCKED",
     "destination": null,
     "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "sourceUrlClass": "CAPTCHA_BLOCKED",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_captcha_blocked"
    }
   },
   {
@@ -2949,8 +2933,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -3574,12 +3558,12 @@
    "group": "CIC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "CAPTCHA_BLOCKED",
     "destination": null,
     "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "sourceUrlClass": "CAPTCHA_BLOCKED",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_captcha_blocked"
    }
   },
   {
@@ -4470,8 +4454,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -4754,12 +4738,12 @@
    "group": "CIC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "CAPTCHA_BLOCKED",
     "destination": null,
     "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "sourceUrlClass": "CAPTCHA_BLOCKED",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_captcha_blocked"
    }
   },
   {
@@ -5631,12 +5615,12 @@
    "group": "CIC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "CAPTCHA_BLOCKED",
     "destination": null,
     "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "sourceUrlClass": "CAPTCHA_BLOCKED",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_captcha_blocked"
    }
   },
   {
@@ -6667,18 +6651,19 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "group": "Labour Dept",
    "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
    "venue": "Online Seminar",
    "modeText": "Online Seminar",
    "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9926",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
+   "mode": "ONLINE"
   },
   {
    "id": "a4a3f793ea222",
@@ -7229,8 +7214,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -7463,114 +7448,6 @@
    "description": "Inspire the Next Series - Experience Sharing Workshop on Road to be Professional Electrical Engineer (Jointly organised by HKIE YMC and Electrical Division) Date, Time & Venue 12 December 2026 (Sat); 9: 3 0am- 11:30am ; Chun Wo & Hsin Chong Room , HKIE Headquarters Programme Highlights This workshop is designed for young members and graduates who are preparing to apply for corporate membership and pursue professional qualification in the Electrical Discipline, featuring sharing by well-experienced and young professional electrical engineers. Jointly organised by the HKIE YMC and Electrical Division, the session will feature small group discussions on sharing the challenges encountered in professional assessments. Speaker(s): Ir Dr. Edward Lo Ir Gordon Woo Ir Simon Chung A young Engineer Target Participants: HKIE graduate members in Electrical Discipline Priority would be given to graduate member planning to apply for corporate membership in the coming year Language: The workshop will be conducted in Cantonese Registration & Enquiries This workshop is free of charge and the number of participants is limited to 30. Applications will be accepted on a first-come first-served basis, and with priority given to Young Members in electrical discipline who plan to apply for corporate membership in the coming year. For registration, please fill in the registration form at LINK by 5 December 2026. Successful applicants will be notified individually. For enquiries, please contact Mr Jason Kong by e-mail: hkiegpgymc@gmail.com .",
    "venueSource": "event_detail",
    "division": "Young Members Committee",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "a3453744f8809",
-   "name": "Handcrafted Christmas Tree Workshop",
-   "org": "Building Services Division",
-   "date": "2026-12-12",
-   "time": "09:45-11:45",
-   "hrs": 2,
-   "hrs_est": false,
-   "hrs_source": "organiser",
-   "type": "Technical",
-   "disc": [
-    "Building Services"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6af517321f1d426669c4b58c/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdN5tuqYV4RUoi1oFjNF6q2Ddu8unEeDfUBkNnTWnH1A3YpqA/viewform",
-    "formId": "1FAIpQLSdN5tuqYV4RUoi1oFjNF6q2Ddu8unEeDfUBkNnTWnH1A3YpqA",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.2035419448",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1175509800",
-      "profileField": null,
-      "label": "Surname (e.g. Chan)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2035221255",
-      "profileField": null,
-      "label": "First Name (e.g. Tai Man, Peter)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1365633469",
-      "profileField": "hkieNumber",
-      "label": "Membership No.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.36772632",
-      "profileField": "organisation",
-      "label": "Company",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1480843680",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1637791890",
-      "profileField": "email",
-      "label": "Email Address:",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.915126578",
-      "profileField": "phone",
-      "label": "Mobile No.:",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.972434801",
-      "profileField": null,
-      "label": "Are you member of HKIE-BSD?",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1289573460",
-      "profileField": null,
-      "label": "Important Note:  I confirm my consent to follow any and all safety instructions given by the organizer (s) and/or the owner of the premises/sites and to well equip myself with necessary safety gear for participation in the event.  I understand that neither the Institution nor the parties concerned would accept any liability in connection with the above event.  The information provided will only be used for the purpose of communicating with you on matters related to the activity. You have rights of access and correction with respect to your personal data held by us. If you wish to exercise these rights, please contact the Division/ Committee concerned or the HKIE Secretariat. The personal information collected is solely for the arrangement on this event and they will be destroyed after the event.",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "Paul Y Room, 10/F, Island Beverley, 1 Great George Street, Causeway Bay, Hong Kong",
-   "description": "Handcrafted Christmas Tree Workshop Date: 12 December 2026 (Saturday) Time: 09:45 am to 11:45 am Venue: Paul Y Room, 10/F, Island Beverley, 1 Great George Street, Causeway Bay, Hong Kong Programme Highlight: Get into the festive spirit with our Handcrafted Christmas Tree Workshop! Guided by an experienced instructor, participants will learn how to create a fresh Christmas tree decoration from scratch. You can personalize your cozy Christmas tree with a selection of provided ornaments. The workshop also includes a water spray bottle and packaging, making it easy to bring your beautiful creation home and care for it throughout the holiday season. The workshop fee includes all necessary materials and tools. Language: Cantonese with English Terminology CPD Certificate: CPD attendance certificate (2-hour credit) will be distributed to the participants after the activity by email. The organizer reserves the right to disqualify and terminate those non-properly registered participants. Fee: HK$60 for HKIE- Building Service Division members HK$150 for other HKIE Division members Prepayment required and payment method will be notified individually upon successful registration. Registration & Enquiry: The number of participants is limited to 16. For prior registration, please register at the enrolment website: https://forms.gle/J4Z3DHZvUfU2AkiM8 Application will be accepted on a first-come-first-served basis and priority will be given to members of HKIE Building Service Division. Successful members will be informed by a confirmation email on or before 30 November 2026. For any enquiries, please contact Ms Kayu Chiu at 6595 7623.",
-   "venueSource": "event_detail",
-   "division": "Building Services Division",
    "mode": "FACE_TO_FACE"
   },
   {
@@ -8527,8 +8404,8 @@
     ],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
@@ -9217,27 +9094,10 @@
    "url": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
    "region": "HK",
    "online": null,
-   "free": true,
+   "free": null,
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "group": "Labour Dept",
    "auto": true,
-   "venue": "勞工處粉嶺職業健康診所 講座室 新界粉嶺璧峰路2號 粉嶺健康中心7樓 (港鐵粉嶺站A1或C出口)",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE",
-   "sources": [
-    "公務員事務局 職安健活動 (勞工處/OSHC)",
-    "勞工處 職業健康公開講座"
-   ],
-   "merged_sources": [
-    "公務員事務局 職安健活動 (勞工處/OSHC)",
-    "勞工處 職業健康公開講座"
-   ],
-   "merged_fields": [
-    "venue",
-    "venueSource",
-    "mode",
-    "free"
-   ],
    "registration": {
     "mechanism": "OTHER_PUBLIC_FORM",
     "destination": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
@@ -9333,35 +9193,6 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "LOW",
     "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a52d54ffc0a64",
-   "name": "ECC, EEB & 9 related organisations - 2026 Hong Kong Awards for Environmental Excellence (HKAEE) [Submission Deadline: 31 Dec 2026]",
-   "org": "HKGBC",
-   "date": "2026-12-31",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1103",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
    }
   },
   {
@@ -9731,9 +9562,9 @@
    "course_code": "2027003",
    "registration_closing_date": "2027-01-04",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
@@ -10140,6 +9971,42 @@
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
     "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
+   "id": "a43133ed11dfe",
+   "name": "Veneree Club Monthly Talk (13 January 2027)",
+   "org": "Veneree Club",
+   "date": "2027-01-13",
+   "time": "10:00-12:00",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b126d2e5fa12af322979901/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Chan Yat Mei Sophie Room, 9/F, The HKIE Headquarters",
+   "modeText": "HYBRID / online(Zoom)",
+   "attendanceMode": "HYBRID / online(Zoom)",
+   "description": "Date: Wednesday, 13 January 2027 Time: 10:0 0 am – 12:00nn Platforms: (a) Face-to-Face ( Chan Yat Mei Sophie Room , 9/F, The HKIE Headquarter s) (Limited number of seats on first-come first-served basis ) (b) Online (The ZOOM webinar link and information will be sent through email upon successful registration.) Talk: “An Engineer Venture in Seven Seas of The World” Speaker: Ir Prof Norman W M KO Ir Prof KO was Chair Professor in the Department of Mechanical Engineering at HKU, until he retired in 2000. He continues to be an Emeritus Professor and Honorary Professor in the Department of Mechanical Engineering. He is Honorary Fellow of both HKU and Open University of HK (now HKMU), and University Fellow of PolyU. Ir Prof KO has multiple talents. Apart from his achievements in engineering, he is more well known as a world-renowned sculptor and underwater photographer. Ir Prof KO’s creative artworks are displayed in many public places, universities, etc. He has held 25 solo exhibitions in sculpture, painting, underwater photography and installation art, and has participated in over 70 joint exhibitions. He is a Fellow Member of the UK Royal Society of Arts, Member of the Chinese Artists Association and a founding member of the Hong Kong Sculptors Association. To honour his achievements and contributions to the society, HKIE named Ir Prof KO as the Gold Medal recipient in 2021. H ighlights: Ir Prof KO’s fascination with the underwater world started in secondary school. He borrowed a classmate’s dive mask and snorkel. The moment he put his head underwater, he was captivated. The vibrate life of fish and coral opened his eyes to a world he had never known. That experience sparked a lifelong passion. In his own words, it began a ‘journey of no return.’ His diving experiences were not without risk. Once, in the Red Sea, at a depth of 30 metres, he ran out of air. Fortunately, he found his diving partner, shared his partners air, and surfaced. He suffered severe headache afte",
+   "venueSource": "event_detail",
+   "division": "Veneree Club",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "HKIE_PORTAL",
+    "destination": "https://event.hkie.org.hk/events/share?id=6b126d2e5fa12af322979901&companyCode=hkie",
+    "status": "LOGIN_REQUIRED",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_portal"
    }
   },
   {
@@ -10663,6 +10530,45 @@
    }
   },
   {
+   "id": "a4601f9719cda",
+   "name": "Job Interview Workshop",
+   "org": "Young Members Committee",
+   "date": "2027-01-23",
+   "time": "10:00-12:00",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b12768d5fa12af322979ea0/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSe-M9HHuoCJA_0RDhzT3CWl38ODd0Esk5mwaiAGcs_ecP-eyA/viewform",
+    "formId": "1FAIpQLSe-M9HHuoCJA_0RDhzT3CWl38ODd0Esk5mwaiAGcs_ecP-eyA",
+    "status": "LOGIN_REQUIRED",
+    "fields": [],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "HKIE Headquarters",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Job Interview Workshop Date, Time & Venue 23 Jan 2027 (Sat); 10:00 am - 12:00 pm; HKIE Headquarters Programme Highlights Ready to turn your strength into a promising graduate job opportunity? Join the Job Interview Workshop, and practice before your next job interviews. Through mock interviews, young members can rehearse introducing themselves, responding to questions and explaining their skills, achievements and project experience. This is an opportunity to become more familiar with interview conversations and consider how to present your potential to employers. Whether you are unsure where to start or keen to sharpen your approach, come prepared to practice, reflect and take your next step to advance your career. Fee HKD 100 per participant Registration & Enquiries The number of participants is limited to 30 participants. Applications will be accepted on a first-come-first-served basis and priority will be given to Young Members. For registration, please complete the enrollment form https://forms.gle/cRgCRsn586DSVm837 on or before 4 Jan 2027 (Mon) 12:00 pm (Hong Kong Time) . Successful applicants will be notified individually by email/phone. For enquiries, please contact our representatives via e-mail: ymcspg@gmail.com.",
+   "venueSource": "event_detail",
+   "division": "Young Members Committee",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "ad2d27e5b614e",
    "name": "Online Open Seminar on Professional Ethics and Integrity of Safety Officers",
    "org": "OSHC",
@@ -10733,35 +10639,6 @@
    "venueSource": "event_detail",
    "division": "BSD",
    "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "a8238b916ed80",
-   "name": "CSXC - CapitaLand Sustainability X Challenge 5th Edition [Registration Deadline: 31 Jan 2027]",
-   "org": "HKGBC",
-   "date": "2027-01-31",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "hrs_source": "not_stated",
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1098",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
   },
   {
    "id": "a94fc85f1105c",

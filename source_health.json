@@ -1,27 +1,27 @@
 {
  "OSHC 職安局 研討會": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 4,
+  "last_n": 3,
   "last_method": "oshc-activity+detail",
   "last_error": null,
-  "raw_candidates": 4,
+  "raw_candidates": 3,
   "rejects": {},
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "OSHC Seminars & Conferences": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 11,
+  "last_n": 10,
   "last_method": "oshc-table+detail",
   "last_error": null,
   "raw_candidates": 590,
   "rejects": {
-   "date_range": 579
+   "date_range": 580
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "勞工處 職業健康公開講座": {
   "last_status": "EMPTY_UNVERIFIED",
@@ -30,83 +30,79 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 22,
+  "consecutive_fail": 23,
   "last_success": "2026-11-18",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "公務員事務局 職安健活動 (勞工處/OSHC)": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 10,
+  "last_n": 9,
   "last_method": "csb-table+oshc-detail+pdf",
   "last_error": null,
   "raw_candidates": 12,
   "rejects": {
-   "date_range": 2
+   "date_range": 3
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "CIC 建造業議會 Events": {
-  "last_status": "VERIFIED_EMPTY",
+  "last_status": "FAIL",
   "last_n": 0,
-  "last_method": "playwright+cic-list",
-  "last_error": null,
-  "raw_candidates": 5,
-  "rejects": {
-   "date_range": 5
-  },
-  "consecutive_fail": 0,
+  "last_method": null,
+  "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
+  "raw_candidates": null,
+  "rejects": null,
+  "consecutive_fail": 1,
   "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "CIC BIM Events": {
-  "last_status": "EMPTY_UNVERIFIED",
+  "last_status": "FAIL",
   "last_n": 0,
-  "last_method": "cic-list",
-  "last_error": null,
-  "raw_candidates": 0,
-  "rejects": {},
-  "consecutive_fail": 55,
+  "last_method": null,
+  "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
+  "raw_candidates": null,
+  "rejects": null,
+  "consecutive_fail": 56,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "CIC CITAC Upcoming Events": {
-  "last_status": "EMPTY_UNVERIFIED",
+  "last_status": "FAIL",
   "last_n": 0,
-  "last_method": "cic-list",
-  "last_error": null,
-  "raw_candidates": 0,
-  "rejects": {},
-  "consecutive_fail": 9,
+  "last_method": null,
+  "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
+  "raw_candidates": null,
+  "rejects": null,
+  "consecutive_fail": 10,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "CIC RSTCS 工作坊": {
-  "last_status": "VERIFIED_EMPTY",
+  "last_status": "FAIL",
   "last_n": 0,
-  "last_method": "rstcs",
-  "last_error": null,
-  "raw_candidates": 2,
-  "rejects": {
-   "date_range": 2
-  },
-  "consecutive_fail": 0,
+  "last_method": null,
+  "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
+  "raw_candidates": null,
+  "rejects": null,
+  "consecutive_fail": 1,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "HKIE CPD Calendar": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 7,
+  "last_n": 6,
   "last_method": "hkie-cpd",
   "last_error": null,
   "raw_candidates": 10,
   "rejects": {
-   "date_range": 3
+   "date_range": 4
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04",
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05",
   "canary": {
    "stage": 2,
    "enabled": true,
@@ -127,8 +123,8 @@
    "would_select": "legacy",
    "material_benefit": false,
    "reason": "no_material_benefit",
-   "legacy_ms": 11.37,
-   "scrapling_ms": 112.02,
+   "legacy_ms": 42.72,
+   "scrapling_ms": 67.55,
    "adaptive_state_bytes": 0,
    "gates": {
     "A": "PASS",
@@ -143,16 +139,16 @@
  },
  "HKIE Events": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 42,
+  "last_n": 41,
   "last_method": "hkie-eventlist+detail",
   "last_error": null,
-  "raw_candidates": 50,
+  "raw_candidates": 49,
   "rejects": {
    "social": 8
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "HKIE Building Division": {
   "last_status": "VERIFIED_EMPTY",
@@ -165,7 +161,7 @@
   },
   "consecutive_fail": 0,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "HKIE Structural Division": {
   "last_status": "EMPTY_UNVERIFIED",
@@ -174,9 +170,9 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 55,
+  "consecutive_fail": 56,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "HKIE Fire Division": {
   "last_status": "EMPTY_UNVERIFIED",
@@ -185,37 +181,37 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 55,
+  "consecutive_fail": 56,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "HKIS CPD": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 17,
+  "last_n": 16,
   "last_method": "hkis-list+detail",
   "last_error": null,
   "raw_candidates": 30,
   "rejects": {
-   "date_range": 13
+   "date_range": 14
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "HKGBC 綠建環評": {
   "last_status": "OK_WITH_EVENTS",
-  "last_n": 7,
+  "last_n": 5,
   "last_method": "hkgbc+detail",
   "last_error": null,
   "raw_candidates": 40,
   "rejects": {
    "hkgbc_pseudo": 2,
    "paid": 1,
-   "date_range": 30
+   "date_range": 32
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "IET Hong Kong": {
   "last_status": "FAIL",
@@ -224,9 +220,9 @@
   "last_error": "Playwright 失敗：Error",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 55,
+  "consecutive_fail": 56,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "ICE Upcoming Events": {
   "last_status": "FAIL",
@@ -235,9 +231,9 @@
   "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 29,
+  "consecutive_fail": 30,
   "last_success": "2026-11-15",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "ICE Lectures": {
   "last_status": "FAIL",
@@ -246,9 +242,9 @@
   "last_error": "讀取網頁失敗：HTTP 403（網站封鎖咗雲端伺服器）",
   "raw_candidates": null,
   "rejects": null,
-  "consecutive_fail": 29,
+  "consecutive_fail": 30,
   "last_success": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "IStructE Events": {
   "last_status": "OK_WITH_EVENTS",
@@ -260,8 +256,8 @@
    "date_range": 1
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "IET Online Events": {
   "last_status": "OK_WITH_EVENTS",
@@ -271,8 +267,8 @@
   "raw_candidates": 1,
   "rejects": {},
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "CIC (UK) Events": {
   "last_status": "EMPTY_UNVERIFIED",
@@ -281,9 +277,9 @@
   "last_error": null,
   "raw_candidates": 0,
   "rejects": {},
-  "consecutive_fail": 33,
+  "consecutive_fail": 34,
   "last_success": "2026-11-11",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "CIPHE Hong Kong Events": {
   "last_status": "VERIFIED_EMPTY",
@@ -296,7 +292,7 @@
   },
   "consecutive_fail": 0,
   "last_success": "2026-11-11",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "HKICM Learning / CPD": {
   "last_status": "OK_WITH_EVENTS",
@@ -306,8 +302,8 @@
   "raw_candidates": 3,
   "rejects": {},
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  },
  "TQM Consultants Training": {
   "last_status": "OK_WITH_EVENTS",
@@ -319,7 +315,7 @@
    "date_range": 2
   },
   "consecutive_fail": 0,
-  "last_success": "2026-12-04",
-  "updated": "2026-12-04"
+  "last_success": "2026-12-05",
+  "updated": "2026-12-05"
  }
 }
