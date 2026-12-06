@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:44+08:00",
+ "updated": "2026-12-06T11:20+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -89,12 +89,12 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 41,
+   "n": 38,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 49,
+   "raw_candidates": 44,
    "rejects": {
-    "social": 8
+    "social": 6
    }
   },
   {
@@ -212,12 +212,12 @@
   },
   {
    "source": "IET Online Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 1,
+   "status": "EMPTY_UNVERIFIED",
+   "ok": false,
+   "n": 0,
    "method": "generic",
    "page_title": "IET events and courses search",
-   "raw_candidates": 1,
+   "raw_candidates": 0,
    "rejects": {}
   },
   {
@@ -6689,86 +6689,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLScAaTQdxVco0yTwdJwpPeR5vbQF8jQ4OEXcxHN-_vIU86OCTQ/viewform",
     "formId": "1FAIpQLScAaTQdxVco0yTwdJwpPeR5vbQF8jQ4OEXcxHN-_vIU86OCTQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.1782331527",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.635092851",
-      "profileField": null,
-      "label": "Surname (e.g. Chan) (*Please indicate the registered name in Zoom when joining the seminar in online mode)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1050642657",
-      "profileField": null,
-      "label": "First Name (e.g. Tai Man, Peter) (*Please indicate the registered name in Zoom when joining the seminar in online mode)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1391221203",
-      "profileField": null,
-      "label": "Membership Class & No. (e.g. MW1234567)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1511923871",
-      "profileField": "organisation",
-      "label": "Company",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.476314090",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.556945068",
-      "profileField": null,
-      "label": "Email Address:",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1290947228",
-      "profileField": "phone",
-      "label": "Mobile No.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1810386540",
-      "profileField": null,
-      "label": "Mode of Attendance for the seminar",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2127872921",
-      "profileField": null,
-      "label": "Are you member of HKIE-BSD?",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1234555412",
-      "profileField": null,
-      "label": "Important Note:  \n1. The personal information collected is solely for the arrangement on this event and they will be destroyed after the event.\n\n2. For online participants, they will be informed by a confirmation email with a Zoom pre-registration link few days before the event. Transfer or sharing of the registration is prohibited.",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
@@ -7470,6 +7392,9 @@
    "source": "HKICM Learning / CPD",
    "group": "HKICM",
    "auto": true,
+   "venue": "Civil Aviation Department Headquarters – Aviation Education Path, Hong Kong International Airport",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfQdToSxWnZREEV3gcJbmmmkYNJDCH8Yd2ctwxU2vC_QSuAUw/viewform",
@@ -7480,10 +7405,7 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_google_forms,pos_text"
-   },
-   "venue": "Civil Aviation Department Headquarters – Aviation Education Path, Hong Kong International Airport",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE"
+   }
   },
   {
    "id": "a53599c80cff4",
@@ -7508,9 +7430,9 @@
    "course_code": "2026199",
    "registration_closing_date": "2026-12-06",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
@@ -8919,90 +8841,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfnUXZCk4L-x898lwAQN2FFBbv43OjIt_a4TngkmgLbu1XF5A/viewform",
     "formId": "1FAIpQLSfnUXZCk4L-x898lwAQN2FFBbv43OjIt_a4TngkmgLbu1XF5A",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.87524538",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1308442737",
-      "profileField": "phone",
-      "label": "Mobile Phone Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.520564535",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1644397419",
-      "profileField": null,
-      "label": "Last Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1160914862",
-      "profileField": null,
-      "label": "First Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.271899701",
-      "profileField": null,
-      "label": "Preferred Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1221737252",
-      "profileField": null,
-      "label": "Gender",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1160419951",
-      "profileField": null,
-      "label": "Age",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.984312129",
-      "profileField": "organisation",
-      "label": "Professional Associations/Institutions",
-      "type": "RADIO",
-      "safePrefill": true,
-      "options": [
-       "Hong Kong Institution of Engineers (HKIE)",
-       ""
-      ]
-     },
-     {
-      "entryId": "entry.1742668315",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership no.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.216367907",
-      "profileField": null,
-      "label": "Emergency Contact",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
