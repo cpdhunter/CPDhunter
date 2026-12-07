@@ -2,7 +2,7 @@
 window.SITE = {
   operator: "cpdhunter］",   // 你的全名或公司名稱
   email: "［hkcpdhunter@gmail.com］",        // 例如 hello@cpdhunter.hk
-  effective: "2026-10-29"       // 條款生效／最後更新日期
+  effective: "2026-12-07"       // 條款生效／最後更新日期
 };
 document.addEventListener("DOMContentLoaded", () => {
   for (const [k, v] of Object.entries(window.SITE))
