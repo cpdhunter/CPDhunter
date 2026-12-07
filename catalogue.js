@@ -10,36 +10,59 @@
     return /\d{1,2}:\d{2}/.test(String((event && event.time) || ""));
   }
 
-  function isRegistrationClosed(event) {
+  function parseRegistrationDeadlineMs(event) {
     const reg = event && event.registration;
-    return !!(reg && typeof reg === "object" && reg.status === "CLOSED");
+    if (!reg || typeof reg !== "object" || !reg.deadline) return null;
+    const raw = String(reg.deadline).trim();
+    if (!raw) return null;
+    const ms = Date.parse(raw);
+    return Number.isFinite(ms) ? ms : null;
   }
 
-  function isCatalogueEligible(event) {
-    return !!event && hasTimeSlot(event) && !isRegistrationClosed(event);
+  /** HARD GUARD: passed registration.deadline must exclude the event. */
+  function isRegistrationDeadlinePassed(event, now) {
+    const ms = parseRegistrationDeadlineMs(event);
+    if (ms == null) return false;
+    const t = now instanceof Date ? now.getTime() : typeof now === "number" ? now : Date.now();
+    return t > ms;
   }
 
-  function isVisibleFuture(event, today) {
-    return isCatalogueEligible(event) && !!event.date && event.date >= String(today || "");
+  function isRegistrationClosed(event, now) {
+    const reg = event && event.registration;
+    if (reg && typeof reg === "object" && reg.status === "CLOSED") return true;
+    // Passed official deadline closes eligibility even if status was left OPEN/UNKNOWN.
+    return isRegistrationDeadlinePassed(event, now);
   }
 
-  function catalogueEvents(events, today) {
+  function isCatalogueEligible(event, now) {
+    if (!event || !hasTimeSlot(event)) return false;
+    if (isRegistrationClosed(event, now)) return false;
+    // Hard error path: deadline past ⇒ never eligible.
+    if (isRegistrationDeadlinePassed(event, now)) return false;
+    return true;
+  }
+
+  function isVisibleFuture(event, today, now) {
+    return isCatalogueEligible(event, now) && !!event.date && event.date >= String(today || "");
+  }
+
+  function catalogueEvents(events, today, now) {
     const list = Array.isArray(events) ? events : [];
-    if (today) return list.filter((e) => isVisibleFuture(e, today));
-    return list.filter(isCatalogueEligible);
+    if (today) return list.filter((e) => isVisibleFuture(e, today, now));
+    return list.filter((e) => isCatalogueEligible(e, now));
   }
 
-  function searchCatalogue(events, query, today) {
+  function searchCatalogue(events, query, today, now) {
     const q = String(query || "").trim().toLowerCase();
-    return catalogueEvents(events, today).filter((e) => {
+    return catalogueEvents(events, today, now).filter((e) => {
       if (!q) return true;
       const hay = `${e.name || ""} ${e.org || ""} ${e.source || ""}`.toLowerCase();
       return hay.includes(q);
     });
   }
 
-  function canStartPrepareRegistration(event) {
-    return !isRegistrationClosed(event);
+  function canStartPrepareRegistration(event, now) {
+    return !isRegistrationClosed(event, now);
   }
 
   function isLocallyRegistered(state) {
@@ -61,6 +84,8 @@
 
   return {
     hasTimeSlot,
+    parseRegistrationDeadlineMs,
+    isRegistrationDeadlinePassed,
     isRegistrationClosed,
     isCatalogueEligible,
     isVisibleFuture,

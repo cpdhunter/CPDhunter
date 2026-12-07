@@ -484,6 +484,26 @@ def _best_candidate(
     return best[0], best[2], best[3]
 
 
+def _hkie_deadline_fields(html: str) -> dict:
+    """Extract event-specific registration.deadline from HKIE detail HTML."""
+    try:
+        from registration_deadline import (
+            deadline_to_iso,
+            extract_registration_deadline,
+            now_hkt,
+        )
+    except Exception:
+        return {}
+    deadline = extract_registration_deadline(html or "")
+    if not deadline:
+        return {}
+    out = {"deadline": deadline_to_iso(deadline)}
+    if now_hkt() > deadline:
+        out["status"] = "CLOSED"
+        out["status_reason"] = "deadline_passed"
+    return out
+
+
 def discover_hkie(session: requests.Session, event: dict) -> Optional[dict]:
     url = (event.get("url") or "").strip()
     m = HKIE_EVENT_DETAIL_RE.match(url.split("#")[0].split("?")[0])
@@ -500,56 +520,91 @@ def discover_hkie(session: requests.Session, event: dict) -> Optional[dict]:
             "confidence": "LOW",
             "discoveryMethod": "hkie_eventdetail_empty",
         }
-    # Prefer Google Forms, then Eventbrite, then HKIE portal
+    deadline_fields = _hkie_deadline_fields(html)
+
+    def _with_deadline(payload: dict) -> dict:
+        if not deadline_fields:
+            return payload
+        out = dict(payload)
+        out["deadline"] = deadline_fields["deadline"]
+        # Passed official deadline closes the event even without "Registration closed".
+        if deadline_fields.get("status") == "CLOSED":
+            out["status"] = "CLOSED"
+            out["status_reason"] = deadline_fields.get("status_reason") or "deadline_passed"
+            if out.get("confidence") in (None, "LOW"):
+                out["confidence"] = "HIGH"
+        return out
+
+    # Prefer Google Forms, then Microsoft Forms already in the payload,
+    # then Eventbrite, then HKIE portal.
     gforms = extract_gform_urls(html)
     if gforms:
-        return {
+        return _with_deadline({
             "mechanism": "GOOGLE_FORMS",
             "destination": gforms[0],
             "status": "UNKNOWN",  # schema enrich will set OPEN/CLOSED
             "sourceUrlClass": src_class,
             "confidence": "HIGH",
             "discoveryMethod": "hkie_eventdetail_gform",
-        }
+        })
+    ms = re.findall(
+        r"https?://forms\.cloud\.microsoft/[A-Za-z0-9_./\-?=&%]+",
+        html,
+        re.I,
+    ) or re.findall(
+        r"https?://forms\.office\.com/[A-Za-z0-9_./\-?=&%]+",
+        html,
+        re.I,
+    )
+    if ms:
+        return _with_deadline({
+            "mechanism": "MICROSOFT_FORMS",
+            "destination": ms[0].rstrip(").,;'\""),
+            "status": "OPEN",
+            "sourceUrlClass": src_class,
+            "confidence": "HIGH",
+            "discoveryMethod": "hkie_eventdetail_msform",
+            "requiresManualCompletion": True,
+        })
     eb = re.findall(r"https?://(?:www\.)?eventbrite\.(?:com|hk|co\.uk)/e/[A-Za-z0-9\-]+", html, re.I)
     if eb:
-        return {
+        return _with_deadline({
             "mechanism": "EVENTBRITE",
             "destination": eb[0],
             "status": "OPEN",
             "sourceUrlClass": src_class,
             "confidence": "HIGH",
             "discoveryMethod": "hkie_eventdetail_eventbrite",
-        }
+        })
     portal = re.findall(
         r"https?://event\.hkie\.org\.hk/events/share\?[A-Za-z0-9_=&%\-]+", html, re.I
     )
     if portal:
-        return {
+        return _with_deadline({
             "mechanism": "HKIE_PORTAL",
             "destination": portal[0],
             "status": "LOGIN_REQUIRED",
             "sourceUrlClass": src_class,
             "confidence": "HIGH",
             "discoveryMethod": "hkie_eventdetail_portal",
-        }
+        })
     if explicit_closed_registration(html):
-        return {
+        return _with_deadline({
             "mechanism": "REGISTRATION_CLOSED",
             "destination": None,
             "status": "CLOSED",
             "sourceUrlClass": src_class,
             "confidence": "MEDIUM",
             "discoveryMethod": "hkie_eventdetail_closed_text",
-        }
-    return {
+        })
+    return _with_deadline({
         "mechanism": "REGISTRATION_LINK_NOT_FOUND",
         "destination": None,
         "status": "UNKNOWN",
         "sourceUrlClass": src_class,
         "confidence": "LOW",
         "discoveryMethod": "hkie_eventdetail_no_reg_link",
-    }
+    })
 
 
 def _load_hkgbc_index(session: requests.Session, cache: dict) -> List[dict]:
@@ -1240,7 +1295,7 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
             "confidence": discovered.get("confidence") or "LOW",
             "discoveryMethod": discovered.get("discoveryMethod") or "",
         }
-        return out
+        return _merge_deadline_fields(None, discovered, out)
 
     out = dict(existing)
     rank = {"HIGH": 3, "MEDIUM": 2, "LOW": 1}
@@ -1269,7 +1324,7 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
             out["status"] = existing["status"]
         elif discovered.get("status"):
             out["status"] = discovered["status"]
-        return out
+        return _merge_deadline_fields(existing, discovered, out)
 
     # Official HIGH CLOSED evidence must not be overwritten by a later OPEN link.
     if existing.get("status") == "CLOSED" and (existing.get("confidence") or "") == "HIGH":
@@ -1277,7 +1332,7 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
             out["status"] = "CLOSED"
             if existing.get("mechanism") == "REGISTRATION_CLOSED":
                 out["mechanism"] = "REGISTRATION_CLOSED"
-            return out
+            return _merge_deadline_fields(existing, discovered, out)
 
     # Non-gforms existing: prefer higher-confidence discovery
     if rank.get(discovered.get("confidence") or "LOW", 0) >= rank.get(
@@ -1288,6 +1343,28 @@ def merge_registration(existing: Optional[dict], discovered: dict) -> dict:
             out["destination"] = discovered.get("destination")
         if discovered.get("status"):
             out["status"] = discovered["status"]
+    return _merge_deadline_fields(existing, discovered, out)
+
+
+def _merge_deadline_fields(existing: Optional[dict], discovered: dict, out: dict) -> dict:
+    """Preserve registration.deadline / status_reason across merges."""
+    existing = existing or {}
+    discovered = discovered or {}
+    deadline = discovered.get("deadline") or existing.get("deadline") or out.get("deadline")
+    if deadline:
+        out["deadline"] = deadline
+    # Passed-deadline CLOSED must not be downgraded by a later OPEN discovery.
+    if discovered.get("status_reason") == "deadline_passed" or existing.get("status_reason") == "deadline_passed":
+        if out.get("status") != "CLOSED" and (
+            discovered.get("status") == "CLOSED" or existing.get("status") == "CLOSED"
+        ):
+            out["status"] = "CLOSED"
+        if out.get("status") == "CLOSED":
+            out["status_reason"] = "deadline_passed"
+    elif discovered.get("status_reason") and not out.get("status_reason"):
+        out["status_reason"] = discovered["status_reason"]
+    elif existing.get("status_reason") and not out.get("status_reason"):
+        out["status_reason"] = existing["status_reason"]
     return out
 
 
@@ -1335,6 +1412,13 @@ def enrich_registration_discovery(
             ):
                 raise RuntimeError("refusing registration meta with value/answer")
             ev["registration"] = merged
+            try:
+                from registration_deadline import apply_registration_deadline_status
+
+                apply_registration_deadline_status(ev)
+                merged = ev.get("registration") or merged
+            except Exception:
+                pass
             mech = merged.get("mechanism") or "UNKNOWN"
             stats["by_mechanism"][mech] = stats["by_mechanism"].get(mech, 0) + 1
             if merged.get("destination"):

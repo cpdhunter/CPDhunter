@@ -398,6 +398,22 @@ def _extract_registration_destination(html: str) -> Optional[str]:
         if canonical_viewform_url:
             return canonical_viewform_url(url)
         return url
+    # Official Microsoft Forms links that already appear in the detail payload.
+    for text in texts:
+        m = re.search(
+            r"https?://forms\.cloud\.microsoft/[A-Za-z0-9_./\-?=&%]+",
+            text or "",
+            re.I,
+        )
+        if m:
+            return m.group(0).rstrip(").,;\'\"")
+        m = re.search(
+            r"https?://forms\.office\.com/[A-Za-z0-9_./\-?=&%]+",
+            text or "",
+            re.I,
+        )
+        if m:
+            return m.group(0).rstrip(").,;\'\"")
     return None
 
 
@@ -444,6 +460,23 @@ def parse_hkie_event_detail(
     title = _choose_title(api_title, soup, existing_title)
     is_free = True if _FREE_RE.search(description or "") or _FREE_RE.search(soup.get_text(" ", strip=True)[:2000]) else None
     dest = _extract_registration_destination(html or "")
+    # Event-specific registration deadline from the same detail context only.
+    registration_deadline = None
+    try:
+        from registration_deadline import extract_registration_deadline
+
+        blob = " ".join(
+            p
+            for p in (
+                description,
+                _section_text(soup, "Registration Enquiry"),
+                soup.get_text(" ", strip=True)[:5000],
+            )
+            if p
+        )
+        registration_deadline = extract_registration_deadline(blob)
+    except Exception:
+        registration_deadline = None
 
     out: Dict[str, Any] = {
         "title": title,
@@ -463,6 +496,9 @@ def parse_hkie_event_detail(
         "cpd_hours": cpd,
         "is_free": is_free,
         "registration_destination": dest,
+        "registration_deadline": registration_deadline.isoformat(timespec="seconds")
+        if registration_deadline
+        else None,
         "venueSource": "event_detail" if (venue or attendance or event_mode_raw) else None,
         "detail_ok": bool(fields or organisers or title),
     }
@@ -507,6 +543,18 @@ def apply_hkie_detail(event: Dict[str, Any], detail: Dict[str, Any]) -> Dict[str
         event["is_free"] = True
     if detail.get("registration_destination") and not event.get("registration_destination"):
         event["registration_destination"] = detail["registration_destination"]
+    if detail.get("registration_deadline"):
+        event["registration_deadline"] = detail["registration_deadline"]
+        try:
+            from registration_deadline import (
+                apply_registration_deadline_status,
+                parse_deadline_value,
+            )
+
+            parsed = parse_deadline_value(detail["registration_deadline"])
+            apply_registration_deadline_status(event, extracted_deadline=parsed)
+        except Exception:
+            pass
     event["hkie_detail_enriched"] = True
     return event
 

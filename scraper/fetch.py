@@ -1208,6 +1208,10 @@ def clean(e, src, rejects, today=None):
             out["course_code"] = str(e["course_code"])[:32]
         if e.get("registration_closing_date"):
             out["registration_closing_date"] = str(e["registration_closing_date"])[:10]
+        # Persist parser-provided registration deadline text/date for later
+        # normalization into registration.deadline (OSHC / CIPHE / HKIE).
+        if e.get("registration_deadline") and not out.get("registration_deadline"):
+            out["registration_deadline"] = str(e["registration_deadline"])[:80]
         if e.get("registration_closed") is True:
             existing_reg = out.get("registration") if isinstance(out.get("registration"), dict) else {}
             dest = existing_reg.get("destination")
@@ -2298,6 +2302,15 @@ def main():
         log(f"Google Forms enrichment: {gstats}")
     except Exception as ex:
         log(f"Google Forms enrichment skipped: {type(ex).__name__}: {ex}")
+    # Re-evaluate stored registration deadlines (including stale retained rows)
+    # so a past deadline closes without requiring a fresh network fetch.
+    try:
+        from registration_deadline import apply_registration_deadlines
+
+        dl_stats = apply_registration_deadlines(events)
+        log(f"Registration deadlines: {dl_stats}")
+    except Exception as ex:
+        log(f"Registration deadline evaluation skipped: {type(ex).__name__}: {ex}")
     # Keep CLOSED events in the published dataset so My Events / eventById
     # still work for already-registered users. Frontend hides them from the
     # normal catalogue. Track the count as a rejection diagnostic only.

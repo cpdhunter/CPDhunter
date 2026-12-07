@@ -22,6 +22,32 @@ function getEventMode() {
   return null;
 }
 
+function getCatalogue() {
+  if (typeof CPDCatalogue !== 'undefined' && CPDCatalogue) return CPDCatalogue;
+  if (typeof require === 'function') {
+    try {
+      return require('./catalogue');
+    } catch (err) {
+      return null;
+    }
+  }
+  return null;
+}
+
+function isClosedForRecommendation(e) {
+  const cat = getCatalogue();
+  if (cat && typeof cat.isRegistrationClosed === 'function') {
+    return !!cat.isRegistrationClosed(e);
+  }
+  const reg = e && e.registration && typeof e.registration === 'object' ? e.registration : null;
+  if (reg && reg.status === 'CLOSED') return true;
+  if (reg && reg.deadline) {
+    const ms = Date.parse(String(reg.deadline));
+    if (Number.isFinite(ms) && Date.now() > ms) return true;
+  }
+  return false;
+}
+
 function getRequirements(memberType) {
   return memberType === 'trainee' ? Object.assign({}, TRAINEE_REQ) : Object.assign({}, CORP_REQ);
 }
@@ -116,7 +142,7 @@ function scoreEvent(e, ctx) {
   if (e.free === false) return null;
 
   const reg = e.registration && typeof e.registration === 'object' ? e.registration : null;
-  if (reg && reg.status === 'CLOSED') return null;
+  if (isClosedForRecommendation(e)) return null;
 
   let regState = null;
   if (typeof ctx.getRegState === 'function') {
