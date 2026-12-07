@@ -326,6 +326,27 @@ function getRecommendationReasons(scored) {
 }
 
 /**
+ * At most ONE short personalised reason for the card.
+ * Never repeats badge facts (fee / mode / hours / category label).
+ * Never returns a "免費" reason when free is not confirmed (avoids contradiction).
+ * Does not alter score or ranking — display only.
+ */
+function compactPersonalisedReason(scored) {
+  if (!scored) return null;
+  const items = getRecommendationReasons(scored);
+  const cat = scored.cat || (scored.flags && scored.flags.cat) || '';
+  const closes = items.find((r) => r && r.code === 'closes_deficit');
+  if (closes && cat) return '可補你今年 ' + cat + ' 缺口';
+  const deficit = items.find((r) => r && r.code === 'cat_deficit');
+  if (deficit && cat) return '可補你今年 ' + cat + ' 缺口';
+  const primary = items.find((r) => r && r.code === 'disc_primary');
+  if (primary && primary.text) return primary.text;
+  const related = items.find((r) => r && r.code === 'disc_related');
+  if (related && related.text) return related.text;
+  return null;
+}
+
+/**
  * Rank future events. Stable tie-break: score desc, date asc, id asc.
  * Never mutates input event objects.
  * @returns {{ ranked, emptyKind, deficits, max }}
@@ -434,6 +455,7 @@ _root.CPDRecommendations = {
   scoreEvent,
   rankEvents,
   getRecommendationReasons,
+  compactPersonalisedReason,
   emptyStateMessage,
   hasConfirmedDestination,
   hasGFormSafePrefill
@@ -450,6 +472,7 @@ if (typeof module !== 'undefined' && module.exports) {
     scoreEvent,
     rankEvents,
     getRecommendationReasons,
+    compactPersonalisedReason,
     emptyStateMessage,
     hasConfirmedDestination,
     hasGFormSafePrefill

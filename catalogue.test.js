@@ -407,3 +407,100 @@ describe('registration deadline hard guard', () => {
     assert.equal(C.isCatalogueEligible(e, now), false);
   });
 });
+
+
+describe('shared structured filters (catalogue + recommendations)', () => {
+  const api = C;
+  const today = '2026-12-07';
+  const base = (over = {}) =>
+    Object.assign(
+      {
+        id: 'sf1',
+        name: 'Sample',
+        date: '2026-12-10',
+        time: '18:30-20:00',
+        free: true,
+        region: 'HK',
+        source: 'HKIE',
+        group: 'HKIE',
+        mode: 'ONLINE',
+        cat: 'H&S',
+        registration: { status: 'OPEN' }
+      },
+      over
+    );
+
+  it('all / empty filters allow free=true', () => {
+    assert.equal(api.matchesStructuredFilters(base({ free: true }), {}), true);
+  });
+
+  it('all / empty filters allow free=null under existing policy', () => {
+    assert.equal(api.matchesStructuredFilters(base({ free: null }), {}), true);
+  });
+
+  it('confirmed-free requires free===true', () => {
+    assert.equal(api.matchesStructuredFilters(base({ free: true }), { freeOnly: true }), true);
+    assert.equal(api.matchesStructuredFilters(base({ free: null }), { freeOnly: true }), false);
+    assert.equal(api.matchesStructuredFilters(base({ free: undefined }), { freeOnly: true }), false);
+    assert.equal(api.matchesStructuredFilters(base({ free: false }), { freeOnly: true }), false);
+  });
+
+  it('mode filters Online/Hybrid/F2F/Unknown respected', () => {
+    assert.equal(api.matchesStructuredFilters(base({ mode: 'ONLINE' }), { modes: ['ONLINE'] }), true);
+    assert.equal(api.matchesStructuredFilters(base({ mode: 'HYBRID' }), { modes: ['ONLINE'] }), false);
+    assert.equal(api.matchesStructuredFilters(base({ mode: 'HYBRID' }), { modes: ['HYBRID'] }), true);
+    assert.equal(api.matchesStructuredFilters(base({ mode: 'FACE_TO_FACE' }), { modes: ['FACE_TO_FACE'] }), true);
+    assert.equal(api.matchesStructuredFilters(base({ mode: 'UNKNOWN' }), { modes: ['UNKNOWN'] }), true);
+    assert.equal(api.matchesStructuredFilters(base({ mode: 'ONLINE' }), { modes: ['HYBRID', 'FACE_TO_FACE'] }), false);
+  });
+
+  it('category filters DSTM / H&S / GPM / OTM respected', () => {
+    assert.equal(api.matchesStructuredFilters(base({ cat: 'DSTM' }), { category: 'DSTM' }), true);
+    assert.equal(api.matchesStructuredFilters(base({ cat: 'H&S' }), { category: 'H&S' }), true);
+    assert.equal(api.matchesStructuredFilters(base({ cat: 'GPM' }), { category: 'GPM' }), true);
+    assert.equal(api.matchesStructuredFilters(base({ cat: 'OTM' }), { category: 'OTM' }), true);
+    assert.equal(api.matchesStructuredFilters(base({ cat: 'OTM' }), { category: 'H&S' }), false);
+  });
+
+  it('7-day window uses shared sevenDayLimit definition', () => {
+    const limit = api.sevenDayLimit(today);
+    assert.equal(
+      api.matchesStructuredFilters(base({ date: '2026-12-08' }), { today, dayLimit: limit }),
+      true
+    );
+    assert.equal(
+      api.matchesStructuredFilters(base({ date: '2026-12-20' }), { today, dayLimit: limit }),
+      false
+    );
+    assert.equal(
+      api.matchesStructuredFilters(base({ date: '2026-12-01' }), { today, dayLimit: limit }),
+      false
+    );
+  });
+
+  it('region and source filters respected', () => {
+    assert.equal(api.matchesStructuredFilters(base({ region: 'HK' }), { region: 'HK' }), true);
+    assert.equal(api.matchesStructuredFilters(base({ region: 'Overseas' }), { region: 'HK' }), false);
+    assert.equal(api.matchesStructuredFilters(base({ group: 'OSHC', source: 'OSHC' }), { source: 'OSHC' }), true);
+    assert.equal(api.matchesStructuredFilters(base({ group: 'HKIE', source: 'HKIE' }), { source: 'OSHC' }), false);
+  });
+
+  it('filterEligibleWithStructured applies CLOSED / deadline eligibility first', () => {
+    const open = base({ id: 'o', free: true, registration: { status: 'OPEN' } });
+    const closed = base({
+      id: 'c',
+      free: true,
+      registration: { status: 'CLOSED', status_reason: 'deadline_passed', deadline: '2026-12-04T23:59:59+08:00' }
+    });
+    const out = api.filterEligibleWithStructured([open, closed], { freeOnly: true }, null, Date.parse('2026-12-07T12:00:00+08:00'));
+    assert.deepEqual(out.map((e) => e.id), ['o']);
+  });
+
+  it('hasActiveStructuredFilters detects any structured dimension', () => {
+    assert.equal(api.hasActiveStructuredFilters({}), false);
+    assert.equal(api.hasActiveStructuredFilters({ freeOnly: true }), true);
+    assert.equal(api.hasActiveStructuredFilters({ modes: ['ONLINE'] }), true);
+    assert.equal(api.hasActiveStructuredFilters({ category: 'H&S' }), true);
+    assert.equal(api.hasActiveStructuredFilters({ dayLimit: '2026-12-14' }), true);
+  });
+});
