@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:20+08:00",
+ "updated": "2026-12-07T11:42+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -92,9 +92,9 @@
    "n": 38,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 44,
+   "raw_candidates": 43,
    "rejects": {
-    "social": 6
+    "social": 5
    }
   },
   {
@@ -244,34 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "aa847036940ad",
-   "name": "Esports- What is it and why should we care? (Online)",
-   "org": "IET Anglian Coastal",
-   "date": "2026-11-05",
-   "time": "03:00-04:15",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://localevents.theiet.org/network/hongkong",
-   "region": "HK",
-   "online": true,
-   "free": true,
-   "source": "IET Hong Kong",
-   "group": "IET",
-   "auto": true,
-   "registration": {
-    "mechanism": "UNKNOWN",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "fetch_error:SSLError"
-   }
-  },
   {
    "id": "a478779907b35",
    "name": "【Heart Caring Campaign/Joyful@Healthy Workplace】High Stress Actually “Breaks Your Heart”? The Relationship Between Mental Health and Cardiovascular Disease Webinar",
@@ -607,12 +579,12 @@
    "group": "HKIE",
    "auto": true,
    "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ad706505f713be01510fb27&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=jMoq9qIre0Ggwas_ECDMxEPOFUZmm3dNnshP9NNj6V5UOU84TTlCWkVZSzNaVlRTTzlZNkpUWEE3NS4u",
+    "status": "OPEN",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
+    "discoveryMethod": "hkie_eventdetail_msform"
    }
   },
   {
@@ -637,10 +609,12 @@
    "registration": {
     "mechanism": "HKIE_PORTAL",
     "destination": "https://event.hkie.org.hk/events/share?id=6ace682f5f713be0150de637&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
+    "status": "CLOSED",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
+    "discoveryMethod": "hkie_eventdetail_portal",
+    "deadline": "2026-10-30T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    }
   },
   {
@@ -937,12 +911,12 @@
    "group": "HKIE",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vupH_3p3h7DVFkuskbaof_wpUQ0dGMjRCTVNGMEFUNFRZM1ZZRUJXQzVITi4u",
+    "status": "OPEN",
     "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform"
    }
   },
   {
@@ -3036,12 +3010,14 @@
    "venueSource": "event_detail",
    "division": "Electrical Division",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUNUMxSEdITVU3T05CQVY0UloyNFZFVDdLMi4u",
+    "status": "CLOSED",
     "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "deadline": "2026-11-18T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    }
   },
   {
@@ -4522,12 +4498,14 @@
    "division": "Electrical Division",
    "mode": "HYBRID",
    "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6afc55801f1d426669c79f86&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUNVU4QlhOWDg3R08wUEI4MUQ2TDZMQUxZVS4u&amp",
+    "status": "CLOSED",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "deadline": "2026-11-24T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    }
   },
   {
@@ -5992,7 +5970,9 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2026-12-02T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "venue": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong",
    "modeText": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong",
@@ -6550,19 +6530,23 @@
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUQVhHMDlIVkFVMzkzMzZZNkUxRFJMV1hSOC4u",
+    "status": "CLOSED",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "requiresManualCompletion": true,
+    "deadline": "2026-12-04T23:59:59+08:00",
+    "status_reason": "deadline_passed"
+   },
+   "registration_deadline": "2026-12-04T23:59:59+08:00",
    "venue": "Chan Yat Mei Sophie Room, 9/F, the HKIE Headquarters and via ZOOM (online)",
    "description": "[Event] Dear members Technical Seminar - Form Project Decisions to Legal Disputes: How Project Management Choice create or avoid legal risk Organised by EL Division 7 December 2026 Please note that the Technical Seminar - Form Project Decisions to Legal Disputes: How Project Management Choice create or avoid legal risk will be held on 7 December 2026 from 6:30pm to 8:00pm at Chan Yat Mei Sophie Room, 9/F, the HKIE Headquarters and via ZOOM (online) . The event is free of charge. Registration is required. The number of participants is limited to 30 (physical) and 500 (online). Applications will be accepted on a first-come first-served basis. Priority will be given to members of EL Division. For details, please click here . For registration, please register online at https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUQVhHMDlIVkFVMzkzMzZZNkUxRFJMV1hSOC4u . The deadline for registration is 4 December 2026 . Successful applicants will be notified separately. For enquiries, please contact EL Division via Email: techprogramme.hkie.ele.div@gmail.com . Electrical Division Committee 2023 © HKIE",
    "venueSource": "event_detail",
    "division": "Electrical Division",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
+   "mode": "HYBRID"
   },
   {
    "id": "a30d451c38ea9",
@@ -6924,7 +6908,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2026-12-08T23:59:59+08:00"
    },
    "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
    "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
@@ -7436,7 +7421,9 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2026-12-06T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "venue": "No.22, Chun Cheong Street, Tseung Kwan O Industrial Estate, Hong Kong",
    "modeText": "No.22, Chun Cheong Street, Tseung Kwan O Industrial Estate, Hong Kong",
@@ -7705,7 +7692,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2026-12-10T23:59:59+08:00"
    },
    "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
    "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
@@ -8055,21 +8043,22 @@
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/r/rJJ8Vw8T4K",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "requiresManualCompletion": true
+   },
    "venue": "Sophie Room, The HKIE Headquarters 9/F Island Beverley, No 1 Great George Street, Causeway Bay, Hong Kong",
    "modeText": "HYBRID",
    "attendanceMode": "HYBRID",
    "description": "Language: English Topics: “FloodVLM-ST: A Unified Spatiotemporal Vision-Language Framework for Real-Time Urban Flood Severity Assessment” by Dr Peter Kok Yiu WONG “Surgi-Diff: A Diffusion-Based Generative Framework for Postoperative Outcome Prediction and Surgical Planning in Adolescent Idiopathic Scoliosis” by Dr Nan MENG (represented by one of the co-authors Mr Zishen CHEN) “Pioneering Up-Scaling of Photoelectrochemical System for Low-Carbon Saline Sewage Treatment Coupled with Green Hydrogen Production” by Dr Cheuk Wai LUNG Registration: Please complete the online registration form form by Monday, 14 December 2026 to reserve your place. In-person places are limited and will be allocated on a first-come, first-served basis. If all in-person places are filled, registration for attendance via Zoom will be offered as an alternative. Enquiries: Please contact the Corporate Communications Section at 2895 4446 or email to hkietransactions@hkie.org.hk . Remarks: A Certificate of Attendance will be issued to participants who attend more than 50% of the lecture. The HKIE reserves the right to amend the lecture programme, reschedule or cancel the lecture.",
    "venueSource": "event_detail",
    "division": "The Hong Kong Institution of Engineers",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
+   "mode": "HYBRID"
   },
   {
    "id": "adf6ef9477e9b",
@@ -8424,6 +8413,7 @@
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration_deadline": "2026-12-10T23:59:59+08:00",
    "venue": "Online (via Zoom)",
    "modeText": "ONLINE",
    "attendanceMode": "ONLINE",
@@ -8437,7 +8427,8 @@
     "status": "LOGIN_REQUIRED",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
+    "discoveryMethod": "hkie_eventdetail_portal",
+    "deadline": "2026-12-10T23:59:59+08:00"
    }
   },
   {
@@ -9241,7 +9232,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-03T23:59:59+08:00"
    },
    "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
    "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
@@ -9331,8 +9323,10 @@
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "deadline": "2026-12-24T23:59:59+08:00"
    },
+   "registration_deadline": "2026-12-24T23:59:59+08:00",
    "venue": "HKIE Headquarter",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
@@ -9370,7 +9364,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-06T23:59:59+08:00"
    },
    "venue": "徐匯區龍啟路588號辦公大堂（地鐵11號線雲錦路4號口出站步行800米即達)",
    "modeText": "徐匯區龍啟路588號辦公大堂（地鐵11號線雲錦路4號口出站步行800米即達)",
@@ -9408,7 +9403,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-04T23:59:59+08:00"
    },
    "venue": "1 Wui Man Road, West Kowloon, Hong Kong",
    "modeText": "1 Wui Man Road, West Kowloon, Hong Kong",
@@ -9559,8 +9555,10 @@
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "deadline": "2026-12-18T23:59:59+08:00"
    },
+   "registration_deadline": "2026-12-18T23:59:59+08:00",
    "venue": "BSI Hong Kong office, 23rd Floor, Cambridge House, Taikoo Place, 979 King’s Road, Hong Kong",
    "description": "Organiser Aircraft Division, The Hong Kong Institution of Engineers (HKIE) Collaborating partner British Standards Institution (BSI) Date 11-15 January 2027 (09:00– 17:00) Venue BSI Hong Kong office, 23rd Floor, Cambridge House, Taikoo Place, 979 King’s Road, Hong Kong Class size Maximum class size: 20 participants Specification(s) AS9100:2016 (Revision D) Lead Auditor Training- The course is certified by Probitas Authentication, and meets the applicable training requirements of AS9104/3 Registration Complete the online registration form via the following link: Registration Form Registration deadline: 18 December 2026 Medium of instruction English Training mode (i) Classroom training delivered by qualified BSI trainer (ii) Practical auditing practices and skills shared by HKIE subject matter experts Course Fee HKD 13,800 Payment method Payment details will be provided to successful applicants MATF pre-approved course Professional Training and Examination Refund Scheme under the Maritime and Aviation Training Fund (http://www.matf.gov.hk) - Pre-approved Course Code AC203 Certificate Refer to the Certificate & Recognition section Enquiry Please contact Ir Thomas Tam at 91728372 or thomas.tam.kw@gmail.com Course objectives and learning outcomes: AS9100:2016 is an internationally recognised quality management system standard for the aviation, space and defence industries. It supports organisations in meeting customer and applicable statutory and regulatory requirements, enhancing customer satisfaction and continually improving their quality management systems. This intensive five-day AS9100:2016 Lead Auditor Training Course introduces internationally recognised auditing practices and equips participants with the knowledge and skills required to lead audit activities within their organisations. Participants will gain an understanding of the requirements of ISO 9001:2015 and AS9100:2016. They will also develop the skills needed to plan, conduct, report and follow up on au",
    "venueSource": "event_detail",
@@ -9595,7 +9593,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-10T23:59:59+08:00"
    },
    "venue": "By online media - ZOOM",
    "modeText": "By online media - ZOOM",
@@ -9633,7 +9632,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-07T23:59:59+08:00"
    },
    "venue": "By online media - ZOOM",
    "modeText": "By online media - ZOOM",
@@ -9944,7 +9944,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-13T23:59:59+08:00"
    },
    "venue": "By Online Media – Zoom",
    "modeText": "By Online Media – Zoom",
@@ -9982,7 +9983,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-14T23:59:59+08:00"
    },
    "venue": "By online media - ZOOM",
    "modeText": "By online media - ZOOM",
@@ -10020,7 +10022,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-11T23:59:59+08:00"
    },
    "venue": "Unit B, Ground Floor, Yau Tak Industrial Bldg, 10 Tin Hau Road, Tuen Mun",
    "modeText": "Unit B, Ground Floor, Yau Tak Industrial Bldg, 10 Tin Hau Road, Tuen Mun",
@@ -10058,7 +10061,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-09T23:59:59+08:00"
    },
    "venue": "HKBH East Kowloon Medical Centre, 8 Yan Yip Street, Kwun Tong, Kowloon",
    "modeText": "HKBH East Kowloon Medical Centre, 8 Yan Yip Street, Kwun Tong, Kowloon",
@@ -10471,7 +10475,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_no_candidate",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-25T23:59:59+08:00"
    },
    "venue": "No. 33 Caroline Hill Road, Causeway Bay, Hong Kong",
    "modeText": "No. 33 Caroline Hill Road, Causeway Bay, Hong Kong",
@@ -10538,7 +10543,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-02-19T23:59:59+08:00"
    },
    "venue": "By online media - ZOOM",
    "modeText": "By online media - ZOOM",
@@ -10567,6 +10573,7 @@
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration_deadline": "2027-02-16T23:59:59+08:00",
    "venue": "Online (via Zoom)",
    "modeText": "ONLINE",
    "attendanceMode": "ONLINE",
@@ -10580,7 +10587,8 @@
     "status": "LOGIN_REQUIRED",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
+    "discoveryMethod": "hkie_eventdetail_portal",
+    "deadline": "2027-02-16T23:59:59+08:00"
    }
   },
   {
@@ -10612,7 +10620,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
-    "requiresManualCompletion": true
+    "requiresManualCompletion": true,
+    "deadline": "2027-02-22T23:59:59+08:00"
    },
    "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
    "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
@@ -10710,21 +10719,22 @@
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/r/VSyvJSzrUm",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "requiresManualCompletion": true
+   },
    "venue": "Germany",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
    "description": "Overseas Delegation 202 7 to Germany – Beyond Carbon: Connecting Green Technologies, Empowering Sustainable Tomorrow Date, Time & Venue 26 Mar 2027 ( Friday ) – 3 Apr 2027 ( Saturday ) ; Germany Programme Highlights The HKIE-YMC Overseas Delegation is a leadership development programme designed to arouse young engineers’ potential and motivate their vision to learn from overseas experiences and international practices. For the 2026–2027 session, YMC is set to organise an overseas delegation to Germany under the theme ‘ Beyond Carbon: Connecting Green Technologies, Empowering Sustainable Tomorrow ’ focusing on the vital role of engineers in driving decarbonisation through innovative technologies and sustainable frameworks. Germany serves as a compelling international benchmark, highlighted by its national Energiewende policy targeting a climate-neutral economy by 2045 and a minimum 80% share of renewables in gross electricity consumption by 2030. The country actively advances sustainable engineering through its statutory Energy Efficiency Law, heat pump integration, green hydrogen initiatives, passive house engineering, circular economy frameworks, and resilient district planning. Through a blend of technical visits, urban infrastructure studies, and institutional exchanges, the delegation will examine Germany’s holistic approach to low-carbon construction, energy transition, and smart urban infrastructure. Overall, this delegation will provide actionable insights and valuable perspectives that can be adapted to support Hong Kong’s evolving urban transition goals, while fostering bilateral professional links between Hong Kong and German engineering bodies. Delegation Fee HK$ 1 1 ,800 (Air tickets, insurance, accommodation (shared room), meals and local transportation inclusive) Registration & Enquiries Application is open to all HKIE Young Members and the number of delegates is limited to 16. All candidates joining the delegation will go through a screening interview",
    "venueSource": "event_detail",
    "division": "Young Members Committee",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a7dc2c57eba14",
@@ -10780,6 +10790,7 @@
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration_deadline": "2026-11-16T23:59:59+08:00",
    "venue": "British Isles, and France by a cruise calling at ports in Southhampton, Portland, Cornwall, Cork, Dublin, Belfast, Holyhead, Glasgow, Edinburgh and Le Havre (No",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
@@ -10790,10 +10801,12 @@
    "registration": {
     "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
-    "status": "UNKNOWN",
+    "status": "CLOSED",
     "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link",
+    "deadline": "2026-11-16T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    }
   }
  ]
