@@ -246,3 +246,164 @@ describe('closed registration catalogue filter', () => {
     assert.equal(after, eventsShaBefore);
   });
 });
+
+
+describe('registration deadline hard guard', () => {
+  const now = new Date('2026-12-07T11:04:00+08:00');
+
+  function withDeadline(over) {
+    return ev(Object.assign({
+      id: 'dl1',
+      date: '2026-12-20',
+      time: '18:30-20:00',
+      registration: {
+        status: 'OPEN',
+        mechanism: 'OTHER_PUBLIC_FORM',
+        destination: 'https://example.org/reg',
+        deadline: '2026-12-04T23:59:59+08:00'
+      }
+    }, over || {}));
+  }
+
+  it('expired deadline excludes catalogue even if status left OPEN', () => {
+    const e = withDeadline();
+    assert.equal(C.isRegistrationDeadlinePassed(e, now), true);
+    assert.equal(C.isRegistrationClosed(e, now), true);
+    assert.equal(C.isCatalogueEligible(e, now), false);
+    assert.equal(C.isVisibleFuture(e, '2026-12-07'), false);
+    assert.equal(C.catalogueEvents([e], '2026-12-07').length, 0);
+  });
+
+  it('expired deadline excludes recommendation', () => {
+    const e = withDeadline({ id: 'dl-reco', type: 'H&S', free: true, hrs: 1.5 });
+    const ctx = {
+      discipline: 'Civil',
+      related: [],
+      memberType: 'corp',
+      today: '2026-12-07',
+      logs: [],
+      deficits: R.getDeficits({ memberType: 'corp', logs: [], year: '2026' })
+    };
+    assert.equal(R.scoreEvent(e, ctx), null);
+  });
+
+  it('expired deadline blocks Prepare Registration', () => {
+    const e = withDeadline();
+    assert.equal(C.canStartPrepareRegistration(e, now), false);
+  });
+
+  it('deadline later today remains eligible', () => {
+    const e = withDeadline({
+      registration: {
+        status: 'OPEN',
+        deadline: '2026-12-07T23:59:00+08:00',
+        mechanism: 'OTHER_PUBLIC_FORM',
+        destination: 'https://example.org/reg'
+      }
+    });
+    assert.equal(C.isRegistrationDeadlinePassed(e, now), false);
+    assert.equal(C.isCatalogueEligible(e, now), true);
+    assert.equal(C.canStartPrepareRegistration(e, now), true);
+  });
+
+  it('date-only end-of-day semantics: open during deadline date', () => {
+    const e = withDeadline({
+      registration: {
+        status: 'OPEN',
+        deadline: '2026-12-07T23:59:59+08:00',
+        mechanism: 'OTHER_PUBLIC_FORM'
+      }
+    });
+    assert.equal(C.isRegistrationClosed(e, now), false);
+  });
+
+  it('registered_manual exception retained in My Events / ICS / attendance', () => {
+    const e = withDeadline({
+      id: 'dl-rm',
+      date: '2026-12-20',
+      name: 'Deadline closed but registered',
+      registration: {
+        status: 'CLOSED',
+        status_reason: 'deadline_passed',
+        deadline: '2026-12-04T23:59:59+08:00',
+        mechanism: 'MICROSOFT_FORMS',
+        destination: 'https://forms.cloud.microsoft/preserved'
+      }
+    });
+    assert.equal(C.isCatalogueEligible(e, now), false);
+    assert.equal(C.isLocallyRegistered('registered_manual'), true);
+    assert.equal(C.remainsInMyEvents('registered_manual'), true);
+    assert.equal(C.canStartPrepareRegistration(e, now), false);
+    const ics = Cal.createICS(e, { category: 'GPM', now: new Date('2026-12-07T00:00:00Z') });
+    assert.match(ics, /BEGIN:VCALENDAR/);
+    assert.match(ics, /SUMMARY:Deadline closed but registered/);
+    class Mem {
+      constructor() { this.m = new Map(); }
+      getItem(k) { return this.m.get(k) || null; }
+      setItem(k, v) { this.m.set(k, v); }
+      removeItem(k) { this.m.delete(k); }
+    }
+    const past = Object.assign({}, e, { id: 'dl-att', date: '2026-12-01', time: '10:00-11:00', hrs: 1 });
+    assert.equal(A.shouldPrompt(past, 'registered_manual', new Date('2026-12-07T00:00:00+08:00'), new Mem()), true);
+  });
+
+  it('opened does not count as registered when deadline passes', () => {
+    const e = withDeadline({
+      registration: {
+        status: 'CLOSED',
+        status_reason: 'deadline_passed',
+        deadline: '2026-12-04T23:59:59+08:00'
+      }
+    });
+    assert.equal(C.isLocallyRegistered('opened'), false);
+    assert.equal(C.remainsInMyEvents('opened'), true);
+    assert.equal(C.isCatalogueEligible(e, now), false);
+    assert.equal(C.canStartPrepareRegistration(e, now), false);
+  });
+
+  it('exact HKIE legal-disputes fixture: TODAY event + past deadline => CLOSED', () => {
+    const e = {
+      id: 'a77ad68f7f6ce',
+      name: 'Technical Seminar - Form Project Decisions to Legal Disputes: How Project Management Choice create or avoid legal risk',
+      date: '2026-12-07',
+      time: '18:30-20:00',
+      org: 'Electrical Division',
+      source: 'HKIE Events',
+      mode: 'HYBRID',
+      type: 'GPM',
+      disc: ['Electrical'],
+      free: true,
+      hrs: 1.5,
+      url: 'https://hkie.org.hk/events/event-detail/6b0852411f1d426669cd9a87/',
+      registration: {
+        status: 'CLOSED',
+        status_reason: 'deadline_passed',
+        deadline: '2026-12-04T23:59:59+08:00',
+        mechanism: 'MICROSOFT_FORMS',
+        destination: 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUQVhHMDlIVkFVMzkzMzZZNkUxRFJMV1hSOC4u',
+        sourceUrlClass: 'EVENT_DETAIL',
+        confidence: 'HIGH'
+      }
+    };
+    // Event date is TODAY while registration is CLOSED because deadline passed.
+    assert.equal(e.date, '2026-12-07');
+    assert.equal(C.isRegistrationClosed(e, now), true);
+    assert.equal(C.isCatalogueEligible(e, now), false);
+    assert.equal(C.canStartPrepareRegistration(e, now), false);
+    const ctx = {
+      discipline: 'Electrical',
+      related: [],
+      memberType: 'corp',
+      today: '2026-12-07',
+      logs: [],
+      deficits: R.getDeficits({ memberType: 'corp', logs: [], year: '2026' })
+    };
+    assert.equal(R.scoreEvent(e, ctx), null);
+  });
+
+  it('HARD ERROR semantics: passed deadline must never stay catalogue-eligible', () => {
+    const e = withDeadline({ registration: { status: 'OPEN', deadline: '2026-12-01T00:00:00+08:00' } });
+    // Even with OPEN status, hard guard excludes.
+    assert.equal(C.isCatalogueEligible(e, now), false);
+  });
+});
