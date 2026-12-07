@@ -303,7 +303,8 @@ describe('recommendation filter consistency', () => {
 
   it('20. filter change reranks immediately via render()', () => {
     assert.match(indexSrc, /function render\(\)\{[\s\S]*renderReco\(\)/);
-    assert.match(indexSrc, /\["fReg","fSrc","fFree"\]\.forEach\(i=>\$\(i\)\.onchange=render\)/);
+    assert.match(indexSrc, /\["fReg","fSrc","fFree"\]\.forEach\(i=>\$\(i\)\.onchange=/);
+    assert.match(indexSrc, /fFree[\s\S]{0,220}render\(\)/);
     assert.match(indexSrc, /selModes=selModes\.includes\(k\)\?selModes\.filter[\s\S]*render\(\)/);
   });
 
@@ -452,7 +453,7 @@ describe('recommendation card UX cleanup', () => {
 
   it('UX cleanup does not alter ranking helpers wiring', () => {
     assert.match(indexSrc, /allowedModes:myModePref\(\)/);
-    assert.match(indexSrc, /card\.onclick=\(\)=>showEv\(e\.id\)/);
+    assert.match(indexSrc, /card\.onclick=\(\)=>showEv\(e\.id,\s*\{fromReco:true,rank\}\)/);
     assert.match(indexSrc, /function clearActivityFilters/);
     assert.match(indexSrc, /清除活動篩選/);
   });
