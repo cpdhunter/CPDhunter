@@ -122,6 +122,10 @@ footer{text-align:center;font-size:.75rem;color:var(--mut);padding:20px;line-hei
 .attend-box{margin-top:10px;padding:10px;background:#f7f9fc;border-radius:8px;border:1px solid #e3eaf3}
 .attend-box h4{margin:0 0 6px;font-size:.95rem}
 .est-warn{color:var(--warn);font-size:.82rem;margin:6px 0}
+.analytics-notice{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:520px;margin:auto;background:#fff;border:1px solid #cfd8dc;border-radius:10px;box-shadow:0 4px 16px #0003;padding:12px 14px}
+.analytics-notice-msg{font-size:.85rem;color:#37474f;line-height:1.45}
+.analytics-notice-actions{margin-top:8px}
+.analytics-notice .btn{margin:6px 6px 0 0}
 @media (max-width:640px){
   nav button{font-size:.8rem;padding:10px 2px}
 }
@@ -279,6 +283,14 @@ footer{text-align:center;font-size:.75rem;color:var(--mut);padding:20px;line-hei
     <div class="meta">只影響「為你推薦 / Recommended for You」。活動列表要另外用形式篩選。預設全部啟用。排名優先：網上 &gt; 混合模式 &gt; 面授 &gt; 形式未確認。偏好只存於呢部裝置嘅瀏覽器（localStorage），唔會上傳，亦唔會開帳戶。</div>
     <div class="ck" id="modePrefBox"></div>
   </div>
+  <div class="card" id="analyticsPrefCard">
+    <h3>使用情況分析 / Usage Analytics</h3>
+    <div class="meta">CPD Hunter 使用私隱最小化嘅 Umami 使用情況分析，了解邊啲 CPD 活動同功能有用。報名檔案同 CPD 紀錄唔會傳送。詳見 <a href="privacy.html" target="_blank" rel="noopener">私隱政策</a>。</div>
+    <label style="display:flex;align-items:center;gap:8px;margin-top:10px;color:#222">
+      <input type="checkbox" id="cpdAnalyticsToggle" style="width:auto">
+      啟用使用情況分析 / Enable usage analytics
+    </label>
+  </div>
   <div class="card">
     <h3>私隱及資料</h3>
     <div class="meta">本網站唔設帳戶。你嘅學科設定、活動模式偏好、CPD 紀錄、出席狀態、報名檔案同個人化推薦只會存／計喺你部機嘅瀏覽器（localStorage），唔會由 CPD Hunter 傳送到伺服器。刪除前建議先匯出 CSV 同報名檔案。</div>
@@ -313,6 +325,7 @@ footer{text-align:center;font-size:.75rem;color:var(--mut);padding:20px;line-hei
 <script src="attendance.js"></script>
 <script src="cpd_bridge.js"></script>
 <script src="catalogue.js"></script>
+<script src="analytics.js"></script>
 <script>
 const CATS=["DSTM","OTM","GPM","H&S"];
 const CAT_NAME={"DSTM":"本科技術","OTM":"其他技術","GPM":"一般專業","H&S":"健康安全"};
@@ -370,6 +383,61 @@ function hrsTagText(e){
   return p.sub?p.main+" · "+p.sub:p.main;
 }
 function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(t._t);t._t=setTimeout(()=>t.style.display="none",2200)}
+
+function A(){return (typeof CPDAnalytics!=="undefined")?CPDAnalytics:null}
+function analyticsEventMeta(e,extra){
+  if(!e)return null;
+  const mode=(typeof eventModeOf==="function")?eventModeOf(e):(e.mode||"UNKNOWN");
+  const h=effectiveHrs(e);
+  const base={
+    id:e.id,group:e.group||"",source:e.source||"",org:e.org||"",cat:e.cat,mode,
+    hrs:h?h.hrs:null,
+    hrs_est:h?!!h.est:false,
+    registration:e.registration||{}
+  };
+  return {event:base,extra:Object.assign({mode},extra||{})};
+}
+function trackAnalytics(fn){
+  try{const api=A();if(!api)return;fn(api)}catch(_e){}
+}
+function syncAnalyticsToggle(){
+  const box=$("cpdAnalyticsToggle");
+  trackAnalytics(api=>api.syncSettingsToggle(box));
+}
+function onAnalyticsToggle(){
+  const box=$("cpdAnalyticsToggle");if(!box)return;
+  trackAnalytics(api=>{
+    if(box.checked)api.enableAnalytics();
+    else api.disableAnalytics();
+    api.renderNotice({onChange:()=>syncAnalyticsToggle(),syncToggle:syncAnalyticsToggle});
+  });
+}
+function markImpressionEl(el,e,extra){
+  if(!el||!e)return;
+  try{
+    el.setAttribute("data-cpd-track","impression");
+    el.setAttribute("data-event-id",e.id);
+    el.setAttribute("data-surface",(extra&&extra.surface)||"catalogue");
+    if(extra&&extra.rank!=null)el.setAttribute("data-rank",String(extra.rank));
+    const mode=(typeof eventModeOf==="function")?eventModeOf(e):(e.mode||"");
+    if(mode)el.setAttribute("data-mode",mode);
+    if(e.cat)el.setAttribute("data-category",e.cat);
+    const src=e.group||"";
+    if(src)el.setAttribute("data-source",src);
+    if(e.org)el.setAttribute("data-organiser",String(e.org).slice(0,80));
+    const h=effectiveHrs(e);
+    if(h){el.setAttribute("data-hrs",String(h.hrs));el.setAttribute("data-hrs-est",h.est?"1":"0")}
+    const mech=e.registration&&e.registration.mechanism;
+    if(mech)el.setAttribute("data-mech",mech);
+  }catch(_e){}
+}
+function observeAnalyticsImpressions(){
+  trackAnalytics(api=>{
+    // Budget: recommendation impressions only (skip catalogue cards).
+    const roots=[$("recoRoot"),$("homeReco")].filter(Boolean);
+    roots.forEach(r=>api.observeImpressions(r,{includeCatalogue:false}));
+  });
+}
 
 let DATA={events:[],status:[]},selCat="",curY=+today.slice(0,4),curM=+today.slice(5,7)-1,selDay=null;
 
@@ -573,7 +641,13 @@ function renderDisc(){
 function renderChips(){
   $("catChips").innerHTML=[["","全部"],...CATS.map(c=>[c,c+" "+CAT_NAME[c]])]
     .map(([v,n])=>`<button class="chip ${v?kc(v):""} ${selCat===v?"on":""}" data-c="${v}">${v?"<i></i>":""}${n}</button>`).join("");
-  document.querySelectorAll("#catChips .chip").forEach(b=>b.onclick=()=>{selCat=b.dataset.c;render()});
+  document.querySelectorAll("#catChips .chip").forEach(b=>b.onclick=()=>{
+    selCat=b.dataset.c;
+    if(selCat==="DSTM"||selCat==="OTM"||selCat==="GPM"||selCat==="H&S"){
+      trackAnalytics(api=>api.trackFilterUsed(selCat));
+    }
+    render();
+  });
   renderQuickChips();
 }
 function renderQuickChips(){
@@ -592,6 +666,8 @@ function renderQuickChips(){
   root.innerHTML=items.map(([k,lab,on])=>`<button type="button" class="qchip ${on?"on":""}" data-q="${k}">${lab}</button>`).join("");
   root.querySelectorAll(".qchip").forEach(b=>b.onclick=()=>{
     const k=b.dataset.q;
+    const filterMap={reco:"Recommended",ONLINE:"Online",HYBRID:"Hybrid",FACE_TO_FACE:"Face to Face",UNKNOWN:"Mode not confirmed",days:"7 days",free:"Free",DSTM:"DSTM",HS:"H&S"};
+    if(filterMap[k])trackAnalytics(api=>api.trackFilterUsed(filterMap[k]));
     if(k==="reco"){quickReco=!quickReco;if(quickReco){const r=$("recoRoot");if(r){r.hidden=false;r.scrollIntoView({behavior:"smooth",block:"start"})}}render();return}
     if(k==="days"){quickDays=!quickDays;render();return}
     if(k==="free"){if($("fFree"))$("fFree").value=$("fFree").value==="yes"?"":"yes";render();return}
@@ -657,11 +733,23 @@ function addToCalendar(id){
       id:e.id,name:e.name,date:e.date,time:e.time||"",org:e.org||"",venue:e.venue||"",
       hrs:(()=>{const h=effectiveHrs(e);return h?h.hrs:e.hrs})(),hrs_est:(()=>{const h=effectiveHrs(e);return h?h.est:!!e.hrs_est})(),url:e.url||"",cat:e.cat
     },{category:e.cat});
+    trackAnalytics(api=>{
+      const m=analyticsEventMeta(e,{surface:"my_events"});
+      if(m)api.trackCalendarDownload(m.event,m.extra);
+    });
     toast("已下載 .ics（請用 Outlook／Apple／Google 行事曆匯入）");
   }catch(err){toast("無法產生行事曆："+(err&&err.message||err))}
 }
-function showEv(id){
+function showEv(id,opts){
   const e=eventById(id);if(!e)return;
+  const fromReco=opts&&opts.fromReco;
+  const recoRank=opts&&opts.rank;
+  trackAnalytics(api=>{
+    const m=analyticsEventMeta(e,{surface:fromReco?"recommendation":"catalogue",rank:fromReco?recoRank:undefined});
+    if(!m)return;
+    if(fromReco)api.trackRecommendationOpen(m.event,m.extra);
+    else api.trackEventOpen(m.event,m.extra);
+  });
   const md=eventModeDetail(e);
   const st=regStatusLabel(id);
   const rstate=regStateOf(id);
@@ -685,6 +773,8 @@ function showEv(id){
     <div class="regprep" id="regPrepRoot"></div>
     <button class="btn sec" type="button" onclick="$('evModal').classList.remove('on')">關閉</button>`;
   if(st){const b=$("evRegBadge");if(b)b.textContent=st.text}
+  const prepRoot=$("regPrepRoot");
+  if(prepRoot)prepRoot.dataset.trackPrepare="1";
   fillRegPrep(e);
   fillAttendPrompt(e);
   $("evModal").classList.add("on");
@@ -914,6 +1004,13 @@ function fillRegPrep(e){
     return;
   }
   const warn=document.createElement("div");warn.className="note";warn.textContent="You are not registered yet.";root.appendChild(warn);
+  if(root.dataset.trackPrepare==="1"){
+    root.dataset.trackPrepare="0";
+    trackAnalytics(api=>{
+      const m=analyticsEventMeta(e,{surface:"catalogue"});
+      if(m)api.trackPrepareRegistration(m.event,m.extra);
+    });
+  }
   const rows=[
     ["活動 / Event",e.name],
     ["主辦 / Organiser",e.org||""],
@@ -1021,6 +1118,10 @@ function openRegDestination(id){
   const dest=e.registration&&e.registration.destination;
   if(!dest||typeof dest!=="string"||!dest.startsWith("http")){toast("未有報名目的地");return}
   // Official event URL is preserved separately; this opens discovered destination only.
+  trackAnalytics(api=>{
+    const m=analyticsEventMeta(e,{surface:"catalogue"});
+    if(m)api.trackRegistrationDestinationClick(m.event,m.extra);
+  });
   window.open(dest,"_blank","noopener,noreferrer");
   setLocalReg(id,"opened");
   fillRegPrep(e);
@@ -1032,6 +1133,10 @@ function openPrefilledGForm(id){
   if(miss.length){goRegProfile(miss);return}
   if(typeof openGFormPrefill!=="function"){toast("報名模組未載入");return}
   const profile=typeof loadProfile==="function"?loadProfile():null;
+  trackAnalytics(api=>{
+    const m=analyticsEventMeta(e,{surface:"catalogue"});
+    if(m)api.trackRegistrationDestinationClick(m.event,m.extra);
+  });
   const res=openGFormPrefill(e,profile,confirm,window.open.bind(window));
   if(!res||!res.ok){
     if(res&&res.reason==="cancelled")return;
@@ -1049,6 +1154,10 @@ function openOfficialReg(id){
   const e=eventById(id);if(!e||!e.url){toast("冇官方網址");return}
   const miss=missingRegFields();
   if(miss.length){goRegProfile(miss);return}
+  trackAnalytics(api=>{
+    const m=analyticsEventMeta(e,{surface:"catalogue"});
+    if(m)api.trackRegistrationDestinationClick(m.event,m.extra);
+  });
   if(typeof setRegState==="function")setRegState(id,"opened","");
   // 只用活動本身嘅 url；唔會把報名檔案放入網址
   window.open(e.url,"_blank","noopener,noreferrer");
@@ -1159,10 +1268,12 @@ function renderHome(){
         empty.textContent=(typeof hasActiveStructuredFilters==="function"&&hasActiveStructuredFilters())?"暫時未有符合目前篩選條件嘅推薦活動。":"暫時冇推薦（可先設定學科或睇活動列表）。";
         recoEl.appendChild(empty);
       }else{
-        result.ranked.slice(0,5).forEach(s=>{
+        result.ranked.slice(0,5).forEach((s,idx)=>{
           const e=s.event;
           const card=document.createElement("div");card.className="reco-card "+kc(s.cat);
-          card.onclick=()=>showEv(e.id);
+          const rank=idx+1;
+          markImpressionEl(card,e,{surface:"recommendation",rank});
+          card.onclick=()=>showEv(e.id,{fromReco:true,rank});
           const nm=document.createElement("div");nm.className="nm clamp";nm.title=e.name;nm.textContent=e.name;card.appendChild(nm);
           const meta=document.createElement("div");meta.className="meta";meta.textContent=e.date+(e.time?" "+e.time:"")+" · "+s.cat+" · "+eventModeLabel(e);card.appendChild(meta);
           recoEl.appendChild(card);
@@ -1258,11 +1369,13 @@ function renderReco(){
     }
     return;
   }
-  result.ranked.forEach(s=>{
+  result.ranked.forEach((s,idx)=>{
     const e=s.event;
     const card=document.createElement("div");
     card.className="reco-card "+kc(s.cat);
-    card.onclick=()=>showEv(e.id);
+    const rank=idx+1;
+    markImpressionEl(card,e,{surface:"recommendation",rank});
+    card.onclick=()=>showEv(e.id,{fromReco:true,rank});
     const nm=document.createElement("div");nm.className="nm";nm.textContent=e.name;card.appendChild(nm);
     const meta=document.createElement("div");meta.className="meta";
     meta.textContent=e.date+(e.time?" "+e.time:"")+" · "+(e.org||"");
@@ -1288,17 +1401,27 @@ function renderReco(){
 
 
 // ---- 載入 ----
-["fReg","fSrc","fFree"].forEach(i=>$(i).onchange=render);$("fQ").oninput=render;
+["fReg","fSrc","fFree"].forEach(i=>$(i).onchange=()=>{
+  if(i==="fFree"&&$("fFree")&&$("fFree").value==="yes")trackAnalytics(api=>api.trackFilterUsed("Free"));
+  render();
+});
+$("fQ").oninput=()=>{trackAnalytics(api=>api.trackSearchUsed());render()};
 fetch("events.json?"+Date.now()).then(r=>r.json()).then(j=>{
   DATA=j;$("upd").textContent=j.updated?"　最後更新："+j.updated.replace("T"," ")+" (HKT)":"";
   [...new Set(j.events.map(e=>e.group||e.source))].sort().forEach(g=>$("fSrc").add(new Option(g,g)));
   render();
 }).catch(()=>{$("upd").textContent="　未能載入活動清單"});
 
-function render(){renderDisc();renderModePref();renderChips();renderCal();renderList();renderSources();renderTracker();renderMyEvents();renderHome();fillRegProfileForm();renderReco()}
+function render(){renderDisc();renderModePref();renderChips();renderCal();renderList();renderSources();renderTracker();renderMyEvents();renderHome();fillRegProfileForm();renderReco();syncAnalyticsToggle();observeAnalyticsImpressions()}
 const rpImport=$("rpImport");
 if(rpImport)rpImport.addEventListener("change",()=>{const f=rpImport.files&&rpImport.files[0];rpImport.value="";if(f)importRegProfileUI(f)});
+const analyticsToggle=$("cpdAnalyticsToggle");
+if(analyticsToggle)analyticsToggle.addEventListener("change",onAnalyticsToggle);
 render();
+trackAnalytics(api=>api.init({
+  onChange:()=>syncAnalyticsToggle(),
+  syncToggle:syncAnalyticsToggle
+}));
 if(!myDisc())openDisc(true);
 </script>
 </body>

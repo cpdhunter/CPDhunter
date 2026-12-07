@@ -10,6 +10,8 @@ assert(html.includes('src="calendar_export.js"'));
 assert(html.includes('src="attendance.js"'));
 assert(html.includes('src="cpd_bridge.js"'));
 assert(html.includes('src="recommendations.js"'));
+assert(html.includes('src="analytics.js"'));
+assert(!html.includes('cloud.umami.is/script.js'));
 assert(html.includes('src="registration.js"'));
 assert(html.includes('data-t="home"'));
 assert(html.includes('data-t="events"'));
