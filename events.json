@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-07T11:42+08:00",
+ "updated": "2026-12-08T15:45+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 4,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 3,
+   "raw_candidates": 4,
    "rejects": {}
   },
   {
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 10,
+   "n": 8,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
-    "date_range": 580
+    "date_range": 582
    }
   },
   {
@@ -37,12 +37,12 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 9,
+   "n": 7,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 3
+    "date_range": 5
    }
   },
   {
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 38,
+   "n": 36,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 43,
+   "raw_candidates": 41,
    "rejects": {
     "social": 5
    }
@@ -133,26 +133,26 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 16,
+   "n": 20,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 14
+    "date_range": 10
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 32
+    "date_range": 33
    }
   },
   {
@@ -216,7 +216,7 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "IET events and courses search",
+   "page_title": "",
    "raw_candidates": 0,
    "rejects": {}
   },
@@ -244,146 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a478779907b35",
-   "name": "【Heart Caring Campaign/Joyful@Healthy Workplace】High Stress Actually “Breaks Your Heart”? The Relationship Between Mental Health and Cardiovascular Disease Webinar",
-   "org": "OSHC",
-   "date": "2026-11-06",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9920",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9920",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "a8e751b4d04be",
-   "name": "SCLHK One Day International Conference 2026",
-   "org": "HKIE Events",
-   "date": "2026-11-06",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6abf42ba5f713be015085b32/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "a78114df25d1f",
-   "name": "From calculations to decisions: engineering judgement, confidence and influence",
-   "org": "ICE",
-   "date": "2026-11-06",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/from-calculations-to-decisions-engineering-judgement-confidence-and-influence",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a599edd1ecf94",
-   "name": "Structural Awards 2026 ceremony",
-   "org": "IStructE Events",
-   "date": "2026-11-06",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.istructe.org/events/hq/2026/structural-awards-2026-ceremony/",
-   "region": "Overseas",
-   "online": null,
-   "free": null,
-   "source": "IStructE Events",
-   "group": "IStructE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "http_404"
-   }
-  },
-  {
-   "id": "a2ca2dd338911",
-   "name": "Technical Visit to Shenzhen: BYD Headquarters, Battery-powered SkyShuttle APM System, and the New MTR Shenzhen Joint Ven",
-   "org": "IET Hong Kong",
-   "date": "2026-11-06",
-   "time": "09:00-17:30",
-   "hrs": 8.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://localevents.theiet.org/network/hongkong",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "IET Hong Kong",
-   "group": "IET",
-   "auto": true,
-   "registration": {
-    "mechanism": "UNKNOWN",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "fetch_error:SSLError"
-   }
-  },
   {
    "id": "a027745149b1c",
    "name": "The 4th Symposium on Latest Advances in Marine Land Development Technology & The 2nd Symposium on Ship and Ocean Engineering Equipment",
@@ -3049,7 +2909,7 @@
     "status": "LOGIN_REQUIRED",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
+    "discoveryMethod": "hkie_eventdetail_empty"
    }
   },
   {
@@ -8084,114 +7944,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLScw6udrL5XfLcg4HlefEIfyQK6pkBBOhLS98maQy1-CTan9uQ/viewform",
     "formId": "1FAIpQLScw6udrL5XfLcg4HlefEIfyQK6pkBBOhLS98maQy1-CTan9uQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.1183364918",
-      "profileField": null,
-      "label": "Membership",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.15244053",
-      "profileField": "hkieNumber",
-      "label": "Membership No.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1540395286",
-      "profileField": null,
-      "label": "Membership Class",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.357954316",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1596056943",
-      "profileField": "englishName",
-      "label": "English Full Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1405328043",
-      "profileField": "chineseName",
-      "label": "Chinese Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2049775845",
-      "profileField": "phone",
-      "label": "Telephone / Mobile Contact",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1424028824",
-      "profileField": "email",
-      "label": "Email Address",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.91740810",
-      "profileField": "organisation",
-      "label": "Company / Institute",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.602237502",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.973402102",
-      "profileField": null,
-      "label": "Registration Fee",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.648365312",
-      "profileField": null,
-      "label": "Venue",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.60776683",
-      "profileField": null,
-      "label": "Important Notes",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1757752833",
-      "profileField": null,
-      "label": "Undertaking",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1234603961",
-      "profileField": null,
-      "label": "Remarks",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
@@ -9587,9 +9341,9 @@
    "course_code": "2027004",
    "registration_closing_date": "2027-01-10",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
@@ -9882,8 +9636,47 @@
    }
   },
   {
-   "id": "a338315486362",
-   "name": "Physical Seminar on Work and Cardiovascular and Cerebrovascular Diseases",
+   "id": "aae6e0cb3e11a",
+   "name": "Key Considerations for Student Housing Conversion: Lease, Planning and Building Services Feasibility & Value Determination",
+   "org": "HKIS",
+   "date": "2027-01-14",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6913",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027013",
+   "registration_closing_date": "2027-01-11",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-11T23:59:59+08:00"
+   },
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "GPD",
+   "mode": "HYBRID"
+  },
+  {
+   "id": "a81978cd22836",
+   "name": "Physical Seminar on Work and Cardiovascular and Cerebrovascular Diseases (14/1/2027)",
    "org": "OSHC",
    "date": "2027-01-14",
    "time": "19:00-21:30",
@@ -9896,24 +9689,36 @@
    ],
    "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
    "region": "HK",
-   "online": null,
+   "online": false,
    "free": null,
-   "source": "OSHC Seminars & Conferences",
+   "source": "OSHC 職安局 研討會",
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
+    "mechanism": "OSHC_PORTAL",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "CLOSED",
+    "status": "OPEN",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
+    "discoveryMethod": "event_url_oshc_activity",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
    "modeText": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
+   "mode": "FACE_TO_FACE",
    "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE"
+   "sources": [
+    "OSHC 職安局 研討會",
+    "OSHC Seminars & Conferences"
+   ],
+   "merged_sources": [
+    "OSHC 職安局 研討會",
+    "OSHC Seminars & Conferences"
+   ],
+   "merged_fields": [
+    "venue",
+    "venueSource"
+   ]
   },
   {
    "id": "a346e27a18377",
@@ -10337,6 +10142,45 @@
    }
   },
   {
+   "id": "a13ec9a2325c1",
+   "name": "Hong Kong’s First Five-Year Plan and Global Lessons for the Northern Metropolis",
+   "org": "HKIS",
+   "date": "2027-01-21",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6912",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027009",
+   "registration_closing_date": "2027-01-18",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-18T23:59:59+08:00"
+   },
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "GPD",
+   "mode": "HYBRID"
+  },
+  {
    "id": "a3385ab99339a",
    "name": "Quality Supervision of Soil Nail Construction 2026",
    "org": "Geotechnical Division",
@@ -10445,6 +10289,45 @@
    "modeText": "Online Seminar",
    "venueSource": "event_detail",
    "mode": "ONLINE"
+  },
+  {
+   "id": "ac8538d3033c2",
+   "name": "Façade Engineering in Practice: Commercial and Contractual Perspectives on Water Leakage and Heritage Conservation",
+   "org": "HKIS",
+   "date": "2027-01-26",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6911",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027011",
+   "registration_closing_date": "2027-01-24",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-24T23:59:59+08:00"
+   },
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "QSD",
+   "mode": "HYBRID"
   },
   {
    "id": "a1f6c5e20e35e",
@@ -10769,6 +10652,150 @@
     "confidence": "LOW",
     "discoveryMethod": "hkie_eventdetail_no_reg_link"
    }
+  },
+  {
+   "id": "aaf41b1e2ae0f",
+   "name": "Site Visit – Hokkaido Study Tour 2027",
+   "org": "HKIS",
+   "date": "2027-04-16",
+   "time": "09:00-18:00",
+   "hrs": 8,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6914",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027012",
+   "registration_closing_date": "2027-01-14",
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfDfdwDAv4pWwsDNQxy4z6hvB3TkxeCIwBw5rDVAsDG4U-87w/viewform",
+    "formId": "1FAIpQLSfDfdwDAv4pWwsDNQxy4z6hvB3TkxeCIwBw5rDVAsDG4U-87w",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.82200570",
+      "profileField": null,
+      "label": "English Full Name (Align to Your Passport No.)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1519564814",
+      "profileField": null,
+      "label": "Chinese Full Name ( Align to Your Passport No.)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2142436114",
+      "profileField": null,
+      "label": "Passport No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1803226277",
+      "profileField": null,
+      "label": "Passport (Expiry Date)\n(Need to be having at least 6months valid period before leaving HK)",
+      "type": "DATE",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1546625828",
+      "profileField": "position",
+      "label": "Company Name & Job Title",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.307747561",
+      "profileField": null,
+      "label": "Date of Birth",
+      "type": "DATE",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1644258672",
+      "profileField": null,
+      "label": "HKIS Division / Non-Member / Sponsor",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.552320758",
+      "profileField": "hkieNumber",
+      "label": "HKIS Membership No. (For HKIS Member Only)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1539778587",
+      "profileField": "phone",
+      "label": "Mobile Phone (With Whatsapp Function)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.972639588",
+      "profileField": null,
+      "label": "Select Rate:",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1576031205",
+      "profileField": null,
+      "label": "Share the payment record through whatsapp with (Mr. Leung Chin Pak, Patrick, Contact No: 60230490)\n\nPayment Requirement:\nAccount Name: Leung Chin Pak\nName of Bank: Bank of China\nAccount No: 012-887-0-025832-8\nContact No (Organizer): 60230490 (With Whatsapp Function)(Mr. Leung Chin Pak, Patrick)\n\nHKIS Member Rate: HKD12K per person \nNon-Member Rate: HKD13K per person\nSponsor Guest Rate: HKD20K per person",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.626339917",
+      "profileField": null,
+      "label": "Participants confirm to purchase insurance by themselves.",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.410452515",
+      "profileField": null,
+      "label": "If participant would like to select a single room, participant agrees to pay the additional accommodation cost.",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.656475141",
+      "profileField": null,
+      "label": "If share room is selected, please indicate which participant do you intend to share the same room.",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.256422834",
+      "profileField": null,
+      "label": "Are you allergic to any type of foods? If yes, please indicate in advance.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms",
+    "deadline": "2027-01-14T23:59:59+08:00"
+   },
+   "venue": "Hokkaido",
+   "venueSource": "event_detail",
+   "division": "PFMD"
   },
   {
    "id": "a4a2f83834d4e",
