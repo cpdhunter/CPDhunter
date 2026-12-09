@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:45+08:00",
+ "updated": "2026-12-09T14:48+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -15,12 +15,12 @@
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 8,
+   "n": 7,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
-    "date_range": 582
+    "date_range": 583
    }
   },
   {
@@ -37,12 +37,12 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 7,
+   "n": 6,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 5
+    "date_range": 6
    }
   },
   {
@@ -92,9 +92,9 @@
    "n": 36,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 41,
+   "raw_candidates": 42,
    "rejects": {
-    "social": 5
+    "social": 6
    }
   },
   {
@@ -216,7 +216,7 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "",
+   "page_title": "IET events and courses search",
    "raw_candidates": 0,
    "rejects": {}
   },
@@ -244,344 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a027745149b1c",
-   "name": "The 4th Symposium on Latest Advances in Marine Land Development Technology & The 2nd Symposium on Ship and Ocean Engineering Equipment",
-   "org": "HKIE Events",
-   "date": "2026-11-07",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6a0171363aec4b08762606fa/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6a0171363aec4b08762606fa&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "a45a63d6efa69",
-   "name": "Technical Visit to Trunk Road T4 in Sha Tin (Contract No. ED/2022/02)",
-   "org": "HKIE Events",
-   "date": "2026-11-07",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad9e4215f713be015124793/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScJeypVUab0cGZUEWwXOrh3LpVRNb0xMnIQBt32GLgIVFpQ1A/viewform",
-    "formId": "1FAIpQLScJeypVUab0cGZUEWwXOrh3LpVRNb0xMnIQBt32GLgIVFpQ1A",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.475895186",
-      "profileField": null,
-      "label": "Any personal data provided in this registration form will be used for the purposes directly related to the processing of your registration and carrying out activities related to this event. You are required to supply the data in order to register for this event. The personal data provided may be transferred to other parties for purposes relating to this event where necessary. The HKIE intends to use the personal data you provided for the purpose of sending you information on other HKIE’s activities. You may request access to or correction of your personal data by addressing your request to the Event Secretariat.",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.286562577",
-      "profileField": null,
-      "label": "Surname (e.g. CHAN)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1477918872",
-      "profileField": null,
-      "label": "Given Name (e.g. Tai Man)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1692202978",
-      "profileField": "chineseName",
-      "label": "Chinese Name (e.g. 陳大文)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1328525008",
-      "profileField": "phone",
-      "label": "Contact Number (e.g. 98765432)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.890168226",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.595469506",
-      "profileField": null,
-      "label": "Are you HKIE Member?",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1934100774",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership No.  (e.g. MW0000000)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1352188363",
-      "profileField": null,
-      "label": "HKIE Division (e.g. Civil)",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1428781905",
-      "profileField": "organisation",
-      "label": "Company Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1505210233",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2045136886",
-      "profileField": null,
-      "label": "Participants must hold a valid Green Card and bring their own Personal Protective Equipment (including safety helmet, reflective vest and safety shoes) for site access.",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "a4e3da61d33df",
-   "name": "Technical Visit to Yuen Long Barrage and Nullah Improvement Schemes",
-   "org": "HKIE Events",
-   "date": "2026-11-07",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6abce13c5f713be015078266/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScGCilH4W6Ejo1h0enfm7npIVsI0UJrkKRxts2ceQo6Z8rQHQ/viewform",
-    "formId": "1FAIpQLScGCilH4W6Ejo1h0enfm7npIVsI0UJrkKRxts2ceQo6Z8rQHQ",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "abaff7b4f6a4c",
-   "name": "Technical  Visit to HKUST Aerodynamics and Acoustics Facility",
-   "org": "HKIE Events",
-   "date": "2026-11-07",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad706505f713be01510fb27/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=jMoq9qIre0Ggwas_ECDMxEPOFUZmm3dNnshP9NNj6V5UOU84TTlCWkVZSzNaVlRTTzlZNkpUWEE3NS4u",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_msform"
-   }
-  },
-  {
-   "id": "a6aa3a5abf83e",
-   "name": "Technical Visit to the Electric Vehicles Training Centre",
-   "org": "HKIE Events",
-   "date": "2026-11-07",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ace682f5f713be0150de637/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ace682f5f713be0150de637&companyCode=hkie",
-    "status": "CLOSED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal",
-    "deadline": "2026-10-30T23:59:59+08:00",
-    "status_reason": "deadline_passed"
-   }
-  },
-  {
-   "id": "a9c8065ecc521",
-   "name": "Helper Orientation Day",
-   "org": "HKIE Events",
-   "date": "2026-11-07",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ac4740f5f713be0150a3737/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfGOQLfWoRWYinWunPi6E3EdR7wFgwCdVKhkW-oeJ2lq2V5Cw/viewform",
-    "formId": "1FAIpQLSfGOQLfWoRWYinWunPi6E3EdR7wFgwCdVKhkW-oeJ2lq2V5Cw",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.1803010735",
-      "profileField": "englishName",
-      "label": "English Full Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1014535213",
-      "profileField": "phone",
-      "label": "Mobile",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.587149929",
-      "profileField": "organisation",
-      "label": "Company / Organization Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.899923393",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1162583126",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1456086524",
-      "profileField": null,
-      "label": "Are you a Young Member of the HKIE?",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.647962589",
-      "profileField": "primaryDiscipline",
-      "label": "Discipline",
-      "type": "DROPDOWN",
-      "safePrefill": true,
-      "options": [
-       "Aircraft",
-       "Biomedical",
-       "Building",
-       "Building Services",
-       "Chemical",
-       "Civil",
-       "Control, Automation & Instrumentation",
-       "Electrical",
-       "Electronics",
-       "Environmental",
-       "Energy",
-       "Fire",
-       "Gas",
-       "Geotechnical",
-       "Information",
-       "Logistics & transportation",
-       "Manufacturing, Industrial & Systems",
-       "Marine & Naval Architecture",
-       "Materials",
-       "Mechanical",
-       "Structural",
-       "Others"
-      ]
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
   {
    "id": "af0d42897a067",
    "name": "Artificial Intelligence (AI) Empowering the Professional Evolution of Surveyors",
@@ -4668,7 +4330,7 @@
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
+    "discoveryMethod": "hkie_eventdetail_empty"
    },
    "venue": "HKIC, Lecture Theatre, 44 Tai Yip Street, Kowloon Bay",
    "modeText": "ONSITE",
@@ -6762,14 +6424,15 @@
    "course_code": "2026196",
    "registration_closing_date": "2026-12-08",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
     "requiresManualCompletion": true,
-    "deadline": "2026-12-08T23:59:59+08:00"
+    "deadline": "2026-12-08T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
    "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
@@ -10142,6 +9805,88 @@
    }
   },
   {
+   "id": "a5e663a60a145",
+   "name": "[HKIE-MMNC SYEA] 2026-2027 HKIE-MMNC Joint-U Career Sharing for Mechanical Engineer",
+   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
+   "date": "2027-01-21",
+   "time": "18:00-19:30",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Mechanical",
+    "Marine & Naval Architecture",
+    "Chemical"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1817a85fa12af32299ec5e/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSegWATdAlXgbpzEmxnhQdaiQylihRYUnCZoSZlGrI9QujlTYA/viewform",
+    "formId": "1FAIpQLSegWATdAlXgbpzEmxnhQdaiQylihRYUnCZoSZlGrI9QujlTYA",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.426655938",
+      "profileField": "englishName",
+      "label": "Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.818733648",
+      "profileField": "email",
+      "label": "Email Address",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1180486659",
+      "profileField": "phone",
+      "label": "Mobile Phone Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1419643015",
+      "profileField": null,
+      "label": "Which university are you studying at?",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.169342007",
+      "profileField": null,
+      "label": "Which year are you?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.388963436",
+      "profileField": null,
+      "label": "How are you joining the event—virtually or in person",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "MS Teams (Webinar) and Room 723, 7/F, Fo Tan Railway House, No. 9 Lock King Street, Fo Tan, New Territories, Hong Kong (Physical)",
+   "description": "Highlights: Join us for an insightful session for all tertiary students where engineers from different sectors share their experiences and tips on building a successful career and being a Professional Mechanical Engineer. Those who joined previous sessions are also welcomed! Speakers: 1. Ir Louis Lau, Chief Construction Manager, MTR Corporation Limited 2. Ir Dicky Poon, Cluster Manager (Facility Management), HKIC, Hospital Authority 3. Ir Vincent Leung, Executive Director, AECOM 4. Ir H S Tang, Assistant General Manager, Associated Engineers Limited Language: Cantonese with English terminology Remark: ● Limited to 50 participants for physical participation (first-come, first-served) ● Priority given to MMNC/ SYEA Members ● Register: https://docs.google.com/forms/d/e/1FAIpQLSegWATdAlXgbpzEmxnhQdaiQylihRYUnCZoSZlGrI9QujlTYA/viewform ● Registration deadline: 31 Dec, 2026 (Thu) ● Successful applicants will be notified individually",
+   "venueSource": "event_detail",
+   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
+   "mode": "HYBRID"
+  },
+  {
    "id": "a13ec9a2325c1",
    "name": "Hong Kong’s First Five-Year Plan and Global Lessons for the Northern Metropolis",
    "org": "HKIS",
@@ -10396,6 +10141,186 @@
     "confidence": "LOW",
     "discoveryMethod": "page_no_candidate"
    }
+  },
+  {
+   "id": "a09856b1c53c7",
+   "name": "The HKIE Structural Division Annual Seminar 2027",
+   "org": "Structural Division",
+   "date": "2027-02-18",
+   "time": "09:30-17:30",
+   "hrs": 6,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "Structural",
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b18ed555fa12af3229c64cb/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeGf5KRLFuxxBtQtNYxCsKIfGAcMkwiJMrXbz7UJxlO552UtA/viewform",
+    "formId": "1FAIpQLSeGf5KRLFuxxBtQtNYxCsKIfGAcMkwiJMrXbz7UJxlO552UtA",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1084519371",
+      "profileField": null,
+      "label": "Please choose the enrollment type:",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1360192151",
+      "profileField": null,
+      "label": "Surname (in English)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.838188747",
+      "profileField": null,
+      "label": "First Name (in English)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.465972410",
+      "profileField": null,
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.860798575",
+      "profileField": null,
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1355923530",
+      "profileField": null,
+      "label": "Telephone No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1189693436",
+      "profileField": null,
+      "label": "Mobile No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.122107476",
+      "profileField": null,
+      "label": "Email Address",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.973234266",
+      "profileField": null,
+      "label": "Yes, I would like to enroll in the above event.",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1103963237",
+      "profileField": null,
+      "label": "Surname (in English)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.140731424",
+      "profileField": null,
+      "label": "First Name (in English)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1107198399",
+      "profileField": null,
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.218302464",
+      "profileField": null,
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1896362826",
+      "profileField": null,
+      "label": "Telephone No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.190151370",
+      "profileField": null,
+      "label": "Mobile No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1817585545",
+      "profileField": null,
+      "label": "Email Address",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1263168591",
+      "profileField": null,
+      "label": "Early-bird Ticket: HK$ 880 (Deadline: 3 February 2027)\nNo. of person:",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.769816577",
+      "profileField": null,
+      "label": "Standard Ticket: HK$ 980\nNo. of person:",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1962903685",
+      "profileField": null,
+      "label": "Young Members Committee of the HKIE: HK$ 300\nNo. of person:",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.82797192",
+      "profileField": null,
+      "label": "Full-time Undergraduate / Postgraduate Student: Free\nNo. of person:",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Theatre 2, Hong Kong Convention & Exhibition Centre, Wanchai, Hong Kong",
+   "description": "The HKIE Structural Division Annual Seminar 2027 HIGHLIGHTS The theme of the HKIE Structural Division Annual Seminar 2027 is “ Shaping the Future of Structural Engineering: Materials, Machines, and Minds ” . We are privileged to have Ir HON Chi Keung , Chairman of Building Technology Research Institute as our Guest of Honor. The Annual Seminar aims to bring together local and overseas prominent academia and eminent engineers from both the public and private sectors to share their insights, experience and ideas of modernized methods of design and construction, innovative applications uncovered from recent researches, leading to modernization and delving in automation in structural engineering and construction. The details of the event are as follows: Date: 18 February 2027, Thursday Time: 09:30 am – 05:30 pm Venue: Theatre 2, Hong Kong Convention & Exhibition Centre, Wanchai, Hong Kong Format: Physical Language English Guest of Honor Ir HON Chi Keung , Chairman of Building Technology Research Institute Speakers & Presentation Topics (In alphabetical order) Speakers Title Presentation Topic Ir Dr Johnny HO Associate Professor School of Civil Engineering University of Queensland, Australia CO2 Sequestered Steel-Slag Concrete Prof KIM Jung In Professor School of Civil and Environmental Engineering Kookmin University BIM-Enabled Agentic AI Systems for the Built Environment Dr LIU Peng Arup Fellow, APAC Data & AI Practice Leader, Arup Bridging Digital and Physical Worlds: Engineers in the Age of AI Ir Alex SZE Shun Hing Associate Asia Infrastructure Solutions Augmented Engineering Intelligence: Agentic AI in Smart Structural Solutions Ir Romeo YIU Fan Hung Head/Development and Construction InnoTech Housing Department Latest Developments in Applying Innovative Technologies in Public Housing Prof ZHENG Hao Assistant Professor Associate Program Leader (Master of Architecture) Director, Architectural Intelligence Group Director, AI Fabrication Lab Department of Architecture a",
+   "venueSource": "event_detail",
+   "division": "Structural Division",
+   "civil_related": true,
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "ad4ad3be65782",
