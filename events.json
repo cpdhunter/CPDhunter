@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-09T14:48+08:00",
+ "updated": "2026-12-10T18:33+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 5,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 5,
    "rejects": {}
   },
   {
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 7,
+   "n": 9,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
-    "date_range": 583
+    "date_range": 581
    }
   },
   {
@@ -77,24 +77,24 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 6,
+   "n": 5,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 4
+    "date_range": 5
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 36,
+   "n": 35,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 42,
+   "raw_candidates": 40,
    "rejects": {
-    "social": 6
+    "social": 5
    }
   },
   {
@@ -145,14 +145,14 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 33
+    "date_range": 34
    }
   },
   {
@@ -202,10 +202,10 @@
    "source": "IStructE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "generic",
    "page_title": "Events - The Institution of Structural Engineers",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {
     "date_range": 1
    }
@@ -244,34 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "af0d42897a067",
-   "name": "Artificial Intelligence (AI) Empowering the Professional Evolution of Surveyors",
-   "org": "HKIS CPD",
-   "date": "2026-11-08",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6866",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
-   }
-  },
   {
    "id": "aa4aaca86b58d",
    "name": "Top tips for spending less online",
@@ -3486,7 +3458,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdo6a9F77PhAwaFlDtg1O1mn963EZPvwUDC1vaghqt7932tqQ/viewform",
     "formId": "1FAIpQLSdo6a9F77PhAwaFlDtg1O1mn963EZPvwUDC1vaghqt7932tqQ",
-    "status": "CLOSED",
+    "status": "UNKNOWN",
     "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
@@ -4330,7 +4302,7 @@
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_empty"
+    "discoveryMethod": "hkie_eventdetail_gform"
    },
    "venue": "HKIC, Lecture Theatre, 44 Tai Yip Street, Kowloon Bay",
    "modeText": "ONSITE",
@@ -4976,111 +4948,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdTbuo3RfMJT1-16bgP7mpSiHzaBgEXSEVJInIPz-huuDQNkw/viewform",
     "formId": "1FAIpQLSdTbuo3RfMJT1-16bgP7mpSiHzaBgEXSEVJInIPz-huuDQNkw",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.1895498111",
-      "profileField": null,
-      "label": "英文姓名(如香港身份證所示)\nExample: CHAN Tai Man, Peter",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.510858969",
-      "profileField": "chineseName",
-      "label": "中文姓名 (如香港身份證所示)\n範例：陳大文",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1240278244",
-      "profileField": "email",
-      "label": "電郵地址",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1912280603",
-      "profileField": "phone",
-      "label": "聯絡電話",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2097374378",
-      "profileField": null,
-      "label": "性別",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2016220075",
-      "profileField": null,
-      "label": "年齡",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1358050579",
-      "profileField": null,
-      "label": "香港工程師學會會員號碼\n範例：GW1234567",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.108021565",
-      "profileField": null,
-      "label": "請問你是否香港工程師學會青年會員",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.831256418",
-      "profileField": "organisation",
-      "label": "所屬公司(中文)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.507985530",
-      "profileField": "position",
-      "label": "職位 (中文)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.103894424",
-      "profileField": "primaryDiscipline",
-      "label": "所屬專業界別",
-      "type": "RADIO",
-      "safePrefill": true,
-      "options": [
-       "航空界別（Aircraft Discipline）",
-       "生物醫學界別（Biomedical Discipline）",
-       "建造界別（Building Discipline）",
-       "屋宇裝備界別（Building Services Discipline）",
-       "化工界別（Chemical Discipline）",
-       "土木界別（Civil Discipline）",
-       "控制、自動化及儀器儀表界別（Control, Automation & Instrumentation Discipline）",
-       "電機界別（Electrical Discipline）",
-       "電子界別（Electronics Discipline）",
-       "環境界別（Environmental Discipline）",
-       "能源界別（Energy Discipline）",
-       "消防界別（Fire Discipline）",
-       "燃氣界別（Gas Discipline）",
-       "岩土界別（Geotechnical Discipline）",
-       "資訊界別（Information Discipline）",
-       "物流及運輸界別（Logistics & Transportation Discipline）",
-       "製造、工業及系統界別（Manufacturing, Industrial & Systems Discipline）",
-       "輪機及造船界別（Marine & Naval Architecture）",
-       "材料界別（Materials Discipline）",
-       "機械界別（Mechanical Discipline）",
-       "核子界別（Nuclear Discipline）",
-       "結構界別（Structural Discipline）",
-       ""
-      ]
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
@@ -6263,7 +6132,7 @@
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "http_404"
    }
   },
   {
@@ -6979,139 +6848,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLScNeQxJooNBPbNbtJ54br-FQoiFdEUA-dCfQGiEyXtpwFE7Xg/viewform",
     "formId": "1FAIpQLScNeQxJooNBPbNbtJ54br-FQoiFdEUA-dCfQGiEyXtpwFE7Xg",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.596836427",
-      "profileField": "email",
-      "label": "Re-type Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1948907952",
-      "profileField": "phone",
-      "label": "Mobile Phone Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.173346409",
-      "profileField": null,
-      "label": "Age",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1604757983",
-      "profileField": null,
-      "label": "Gender",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.99036598",
-      "profileField": null,
-      "label": "Title",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.88192021",
-      "profileField": null,
-      "label": "Last Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1490241748",
-      "profileField": null,
-      "label": "First Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.487026138",
-      "profileField": null,
-      "label": "Company / Organization Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1178137832",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.504454828",
-      "profileField": null,
-      "label": "Professional Associations/Institutions",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.627615799",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership No.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.396761149",
-      "profileField": "primaryDiscipline",
-      "label": "Discipline",
-      "type": "DROPDOWN",
-      "safePrefill": true,
-      "options": [
-       "Aircraft (ACE)",
-       "Biomedical (BME)",
-       "Building Services (BSS)",
-       "Building (BUD)",
-       "Control, Automation & Instrumentation (CAI)",
-       "Chemical (CML)",
-       "Civil (CVL)",
-       "Electrical (ELL)",
-       "Electronics (ENS)",
-       "Environmental (ENV)",
-       "Energy (ENY)",
-       "Fire (FRE)",
-       "Gas (GAS)",
-       "Geotechnical (GEL)",
-       "Information (INF)",
-       "Logistics & Transportation (LTE)",
-       "Materials (MAT)",
-       "Mechanical (MCL)",
-       "Manufacturing, Industrial & Systems (MIS)",
-       "Marine & Naval Architecture (MNA)",
-       "Nuclear (NUE)",
-       "Structural (STL)",
-       "Others"
-      ]
-     },
-     {
-      "entryId": "entry.1561352935",
-      "profileField": null,
-      "label": "Please let us know if you have any advanced questions about the topic that you would like to ask in the event.",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1262819182",
-      "profileField": null,
-      "label": "I confirm that I will be physically present to attend this event, and I will complete any payment (if applicable) before the deadline upon notice of successful registration.",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1194592234",
-      "profileField": null,
-      "label": "I confirm my consent to follow any instructions given by the organizer(s) for participation in the above event. I understand that neither the Institution nor the parties concerned would accept any liability in connection with the above event.",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
@@ -8226,6 +7964,89 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "a3bb92fa12d2e",
+   "name": "Full Day Technical Visit to Hysan Development Company Limited",
+   "org": "Building Services Division",
+   "date": "2026-12-19",
+   "time": "10:00-16:00",
+   "hrs": 6.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Building Services"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1653165fa12af32299041c/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScOlF_T16lcy8IfZwAAclcSVtq6v2-oU2xdlSWQYkmWdoLf3w/viewform",
+    "formId": "1FAIpQLScOlF_T16lcy8IfZwAAclcSVtq6v2-oU2xdlSWQYkmWdoLf3w",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1259662808",
+      "profileField": "englishName",
+      "label": "What is your full name?",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1492755453",
+      "profileField": "organisation",
+      "label": "Which university/institution do you study at?",
+      "type": "RADIO",
+      "safePrefill": true,
+      "options": [
+       "PolyU",
+       "CityU",
+       "HKMU",
+       "THEi",
+       "IVE",
+       ""
+      ]
+     },
+     {
+      "entryId": "entry.1659493523",
+      "profileField": null,
+      "label": "What is your year of study?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.781179627",
+      "profileField": "phone",
+      "label": "What is your mobile number?",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1145124973",
+      "profileField": "email",
+      "label": "What is your school email?",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Lee Garden 3, 1 Sunning Road, Causeway Bay, Hong Kong",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Organised by the HKIE Building Services Division Student Liaison Group, this Full Day Technical Visit to Hysan Development Company Limited offers Building Services Engineering students a unique chance to gain firsthand exposure to the engineering profession within one of Hong Kong's leading property developers. Participants will explore the new development of Lee Garden Eight and rejuvenation project, as well as the operation and maintenance of Hysan Place, through site visits and sharing sessions by industry practitioners. - Date: 19 December 2026 (Saturday) - Time: 10am - 4pm - Meeting Point: Lee Garden 3, 1 Sunning Road, Causeway Bay, Hong Kong - Contact: Jason Sit: 96816094 - Registration Form: https://forms.gle/S3AP9wq1ZYmCuaXz7",
+   "venueSource": "event_detail",
+   "division": "Building Services Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "af9b323d9a6a1",
    "name": "Visiting Seniors in Winter: 寒冬送暖顯溫情 2026",
    "org": "Young Members Committee",
@@ -8361,29 +8182,31 @@
    "org": "OSHC",
    "date": "2026-12-21",
    "time": "16:00-17:15",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "hrs_source": "duration",
+   "hrs": 1.25,
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "H&S",
    "disc": [
     "General"
    ],
-   "url": "https://sms.oshc.hk/online/activitiesE.aspx",
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9964",
    "region": "HK",
    "online": true,
    "free": null,
-   "source": "OSHC 職安局 研討會",
+   "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
    "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
    "mode": "ONLINE",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "oshc_family_no_match"
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9964",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
    }
   },
   {
@@ -9384,6 +9207,39 @@
    ]
   },
   {
+   "id": "a5be7d5303fd4",
+   "name": "Online Seminar on “Understanding the Risks of Prolonged Standing and Preventing Lower Limb Strain in the Catering and Tourism Industries”",
+   "org": "OSHC",
+   "date": "2027-01-15",
+   "time": "15:00-16:15",
+   "hrs": 1.25,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9965",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9965",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
    "id": "a346e27a18377",
    "name": "Drainage Design in High Rise Buildings",
    "org": "HKIS",
@@ -9880,8 +9736,8 @@
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_gform"
    },
-   "venue": "MS Teams (Webinar) and Room 723, 7/F, Fo Tan Railway House, No. 9 Lock King Street, Fo Tan, New Territories, Hong Kong (Physical)",
-   "description": "Highlights: Join us for an insightful session for all tertiary students where engineers from different sectors share their experiences and tips on building a successful career and being a Professional Mechanical Engineer. Those who joined previous sessions are also welcomed! Speakers: 1. Ir Louis Lau, Chief Construction Manager, MTR Corporation Limited 2. Ir Dicky Poon, Cluster Manager (Facility Management), HKIC, Hospital Authority 3. Ir Vincent Leung, Executive Director, AECOM 4. Ir H S Tang, Assistant General Manager, Associated Engineers Limited Language: Cantonese with English terminology Remark: ● Limited to 50 participants for physical participation (first-come, first-served) ● Priority given to MMNC/ SYEA Members ● Register: https://docs.google.com/forms/d/e/1FAIpQLSegWATdAlXgbpzEmxnhQdaiQylihRYUnCZoSZlGrI9QujlTYA/viewform ● Registration deadline: 31 Dec, 2026 (Thu) ● Successful applicants will be notified individually",
+   "venue": "Zoom (Webinar) or Room 723, 7/F, Fo Tan Railway House, No. 9 Lock King Street, Fo Tan, New Territories, Hong Kong (Physical)",
+   "description": "Fee: Free Highlights: Join us for an insightful session for all tertiary students where engineers from different sectors share their experiences and tips on building a successful career and being a Professional Mechanical Engineer. Those who joined previous sessions are also welcomed! Speakers: 1. Ir Louis Lau, Chief Construction Manager, MTR Corporation Limited 2. Ir Dicky Poon, Cluster Manager (Facility Management), HKIC, Hospital Authority 3. Ir Vincent Leung, Executive Director, AECOM 4. Ir H S Tang, Assistant General Manager, Associated Engineers Limited Language: Cantonese with English terminology Remark: ● Limited to 50 participants for physical participation (first-come, first-served) ● Priority given to MMNC/ SYEA Members ● Register: https://docs.google.com/forms/d/e/1FAIpQLSegWATdAlXgbpzEmxnhQdaiQylihRYUnCZoSZlGrI9QujlTYA/viewform ● Registration deadline: 31 Dec, 2026 (Thu) ● Successful applicants will be notified individually",
    "venueSource": "event_detail",
    "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
    "mode": "HYBRID"
@@ -10201,6 +10057,13 @@
       "entryId": "entry.860798575",
       "profileField": null,
       "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1472974039",
+      "profileField": null,
+      "label": "HKIE Member Number  \n If you are not an HKIE member, please enter 'N/A'.",
       "type": "SHORT_TEXT",
       "safePrefill": false
      },
