@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-10T18:33+08:00",
+ "updated": "2026-12-11T19:45+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 5,
+   "raw_candidates": 4,
    "rejects": {}
   },
   {
@@ -133,12 +133,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 20,
+   "n": 19,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 10
+    "date_range": 11
    }
   },
   {
@@ -244,90 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "aa4aaca86b58d",
-   "name": "Top tips for spending less online",
-   "org": "ICE",
-   "date": "2026-11-09",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/ben-fund-top-tips-for-spending-less-online",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://www.eventbrite.com/e/top-tips-for-spending-less-online-tickets-1988558868105?aff=oddtdtcreator",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a1c2e7212ffc8",
-   "name": "How Quantity Surveyors Drive Decarbonisation through Carbon Benchmarking and MiC Procurement",
-   "org": "HKIS CPD",
-   "date": "2026-11-09",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6869",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026).pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
-   }
-  },
-  {
-   "id": "a1b7f9d1302d9",
-   "name": "Launching PAS 4010 – the new standard for infrastructure productivity",
-   "org": "ICE",
-   "date": "2026-11-09",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/launching-pas-4010-the-new-standard-for-infrastructure-productivity-register-interest",
-   "region": "Overseas",
-   "online": true,
-   "free": null,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
   {
    "id": "a48157addf413",
    "name": "Online Open Seminar on \"Professional Ethics and Conduct of Trainers of the Mandatory Safety Training Courses\"",
@@ -3458,7 +3374,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdo6a9F77PhAwaFlDtg1O1mn963EZPvwUDC1vaghqt7932tqQ/viewform",
     "formId": "1FAIpQLSdo6a9F77PhAwaFlDtg1O1mn963EZPvwUDC1vaghqt7932tqQ",
-    "status": "UNKNOWN",
+    "status": "CLOSED",
     "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
@@ -6947,14 +6863,15 @@
    "course_code": "2026200",
    "registration_closing_date": "2026-12-10",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
     "requiresManualCompletion": true,
-    "deadline": "2026-12-10T23:59:59+08:00"
+    "deadline": "2026-12-10T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
    "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
@@ -7105,18 +7022,19 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "group": "Labour Dept",
    "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
    "venue": "Online Seminar",
    "modeText": "Online Seminar",
    "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9927",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
+   "mode": "ONLINE"
   },
   {
    "id": "a48b6c61ccd17",
@@ -7341,6 +7259,9 @@
    "source": "HKICM Learning / CPD",
    "group": "HKICM",
    "auto": true,
+   "venue": "Lecture Theatre (G/F), Hong Kong Institute of Construction - Kowloon Bay Campus, 44 Tai Yip Street, Kowloon Bay, Kowloon",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
    "registration": {
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLScw6udrL5XfLcg4HlefEIfyQK6pkBBOhLS98maQy1-CTan9uQ/viewform",
@@ -7351,10 +7272,7 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_google_forms,pos_text"
-   },
-   "venue": "Lecture Theatre (G/F), Hong Kong Institute of Construction - Kowloon Bay Campus, 44 Tai Yip Street, Kowloon Bay, Kowloon",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE"
+   }
   },
   {
    "id": "aa1db7eb3df72",
@@ -7579,11 +7497,12 @@
    "registration": {
     "mechanism": "HKIE_PORTAL",
     "destination": "https://event.hkie.org.hk/events/share?id=6ab32f40a5c8f81c950a8413&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
+    "status": "CLOSED",
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal",
-    "deadline": "2026-12-10T23:59:59+08:00"
+    "deadline": "2026-12-10T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    }
   },
   {
@@ -8689,6 +8608,42 @@
    }
   },
   {
+   "id": "a8c7916ae2af9",
+   "name": "Testing -1234 ABC",
+   "org": "The Hong Kong Institution of Engineers",
+   "date": "2027-01-10",
+   "time": "09:00-14:00",
+   "hrs": 5.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1bd53b5fa12af3229f979f/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "HKIE HQ",
+   "modeText": "HYBRID",
+   "attendanceMode": "HYBRID",
+   "description": "The event is for testing",
+   "venueSource": "event_detail",
+   "division": "The Hong Kong Institution of Engineers",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "HKIE_PORTAL",
+    "destination": "https://event.hkie.org.hk/events/share?id=6b1bd53b5fa12af3229f979f&companyCode=hkie",
+    "status": "LOGIN_REQUIRED",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_portal"
+   }
+  },
+  {
    "id": "af7334b61c27c",
    "name": "Aerospace Quality Management Systems Lead Auditor Training",
    "org": "Aircraft Division",
@@ -8827,9 +8782,9 @@
    "course_code": "2027004",
    "registration_closing_date": "2027-01-10",
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
-    "status": "CLOSED",
+    "status": "OPEN",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
