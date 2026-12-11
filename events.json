@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:45+08:00",
+ "updated": "2026-12-12T02:07+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -77,24 +77,24 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 5
+    "date_range": 6
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 35,
+   "n": 36,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
    "raw_candidates": 40,
    "rejects": {
-    "social": 5
+    "social": 4
    }
   },
   {
@@ -202,10 +202,10 @@
    "source": "IStructE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 3,
    "method": "generic",
    "page_title": "Events - The Institution of Structural Engineers",
-   "raw_candidates": 3,
+   "raw_candidates": 4,
    "rejects": {
     "date_range": 1
    }
@@ -222,337 +222,28 @@
   },
   {
    "source": "CIC (UK) Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 2,
    "method": "generic",
    "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 0,
+   "raw_candidates": 2,
    "rejects": {}
   },
   {
    "source": "TQM Consultants Training",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "method": "tqm-list+detail",
    "page_title": "Upcoming | TQM Consultants Co. Limited",
    "raw_candidates": 4,
    "rejects": {
-    "date_range": 2
+    "date_range": 3
    }
   }
  ],
  "events": [
-  {
-   "id": "a48157addf413",
-   "name": "Online Open Seminar on \"Professional Ethics and Conduct of Trainers of the Mandatory Safety Training Courses\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9904",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9904",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "a71da95a33d8a",
-   "name": "25th Hong Kong Occupational Safety and Health Award Forum and Award Presentation Ceremony",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9916",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9916",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
-  },
-  {
-   "id": "a0fc0748f1c42",
-   "name": "[AESG] Automotive Engineering Technical Visit Series in Hubei Province",
-   "org": "HKIE Events",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6abc6e995f713be015074aec/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vupH_3p3h7DVFkuskbaof_wpUQ0dGMjRCTVNGMEFUNFRZM1ZZRUJXQzVITi4u",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_msform"
-   }
-  },
-  {
-   "id": "a36a119ab7d5b",
-   "name": "[MMNC SYEA] Certificate Course 2026/ 2027 – Topic 1: ESG & Green Finance",
-   "org": "HKIE Events",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6aaa9d76a5c8f81c9506c958/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdkovvQufnLtGTl6OJbXyNatnJV-fEUIfDY4Tu6k80wZyT2yw/viewform",
-    "formId": "1FAIpQLSdkovvQufnLtGTl6OJbXyNatnJV-fEUIfDY4Tu6k80wZyT2yw",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.131592138",
-      "profileField": "englishName",
-      "label": "Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.96158622",
-      "profileField": "email",
-      "label": "Email Address",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1738162424",
-      "profileField": "phone",
-      "label": "Mobile Phone Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2073682192",
-      "profileField": null,
-      "label": "Are you a HKIE Member?",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2114421587",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.927439564",
-      "profileField": null,
-      "label": "For HKIE Members",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.320196535",
-      "profileField": null,
-      "label": "For Non-HKIE Members",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "a36eed4399493",
-   "name": "Environment and Conservation Fund Green Building Education and Capacity Building Programmes - Micro-credential Topical Course",
-   "org": "HKGBC",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1084",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/r/HQkXhCEWWa",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
-   }
-  },
-  {
-   "id": "a2a2774b23755",
-   "name": "Experiential learning – start your journey",
-   "org": "ICE",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/professional-qualification-training/experiential-learning-start-your-journey-10-nov-26",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://events.teams.microsoft.com/event/069a7fcf-b29f-4f70-9074-0911a0b7c1b8@114d2b23-fca7-4089-9fd7-23ab03af1a7a?source=copyLinkLegacyShareLinkDialog",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "aaf334d8c70f6",
-   "name": "Resilience Community Forum: PAS 3090 – climate adaptation pathways for infrastructure systems",
-   "org": "ICE",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/resilience-community-forum-pas-3090",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://events.zoom.us/ev/AmI485NkWFIck4gFdcEUtdeltC94XGCKGVg2cYBBftyIz8Tbz8ep~An-lqS84gWOsSfFw8kphk1c-KO0686Meyhh9QAymUwQwNr2IhvgGPKKZ4Q",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a9708e0e9ac35",
-   "name": "Biophilic design: so much more than adding some plants to the office",
-   "org": "ICE",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/biophilic-design-so-much-more-than-adding-some-plants-to-the-office",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://forms.office.com/e/ENhEHqRT1R",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a0854b2694d8a",
-   "name": "[Rescheduled] “Day Tour—Discover Discovery Bay: Embrace a green community and experience a unique way of life” 【愉景灣探索一日遊 : —起走進綠色社區，感受獨特生活】",
-   "org": "HKIS CPD",
-   "date": "2026-11-10",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6782",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
   {
    "id": "a421ceb4f4782",
    "name": "Technical Visit to Shenyang and Beijing: Advanced Civil Explosives, Smart Blasting Technology & Geotechnical Applications",
@@ -8495,6 +8186,166 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "af6a85f1b929e",
+   "name": "Full Day Study Visit to Qianhai",
+   "org": "Building Services Division",
+   "date": "2027-01-08",
+   "time": "07:30-06:40",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "Building Services"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1bfb425fa12af3229faa1b/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfT5PtxP8WDIrzU54HbSuD_yfNCwcxgyF-0OBHmwjwiq0YZTw/viewform",
+    "formId": "1FAIpQLSfT5PtxP8WDIrzU54HbSuD_yfNCwcxgyF-0OBHmwjwiq0YZTw",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1370621755",
+      "profileField": null,
+      "label": "Which group are you registering under?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1512035654",
+      "profileField": null,
+      "label": "Surname",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1548293170",
+      "profileField": null,
+      "label": "Given Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1354215832",
+      "profileField": null,
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1296152681",
+      "profileField": null,
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1675307546",
+      "profileField": null,
+      "label": "Emergency Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2073085918",
+      "profileField": null,
+      "label": "Emergency Contact Person",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.630952520",
+      "profileField": null,
+      "label": "HKIE Member Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.829986547",
+      "profileField": "englishName",
+      "label": "Full Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1005604325",
+      "profileField": null,
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.138739607",
+      "profileField": null,
+      "label": "School Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1285960782",
+      "profileField": null,
+      "label": "Emergency Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1576533592",
+      "profileField": null,
+      "label": "Emergency Contact Person",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1865729679",
+      "profileField": "organisation",
+      "label": "University/Institution",
+      "type": "RADIO",
+      "safePrefill": true,
+      "options": [
+       "PolyU",
+       "CityU",
+       "HKMU",
+       "THEi",
+       "IVE",
+       ""
+      ]
+     },
+     {
+      "entryId": "entry.1317720936",
+      "profileField": null,
+      "label": "Year of Study",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1991805378",
+      "profileField": null,
+      "label": "Are you a SLG Member?",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Qianhai, Shenzhen",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "8 Jan 2027 - Full Day Study Visit to Qianhai One day. Two cities. Zero textbooks. What does Hong Kong–Shenzhen cooperation look like on the ground? Come to Qianhai and see it for yourself. You’ll see how Qianhai supports young innovators and start-ups, and how Hong Kong standards are being brought into Shenzhen projects. You’ll also see green district cooling at work, and you’ll end the day with a driverless vehicle ride. It’s a chance to connect what you’ve learned with real projects, and to explore the opportunities across the Greater Bay Area. - Date: 8 January 2027 (Friday) - Time: 7:30am – 6:40pm - Departure: 7:45 am, Kowloon Tong Station Exit D (To Fuk Road, near Yew Chung International School entrance) - Registration: https://forms.gle/yFqyZVN5xJX2XMD4A",
+   "venueSource": "event_detail",
+   "division": "Building Services Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a5755ebbfd64e",
    "name": "參觀上海中海慧智廣場項目C65科研樓宇",
    "org": "HKIS",
@@ -8782,9 +8633,9 @@
    "course_code": "2027004",
    "registration_closing_date": "2027-01-10",
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": null,
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
@@ -10257,6 +10108,64 @@
    "mode": "HYBRID"
   },
   {
+   "id": "ae5fd79ad6851",
+   "name": "17th February Economic and Policy Briefing",
+   "org": "CIC (UK) Events",
+   "date": "2027-02-27",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.cic.org.uk/events/17th-february-economic-and-policy-briefing",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "CIC (UK) Events",
+   "group": "CIC UK",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
+   "id": "a0df111fe485d",
+   "name": "Kinetic structures: structural design for movement and adaptability",
+   "org": "IStructE Events",
+   "date": "2027-03-02",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.istructe.org/events/hq/2026/kinetic-structures/",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "IStructE Events",
+   "group": "IStructE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "a043d1e9a61b8",
    "name": "Engineering Exposition 2027",
    "org": "Veneree Club",
@@ -10361,6 +10270,35 @@
    "venueSource": "event_detail",
    "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a60faca0613e1",
+   "name": "31 March Economic and Policy Briefing",
+   "org": "CIC (UK) Events",
+   "date": "2027-03-27",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.cic.org.uk/events/31-march-economic-and-policy-briefing",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "CIC (UK) Events",
+   "group": "CIC UK",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
   },
   {
    "id": "a7dc2c57eba14",
