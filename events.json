@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T02:07+08:00",
+ "updated": "2026-12-13T00:55+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {}
   },
   {
@@ -89,13 +89,11 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 36,
+   "n": 33,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 40,
-   "rejects": {
-    "social": 4
-   }
+   "raw_candidates": 33,
+   "rejects": {}
   },
   {
    "source": "HKIE Building Division",
@@ -133,12 +131,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 19,
+   "n": 18,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 11
+    "date_range": 12
    }
   },
   {
@@ -178,11 +176,13 @@
    "source": "HKICM Learning / CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "hkicm+detail",
    "page_title": "Learning / CPD - HKICM",
    "raw_candidates": 3,
-   "rejects": {}
+   "rejects": {
+    "date_range": 1
+   }
   },
   {
    "source": "ICE Upcoming Events",
@@ -237,359 +237,13 @@
    "n": 1,
    "method": "tqm-list+detail",
    "page_title": "Upcoming | TQM Consultants Co. Limited",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {
-    "date_range": 3
+    "date_range": 2
    }
   }
  ],
  "events": [
-  {
-   "id": "a421ceb4f4782",
-   "name": "Technical Visit to Shenyang and Beijing: Advanced Civil Explosives, Smart Blasting Technology & Geotechnical Applications",
-   "org": "HKIE Events",
-   "date": "2026-11-11",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ab4aa52a5c8f81c950b4416/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfbnltVabcqbTuDJ7Op_ZnGTMs1OsWLlL6ljJar7JkeHrhdCQ/viewform",
-    "formId": "1FAIpQLSfbnltVabcqbTuDJ7Op_ZnGTMs1OsWLlL6ljJar7JkeHrhdCQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.2092238618",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.100551799",
-      "profileField": "englishName",
-      "label": "Full name (Same as HKID / Travel Passport)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.390052584",
-      "profileField": null,
-      "label": "Passport no. / Mainland Travel Permit for Hong Kong and Macao Residents 港澳居民来往内地通行证 no.",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.222811039",
-      "profileField": "phone",
-      "label": "Mobile no.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1463709412",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.216183770",
-      "profileField": "organisation",
-      "label": "Organization",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.703491503",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.197417517",
-      "profileField": "hkieNumber",
-      "label": "HKIE or  IoM3  membership No.\nFill in \"NA\" if you are not a member",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1230997604",
-      "profileField": "primaryDiscipline",
-      "label": "Division (e.g. Geo.)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.230430873",
-      "profileField": null,
-      "label": "Option for Stay",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.508984085",
-      "profileField": null,
-      "label": "Option for Room",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1683548346",
-      "profileField": null,
-      "label": "Confirmation\nPlease carefully check all information provided above is correct before click on \"Submit\".",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "ac623c8f304ba",
-   "name": "SICHUAN TECHNICAL VISIT 2026",
-   "org": "HKIE Events",
-   "date": "2026-11-11",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6abe381e5f713be01507f75c/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfivZtdk-oxEAB5z914XeB7L8B1K7B9XWKvqSJAyg1zNIcMCw/viewform",
-    "formId": "1FAIpQLSfivZtdk-oxEAB5z914XeB7L8B1K7B9XWKvqSJAyg1zNIcMCw",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.1490171226",
-      "profileField": null,
-      "label": "Last Name (Mr/Ms/Ir/Prof/Dr)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.595427514",
-      "profileField": null,
-      "label": "First Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1967371291",
-      "profileField": "chineseName",
-      "label": "Name in Chinese (for activities in Mainland China)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.912398181",
-      "profileField": null,
-      "label": "Organization/Division/Committee",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2083699287",
-      "profileField": "hkieNumber",
-      "label": "Membership No",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1035538069",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.577103744",
-      "profileField": "phone",
-      "label": "Contact Phone Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.259499828",
-      "profileField": "organisation",
-      "label": "Company Name of the Participant",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.948653960",
-      "profileField": "position",
-      "label": "Company Position of the Participant",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1911636219",
-      "profileField": null,
-      "label": "Emergency Contact Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1610823693",
-      "profileField": null,
-      "label": "Relationship with Applicant",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2042165764",
-      "profileField": null,
-      "label": "Emergency Contact Telephone No",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.145558658",
-      "profileField": null,
-      "label": "Hong Kong SAR Passport Number (For booking purpose)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1287266642",
-      "profileField": null,
-      "label": "Mainland Travel Permit for Hong Kong and Macao Residents 回鄉證 (For booking purpose)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1211345691",
-      "profileField": null,
-      "label": "I wish to apply for participation in the Sichuan Technical Study Visit 2026, jointly organised by the Hong Kong Institution of Highways and Transportation (HKIHT) and the Civil Division of The Hong Kong Institution of Engineers (HKIE Civil Division), to be held from 11 to 14 Nov 2026.\n\nI understand that my participation is subject to the organisers’ acceptance and receipt of any required payment by the stipulated deadline.\n\nI agree to comply with the final itinerary, travel arrangements, host-site requirements and all safety rules during technical and construction-site visits. I acknowledge that the itinerary, flight schedules, accommodation, transport and site-visit arrangements may be changed by the organisers due to weather, transport disruption, host-site requirements, safety considerations or other circumstances beyond the organisers’ reasonable control.\n\nI confirm that the information provided in this application is true and complete. I agree that my personal data may be collected, used and retained by HKIHT and the HKIE Civil Division solely for the purposes of administering this event, including travel, accommodation,  emergency contact and communication arrangements.",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "ad4ba20227c19",
-   "name": "Technical Seminar: Artificial Intelligence in Civil Engineering — Practical Applications from Design to Construction and Asset Management",
-   "org": "HKIE Events",
-   "date": "2026-11-11",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6acdeff95f713be0150dba54/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScsAr33s4CI_B6Svd-2UNdyBDmOvx_owVT-kKuSXq-6sF8lyQ/viewform",
-    "formId": "1FAIpQLScsAr33s4CI_B6Svd-2UNdyBDmOvx_owVT-kKuSXq-6sF8lyQ",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "a0488518a8f48",
-   "name": "IET Hong Kong Younger Members Section - Overseas Delegation to Hyogo, Japan",
-   "org": "IET Hong Kong",
-   "date": "2026-11-11",
-   "time": "06:45-17:00",
-   "hrs": 10.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://localevents.theiet.org/network/hongkong",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "IET Hong Kong",
-   "group": "IET",
-   "auto": true,
-   "registration": {
-    "mechanism": "UNKNOWN",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "fetch_error:SSLError"
-   }
-  },
-  {
-   "id": "ad08e8b1cd5c9",
-   "name": "Application Procedures Requirements for Advanced Metering Infrastructure (AMI)",
-   "org": "CIPHE Hong Kong",
-   "date": "2026-11-11",
-   "time": "19:00-21:30",
-   "hrs": 2,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "Building Services",
-    "Electrical",
-    "Civil"
-   ],
-   "url": "https://ciphe.org.hk/Events_Calendar.html",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "CIPHE Hong Kong Events",
-   "group": "CIPHE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScKLB5CPpe0flH3vwdQsXYi_ykFJN2xEXG1x58-nQh_8In_Hg/viewform",
-    "formId": "1FAIpQLScKLB5CPpe0flH3vwdQsXYi_ykFJN2xEXG1x58-nQh_8In_Hg",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
-   },
-   "venue": "Hong Kong Metropolitan University, Lecture Room E0311, 3/F, Block E, Jockey Club Campus, 81 Chung Hau Street, Ho Man Tin, Kowloon"
-  },
   {
    "id": "af07b68ed3099",
    "name": "Online Seminar on \"Electrical Work Safety and Introduction of Code of Practice for the Electricity (Wiring) Regulations\"",
@@ -8093,6 +7747,118 @@
    "mode": "HYBRID"
   },
   {
+   "id": "a6919fe93977a",
+   "name": "Technical Seminar: Resources Engineering towards Carbon Neutrality: Opportunities for Turning Waste to Construction Resources in Hong Kong",
+   "org": "Environmental Division",
+   "date": "2027-01-06",
+   "time": "18:30-20:00",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Environmental"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1d5af55fa12af322a03203/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSf69VbfuhS8tktxbuPo63VmO1-m8kXmPnV6ulKTAFAVPEG4vQ/viewform",
+    "formId": "1FAIpQLSf69VbfuhS8tktxbuPo63VmO1-m8kXmPnV6ulKTAFAVPEG4vQ",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.2092238618",
+      "profileField": null,
+      "label": "Title",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1357828981",
+      "profileField": null,
+      "label": "Last Name / Family Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736205510",
+      "profileField": null,
+      "label": "First Name / Given Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.479301265",
+      "profileField": "organisation",
+      "label": "Organization / Company / Institution",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1502677887",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.473254242",
+      "profileField": "phone",
+      "label": "Mobile Number / Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1556369182",
+      "profileField": "email",
+      "label": "Email Address",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.158673878",
+      "profileField": null,
+      "label": "Please advise if you are member(s) of the following organisations / divisions",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1296675807",
+      "profileField": "hkieNumber",
+      "label": "HKIE Membership No. (if available)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.2109138769",
+      "profileField": null,
+      "label": "An attendance certificate will be issued after completion of the technical seminar.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "deadline": "2026-12-31T23:59:59+08:00"
+   },
+   "registration_deadline": "2026-12-31T23:59:59+08:00",
+   "venue": "Lecture Theater Y302, 3 rd floor, Block Y, PolyU",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Speakers Ir Prof. Chi Sun POON & Prof. Shipeng ZHANG Description: To support the Hong Kong SAR Government’s policy to achieve carbon neutrality in 2050 and minimize waste to be disposed of in landfills, The Hong Kong Polytechnic University has established the Research Centre for Resources Engineering towards Carbon Neutrality (RCRE). The research directions of RCRE range from waste management policy evaluation and life-cycle environmental and cost assessments to the development of recycling technologies that turn waste into value-added resources. This presentation will briefly introduce some of RCRE's research activities and highlight the opportunities and challenges in the construction industry. In particular, the possible use of recycled aggregates derived from construction and demolition waste, waste glass from beverage containers and curtain walls, biochars, and incineration bottom and fly ashes generated from waste-to-energy (WtE) facilities for low-carbon cement and concrete applications will be highlighted. Biography of Speakers: Ir Prof. Chi Sun POON is currently the Michael Anson Professor in Civil Engineering and Distinguished Research Professor in the Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University. He is also the Director of the PolyU 3D Concrete Robotic Printing Research Center. He has held the title of Changjiang Chair Professor since 2017, awarded by the Ministry of Education. Ir Prof. Poon specializes in research and development of environmentally friendly construction materials, waste management and recycling technologies, concrete technologies, and sustainable construction. He has been listed among the World’s Top 2% Scientists released by Stanford University for many years, and is ranked 6th globally in the field of Building and Construction in 2026. He has published over 800 papers in international journals. He has obtained more than 20 patents related to concrete and waste recycling technologies. His innov",
+   "venueSource": "event_detail",
+   "division": "Environmental Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a1230d8b9193d",
    "name": "[MMNC SYEA] Certificate Course 2026/ 2027 – Project Management & Mechanical Infrastructure",
    "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
@@ -8424,39 +8190,109 @@
    "mode": "FACE_TO_FACE"
   },
   {
-   "id": "ad61edbda7f39",
-   "name": "ESG Seminar - Industry Insights into Modern ESG Trends",
+   "id": "a5d264ddc6729",
+   "name": "ESG Seminar - Industry Insights into Modern Industry Trends",
    "org": "Environmental Division",
    "date": "2027-01-09",
    "time": "10:00-12:30",
    "hrs": 2.5,
-   "hrs_est": true,
-   "hrs_source": "duration",
+   "hrs_est": false,
+   "hrs_source": "organiser",
    "type": "Technical",
    "disc": [
     "Environmental"
    ],
-   "url": "https://hkie.org.hk/events/event-detail/6b05269f1f1d426669cc2b6f/",
+   "url": "https://hkie.org.hk/events/event-detail/6b1d56485fa12af322a03020/",
    "region": "HK",
    "online": null,
    "free": null,
    "source": "HKIE Events",
    "group": "HKIE",
    "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfrsawvSzzv3JmBrjVR6P_q30qjhNyWGacJEaQjR88bzW7Vuw/viewform",
+    "formId": "1FAIpQLSfrsawvSzzv3JmBrjVR6P_q30qjhNyWGacJEaQjR88bzW7Vuw",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.2092238618",
+      "profileField": null,
+      "label": "First name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.862893622",
+      "profileField": null,
+      "label": "Last name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1556369182",
+      "profileField": "email",
+      "label": "Email address",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.632336096",
+      "profileField": "phone",
+      "label": "Mobile number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.479301265",
+      "profileField": "organisation",
+      "label": "Company / Insitution",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.873198726",
+      "profileField": null,
+      "label": "How did you hear about this seminar? (Select all that apply)",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1909845955",
+      "profileField": null,
+      "label": "Looking ahead, what do you think will be the strongest reason for businesses to consider ESG?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1923970380",
+      "profileField": null,
+      "label": "Looking ahead, what do you think will be the biggest ESG challenge for businesses?",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
    "venue": "GH201, PolyU",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
+   "description": "[HKIE EVD is a supporting organisation] HKIE EVD is delighted to support The Hong Kong Polytechnic University Civil and Environmental Engineering Alumni Association (CEEAA)’s upcoming ESG Seminar: Industry Insights into Modern ESG Trends, where speakers will share experience of the latest trends in ESG practice. Featured Speakers: · Grace Kwok - Chairman and Executive Director, AEC · Zap Cheng - Co-Founder & CFO, EcoVision · Ann Lee - Founder, Present Living HK · Paul Chan - Chief Amazement Officer, Hanin Group · Alpha Chia - Associate Director, Vistra · Kitty Lee - Associate Director, SJ Event Details: · Date: Saturday, 9 January 2027 · Time: 10:00 am – 12:30 pm · Location: · Language: English · CPD Hours: 2.5 Hours · Fee: FREE · Registration: https://forms.gle/ gxeiDoLSrWCQhJyM9 Please RSVP to save your spot! For your information, no parking space will be reserved. If you have any questions, feel free to contact at ceeaapolyu@gmail.com",
    "venueSource": "event_detail",
    "division": "Environmental Division",
    "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "sources": [
+    "HKIE Events"
+   ],
+   "merged_sources": [
+    "HKIE Events"
+   ],
+   "merged_fields": [
+    "mode"
+   ]
   },
   {
    "id": "a8c7916ae2af9",
@@ -8987,12 +8823,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "OSHC_PORTAL",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity",
+    "discoveryMethod": "oshc_activity_closed_text",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
