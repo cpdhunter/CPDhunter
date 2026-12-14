@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:09+08:00",
+ "updated": "2026-12-15T01:17+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -37,12 +37,12 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 6,
+   "n": 5,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 6
+    "date_range": 7
    }
   },
   {
@@ -77,22 +77,22 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 6
+    "date_range": 7
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 35,
+   "n": 37,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 35,
+   "raw_candidates": 37,
    "rejects": {}
   },
   {
@@ -131,12 +131,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 18,
+   "n": 17,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 12
+    "date_range": 13
    }
   },
   {
@@ -242,126 +242,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a66cc9e8ce64a",
-   "name": "Infrastructure engineer – start your journey",
-   "org": "ICE",
-   "date": "2026-11-13",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/professional-qualification-training/infrastructure-engineer-start-your-journey-13-nov-26",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://events.teams.microsoft.com/event/cf38f95c-c73f-45a9-8034-6b5c345d5780@114d2b23-fca7-4089-9fd7-23ab03af1a7a?source=copyLinkLegacyShareLinkDialog",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a320e118347f3",
-   "name": "Six Sigma Green Belt Training – Day 2 (of 4)",
-   "org": "TQM Consultants",
-   "date": "2026-11-13",
-   "time": "09:30-17:00",
-   "hrs": 7.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://tqm.com.hk/course/6sigma-greenbelt-2/",
-   "region": "HK",
-   "online": null,
-   "free": false,
-   "source": "TQM Consultants Training",
-   "group": "TQM",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
-    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.545664848",
-      "profileField": "organisation",
-      "label": "Company Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1007484970",
-      "profileField": null,
-      "label": "Participant Name(s) (Printed on Certificate)",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1736159923",
-      "profileField": null,
-      "label": "Salutation",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.640835039",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.150201030",
-      "profileField": "phone",
-      "label": "Contact Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.231818007",
-      "profileField": "hkieNumber",
-      "label": "Please provide your HKIE membership no. for CPD record",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1338818222",
-      "profileField": null,
-      "label": "Please choose the course you would like to register.",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.492224450",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
-   },
-   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE"
-  },
   {
    "id": "a7f35abcd1fe7",
    "name": "Technical Visit to MiMEP Design and Manufacturing Centre",
@@ -7741,10 +7621,46 @@
    "venue": "HKIE Headquarter",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
-   "description": "Please also refer to flyer below Date, Time & Venue: 6 January 2027 (Wednesday), 12 January 2027 (Tuesday), 19 January 2027 (Tuesday) and 26 January 2027 (Tuesday) | 7:00pm to 9:30pm | HKIE Headquarters Highlights: Project Management for Mechanical Infrastructure Projects As mechanical infrastructure projects become larger and more complex, are you equipped with the project management skills to lead successful delivery from concept to completion? Enroll in this certificate course to unlock your technical expertise with practical project management skills for today's infrastructure challenges. The HKIE Mechanical, Marine, Naval Architecture and Chemical Division (MMNC) proudly presents the SYEA Certificate Course 2026/27 — Project Management for Mechanical Infrastructure Projects, commencing in January 2027. What you will learn: Project Definition, Scope, and Closeout Design, Testing, and Commissioning Management Construction Delivery, Schedule, and Cost Control Construction Assurance: Risk, Quality, and Safety This course strengthens your professional knowledge in managing complex engineering activities and helps you develop the competencies required for the MHKIE MCL discipline, specifically C6 – Engineering Management Practice Manage part or all of one or more complex engineering activities in accordance with good engineering management practice. C7 – Engineering Risk Management Identify, assess and manage engineering risk. For more detail please refer to attached flyer. Speakers Session 1: Project Definition, Scope, and Closeout – Presented by Ir Louis LAU Session 2: Design, Testing, and Commissioning Management – Presented by Ir CK TAM Session 3: Construction Delivery, Schedule, and Cost Control – Presented by Ir Steven LAI Session 4 – Construction Assurance: Risk, Quality, and Safety – Presented by Ir Victor TSE Registration: Prior Registration is required The number of participants is limited to 20. Applications will be accepted on a first-come first-served ba",
+   "description": "Please also refer to flyer below Date, Time & Venue: 6 January 2027 (Wednesday), 12 January 2027 (Tuesday), 19 January 2027 (Tuesday) and 26 January 2027 (Tuesday) | 7:00pm to 9:30pm | HKIE Headquarters Highlights: Project Management for Mechanical Infrastructure Projects As mechanical infrastructure projects become larger and more complex, are you equipped with the project management skills to lead successful delivery from concept to completion? Enroll in this certificate course to unlock your technical expertise with practical project management skills for today's infrastructure challenges. The HKIE Mechanical, Marine, Naval Architecture and Chemical Division (MMNC) proudly presents the SYEA Certificate Course 2026/27 — Project Management for Mechanical Infrastructure Projects, commencing in January 2027. What you will learn: Project Definition, Scope, and Closeout Design, Testing, and Commissioning Management Construction Delivery, Schedule, and Cost Control Construction Assurance: Risk, Quality, and Safety This course strengthens your professional knowledge in managing complex engineering activities and helps you develop the competencies required for the MHKIE MCL discipline, specifically C6 – Engineering Management Practice Manage part or all of one or more complex engineering activities in accordance with good engineering management practice. C7 – Engineering Risk Management Identify, assess and manage engineering risk. For more detail please refer to attached flyer. Speakers Session 1: Project Definition, Scope, and Closeout – Presented by Ir Louis LAU Session 2: Design, Testing, and Commissioning Management – Presented by Ir CK TAM Session 3: Construction Delivery, Schedule, and Cost Control – Presented by Ir Steven LAI Session 4 – Construction Assurance: Risk, Quality, and Safety – Presented by Ir Victor TSE Course Fee: HKIE Members: HK1,400 (Full Course – 4 sessions) | HK400 per session Non-Members: HK$500 per session Registration: Prior Registration is re",
    "venueSource": "event_detail",
    "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a012941d4932a",
+   "name": "Solid Waste Utilisation for Construction Sustainability and Circular Built Environment",
+   "org": "Environmental Division",
+   "date": "2027-01-07",
+   "time": "08:00-17:00",
+   "hrs": 9.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Environmental"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b2006a95fa12af322a17fe5/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Wong Cheung Lo Hui Yuet Hall, City University of Hong Kong",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "[ HKIE EVD is a supporting organisation for this Forum]",
+   "venueSource": "event_detail",
+   "division": "Environmental Division",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
   },
   {
    "id": "af6a85f1b929e",
@@ -8581,6 +8497,43 @@
     "confidence": "HIGH",
     "discoveryMethod": "event_url_oshc_activity"
    }
+  },
+  {
+   "id": "a2ab08ddb37e4",
+   "name": "Evolution of Building Management System and Practical Sharing for Energy Efficiency and Sustainable Development",
+   "org": "Building Services Division",
+   "date": "2027-01-12",
+   "time": "19:00-21:00",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "Building Services"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1fd66a5fa12af322a13f98/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://forms.gle/9718Px9TQQT74LKd8",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "requiresManualCompletion": true
+   },
+   "venue": "Units 2001- 2015, 20/F, Tower II, Grand Central Plaza, 138 Shatin Rural, Committee Road, Shatin",
+   "modeText": "HYBRID",
+   "attendanceMode": "HYBRID",
+   "description": "Hong Kong Association of Energy Engineers (HKAEE) CPD Training Course, \"Evolution of Building Management System and Practical Sharing for Energy Efficiency and Sustainable Development\", scheduled for 12 and 14 January 2027. Venue: Units 2001- 2015, 20/F, Tower II, Grand Central Plaza, 138 Shatin Rural, Committee Road, Shatin Date: 12 & 14 Jan 2027 Tuesday & Thursday Time: 19:00- 21:00 Duration: 2 hours with CPD certificate/ module Fee: For HKAEE or Support Organization members: - In person: HK $300/ module - Zoom only: HK$200/ module For Non - members: : - In person or Zoom: HK $400/ module “ HK$100 Discount for joining both modules” Module 1 (12 Jan 2027): Building Management System Module 2 (14 Jan 2027): Success Cases Sharing Registration Link: https://forms.gle/9718Px9TQQT74LKd8",
+   "venueSource": "event_detail",
+   "division": "Building Services Division",
+   "mode": "HYBRID"
   },
   {
    "id": "a43133ed11dfe",
