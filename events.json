@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T00:55+08:00",
+ "updated": "2026-12-14T18:09+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 4,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 3,
+   "raw_candidates": 4,
    "rejects": {}
   },
   {
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 33,
+   "n": 35,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 33,
+   "raw_candidates": 35,
    "rejects": {}
   },
   {
@@ -179,10 +179,8 @@
    "n": 2,
    "method": "hkicm+detail",
    "page_title": "Learning / CPD - HKICM",
-   "raw_candidates": 3,
-   "rejects": {
-    "date_range": 1
-   }
+   "raw_candidates": 2,
+   "rejects": {}
   },
   {
    "source": "ICE Upcoming Events",
@@ -244,209 +242,6 @@
   }
  ],
  "events": [
-  {
-   "id": "af07b68ed3099",
-   "name": "Online Seminar on \"Electrical Work Safety and Introduction of Code of Practice for the Electricity (Wiring) Regulations\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9907",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9907",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "ae5b5895e874d",
-   "name": "Seminar on \"Prevention of Slip, Trip or Fall Accidents\"",
-   "org": "Civil Service Bureau",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.csb.gov.hk/english/oshcs/events/files/12112026R2.pdf",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
-    "destination": "https://www.csb.gov.hk/english/oshcs/events/files/12112026R2.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "PDF_FLYER",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_pdf_flyer"
-   }
-  },
-  {
-   "id": "ab4412f3f623d",
-   "name": "[HKIFM x CIHAPB x HKIE YMC] Running & Wellness Event (Facility x Housing x Engineering)",
-   "org": "HKIE Events",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ada20555f713be015125c92/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfopEQnpYSptqIi6XxSrwgBm4H-q9kWymV6sKFEVOWuJk7h8g/viewform",
-    "formId": "1FAIpQLSfopEQnpYSptqIi6XxSrwgBm4H-q9kWymV6sKFEVOWuJk7h8g",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "a59b985f34318",
-   "name": "HKIE YMC X ICE HKA G&S Seminar – Safety First: The Cornerstone of Construction Industry",
-   "org": "HKIE Events",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6acdfb1c5f713be0150dbf5d/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "EVENTBRITE",
-    "destination": "https://www.eventbrite.hk/e/ice-hka-gs-x-hkie-ymc-joint-society-safety-seminar-tickets-2002985255819",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_eventbrite"
-   }
-  },
-  {
-   "id": "adb48017152ad",
-   "name": "Bewdley Flood Risk Scheme - solving a historic problem",
-   "org": "ICE",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/bewdley-flood-risk-scheme",
-   "region": "Overseas",
-   "online": true,
-   "free": null,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://www.eventbrite.co.uk/e/ice-west-midlands-bewdley-flood-risk-scheme-solving-a-historic-problem-tickets-2003713096811?aff=oddtdtcreator",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a5e7d89438810",
-   "name": "Let's talk about... the sweet stuff",
-   "org": "ICE",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/ben-fund-lets-talk-about-the-sweet-stuff",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://www.eventbrite.com/e/lets-talk-about-the-sweet-stuff-tickets-1988557848054?aff=oddtdtcreator",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "aa49c5d9a54f0",
-   "name": "The Wrexham Gateway regeneration project",
-   "org": "ICE",
-   "date": "2026-11-12",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/the-wrexham-gateway-regeneration-project",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://forms.cloud.microsoft/e/KeAETsc6aM",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
   {
    "id": "a66cc9e8ce64a",
    "name": "Infrastructure engineer – start your journey",
@@ -8112,6 +7907,47 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "abd85cb1eb99d",
+   "name": "Technical Visit to China Overseas Innovation & Technology (Zhuhai) MiMEP Smart Factory",
+   "org": "Gas & Energy Division",
+   "date": "2027-01-09",
+   "time": "09:00-15:30",
+   "hrs": 6.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Environmental"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1ecb675fa12af322a0bd56/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdqGnBKSpqTOFuGmVDnl8ATtGZSYww-Fq9h7Luw02pqLL_60A/viewform",
+    "formId": "1FAIpQLSdqGnBKSpqTOFuGmVDnl8ATtGZSYww-Fq9h7Luw02pqLL_60A",
+    "status": "UNKNOWN",
+    "fields": [],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "deadline": "2027-01-02T23:59:59+08:00"
+   },
+   "registration_deadline": "2027-01-02T23:59:59+08:00",
+   "venue": "China Overseas Innovation & Technology (Zhuhai) MiMEP Smart Factory",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "技術參觀：中國建築 — 海創智造（珠海）裝配式機電（MiMEP）科技工廠 Technical Visit to China Overseas Innovation & Technology (Zhuhai) MiMEP Smart Factory This event is jointly organized by The HKIE Gas & Energy Division and The HKIE Environmental Division . Join us for a technical visit to the China Overseas Innovation & Technology (Zhuhai) MiMEP Smart Factory , where participants will gain first-hand insight into the application of MiMEP, DfMA, automated manufacturing and digital MES technologies in modern construction. Date： 9 January 2027 (Saturday) Assembly Time and Venue： 09:00 am, Kowloon Tong MTR Station Exit D Return： Approx. 15:30 pm at Kowloon Tong Fee： Free of charge Transport： Round-trip coach from Kowloon Tong to Zhuhai included Lunch： Included Language： Cantonese Quota： 20 participants, first-come, first-served CPD Certificate： Certificate will be issued upon completion Visit Highlights Digital Exhibition Hall Explore MiMEP manufacturing workflows and MES digital factory applications. Workshop 1 Visit advanced MiMEP module assembly, plumbing/ducting and PIP pre-insulated pipe production lines. Workshop 2 Experience a fully automated cable trunking production line designed for “lights-out factory” operations. Engineering Technology Centre Learn about R&D and Design for Manufacture and Assembly (DfMA) principles. Smart Green Campus Visit the “Solar-Storage-Charging-Discharging Smart Car Park”, integrating photovoltaic generation and energy storage technologies. About China Overseas Innovation & Technology China Overseas Innovation & Technology (Zhuhai) Co., Ltd., a subsidiary of China State Construction International Holdings Limited (3311.HK), is a technology company specializing in one-stop Multi-trade Integrated Mechanical, Electrical and Plumbing (MiMEP) solutions. Its 14,000 m² manufacturing facility integrates R&D, design and automated manufacturing, leveraging Design for Manufacture and Assembly (DfMA) principles and digital Manufacturing Execution Systems (MES) to advance the",
+   "venueSource": "event_detail",
+   "division": "Gas & Energy Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a5755ebbfd64e",
    "name": "參觀上海中海慧智廣場項目C65科研樓宇",
    "org": "HKIS",
@@ -8280,19 +8116,70 @@
    "venue": "GH201, PolyU",
    "description": "[HKIE EVD is a supporting organisation] HKIE EVD is delighted to support The Hong Kong Polytechnic University Civil and Environmental Engineering Alumni Association (CEEAA)’s upcoming ESG Seminar: Industry Insights into Modern ESG Trends, where speakers will share experience of the latest trends in ESG practice. Featured Speakers: · Grace Kwok - Chairman and Executive Director, AEC · Zap Cheng - Co-Founder & CFO, EcoVision · Ann Lee - Founder, Present Living HK · Paul Chan - Chief Amazement Officer, Hanin Group · Alpha Chia - Associate Director, Vistra · Kitty Lee - Associate Director, SJ Event Details: · Date: Saturday, 9 January 2027 · Time: 10:00 am – 12:30 pm · Location: · Language: English · CPD Hours: 2.5 Hours · Fee: FREE · Registration: https://forms.gle/ gxeiDoLSrWCQhJyM9 Please RSVP to save your spot! For your information, no parking space will be reserved. If you have any questions, feel free to contact at ceeaapolyu@gmail.com",
    "venueSource": "event_detail",
-   "division": "Environmental Division",
-   "mode": "FACE_TO_FACE",
+   "division": "Environmental Division"
+  },
+  {
+   "id": "a601ed0001fd4",
+   "name": "Are We Truly Capitalising on Artificial Intelligence, or Are We Being Played by It?",
+   "org": "Gas & Energy Division",
+   "date": "2027-01-09",
+   "time": "10:00-13:00",
+   "hrs": 3.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1ec77b5fa12af322a0ba10/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfygRKAf6GE5pOEBWcG7wTYMGxbdeBnysf9gGA1CMOErQ0-Iw/viewform",
+    "formId": "1FAIpQLSfygRKAf6GE5pOEBWcG7wTYMGxbdeBnysf9gGA1CMOErQ0-Iw",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.650486899",
+      "profileField": "englishName",
+      "label": "Name?",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1984108286",
+      "profileField": null,
+      "label": "Whatsapp Contact?",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.871077467",
+      "profileField": null,
+      "label": "Members of?",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "deadline": "2027-01-02T23:59:59+08:00"
+   },
+   "registration_deadline": "2027-01-02T23:59:59+08:00",
+   "venue": "“ Chun Wo & Hsin Chong Rooms” on the 10th floor of Island Beverley, No 1 Great George Street, Causeway Bay, Hong Kong",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
-   "sources": [
-    "HKIE Events"
-   ],
-   "merged_sources": [
-    "HKIE Events"
-   ],
-   "merged_fields": [
-    "mode"
-   ]
+   "description": "Are We Truly Capitalising on Artificial Intelligence, or Are We Being Played by It? Join us for an interactive workshop and experience-sharing session exploring how AI behaves in our daily work and how we can use it more effectively. Event Details 📅 Date: Saturday, 9 January 2027 🕙 Time: 10:00 am – 1:00 pm 📍 Venue: Chun Wo & Hsin Chong Rooms, 10/F, Island Beverley, No. 1 Great George Street, Causeway Bay, Hong Kong Admission: Free of charge Advance registration is required. Only 30 places are available , allocated on a first-come, first-served basis. Successful applicants will be notified separately. Registration Registration deadline: 2 January 2027 Register here: https://forms.gle/FticYssoWuradumq6 Enquiries Please contact Mr. Alex Chiu at 5467 2329 or khchiu@emsd.gov.hk .",
+   "venueSource": "event_detail",
+   "division": "Gas & Energy Division",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a8c7916ae2af9",
@@ -8823,12 +8710,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
+    "mechanism": "OSHC_PORTAL",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "CLOSED",
+    "status": "OPEN",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
+    "discoveryMethod": "event_url_oshc_activity",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
@@ -10000,6 +9887,118 @@
     "confidence": "LOW",
     "discoveryMethod": "page_no_candidate"
    }
+  },
+  {
+   "id": "a0b9432672d6a",
+   "name": "Professional Short Course 2027 – Engineering the Future",
+   "org": "Electrical Division",
+   "date": "2027-03-02",
+   "time": "00:00-23:59",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "Electrical"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b1f5bca5fa12af322a102a8/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdi8DMt8pgJNftpRjvT4e11erhoaBWE2WsDFPEBNVBQwXsZgg/viewform",
+    "formId": "1FAIpQLSdi8DMt8pgJNftpRjvT4e11erhoaBWE2WsDFPEBNVBQwXsZgg",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1589930814",
+      "profileField": null,
+      "label": "Title",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1392219558",
+      "profileField": "englishName",
+      "label": "Full Name (English)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.818185297",
+      "profileField": "organisation",
+      "label": "Company / Organisation",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.395172443",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.248826222",
+      "profileField": "phone",
+      "label": "Telephone Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.572879709",
+      "profileField": null,
+      "label": "HKIE Member?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1444821955",
+      "profileField": "hkieNumber",
+      "label": "Membership Number (Please fill in N/A for non-HKIE Member)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.833575903",
+      "profileField": null,
+      "label": "I would like to enroll in the following class(es):\n(Note: Please indicate the preferred mode: Online or In-class)",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.312139626",
+      "profileField": null,
+      "label": "Total Classes",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2126195343",
+      "profileField": null,
+      "label": "Cheque Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "deadline": "2027-02-19T23:59:59+08:00"
+   },
+   "registration_deadline": "2027-02-19T23:59:59+08:00",
+   "venue": "Chan Yat Mei Sophie Room, 9/F, the HKIE Headquarters",
+   "modeText": "HYBRID / online",
+   "attendanceMode": "HYBRID / online",
+   "description": "[Event] Dear members Professional Short Course 2027 – Engineering the Future Organised by EL Division 2 March 2027 (Tue), 3 March 2027 (Wed), 9 March 2027 (Tue) and 10 March 2027 (Wed) Please note that the Professional Short Course 2027 – Engineering the Future will be held on 2 March 2027 (Tue), 3 March 2027 (Wed), 9 March 2027 (Tue) and 10 March 2027 (Wed) from 7:00pm to 9:00pm at Chan Yat Mei Sophie Room, 9/F, the HKIE Headquarters and online . Registration is required. The number of participants is limited to 60 (Physical) and 100 (Online). Applications will be accepted on a first-come first-served basis. Priority will be given to members of EL Division. For details, please click here . For registration, please register online at https://forms.gle/983XSTBgAufWbSRMA . The fee of the course is HK$300 per class (HKIE member) or HK$400 per class (non-HKIE member). The deadline for registration is 19 February 2027 . Successful applicants will be notified separately. For enquiries, please contact Ir T.T. Suen via Email: hkiettsuen@gmail.com . Electrical Division Committee 2023 © HKIE",
+   "venueSource": "event_detail",
+   "division": "Electrical Division",
+   "mode": "HYBRID"
   },
   {
    "id": "a043d1e9a61b8",
