@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-15T01:17+08:00",
+ "updated": "2026-12-16T05:37+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {}
   },
   {
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 9,
+   "n": 8,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 590,
    "rejects": {
-    "date_range": 581
+    "date_range": 582
    }
   },
   {
@@ -37,12 +37,12 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 7
+    "date_range": 8
    }
   },
   {
@@ -77,22 +77,22 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 7
+    "date_range": 8
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 37,
+   "n": 40,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 37,
+   "raw_candidates": 40,
    "rejects": {}
   },
   {
@@ -119,12 +119,12 @@
   },
   {
    "source": "HKIE Fire Division",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
-   "method": "hkie-div",
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 2,
+   "method": "playwright+hkie-div",
    "page_title": "Home - Fire Division",
-   "raw_candidates": 0,
+   "raw_candidates": 2,
    "rejects": {}
   },
   {
@@ -143,14 +143,14 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 34
+    "date_range": 35
    }
   },
   {
@@ -214,279 +214,34 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "IET events and courses search",
+   "page_title": "",
    "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 2,
+   "status": "EMPTY_UNVERIFIED",
+   "ok": false,
+   "n": 0,
    "method": "generic",
-   "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 2,
+   "page_title": "One moment, please...",
+   "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "TQM Consultants Training",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 1,
+   "n": 6,
    "method": "tqm-list+detail",
    "page_title": "Upcoming | TQM Consultants Co. Limited",
-   "raw_candidates": 3,
+   "raw_candidates": 8,
    "rejects": {
     "date_range": 2
    }
   }
  ],
  "events": [
-  {
-   "id": "a7f35abcd1fe7",
-   "name": "Technical Visit to MiMEP Design and Manufacturing Centre",
-   "org": "HKIE Events",
-   "date": "2026-11-14",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae56d341f1d426669be1206/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ae56d341f1d426669be1206&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "a871662b50df9",
-   "name": "HKIE GD x ICE HKA G&S: Local Geo-tour 2026 to Lai Chi Chong and Grass Island",
-   "org": "HKIE Events",
-   "date": "2026-11-14",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ac33eeb5f713be01509b894/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "EVENTBRITE",
-    "destination": "https://www.eventbrite.hk/e/ice-hka-gs-x-hkie-gd-local-geo-tour-2026-tickets-2002254328596",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_eventbrite"
-   }
-  },
-  {
-   "id": "acb2bf8f0518f",
-   "name": "Technical Visit: ATAL Tower – Smart & Sustainable Building Solutions",
-   "org": "HKIE Events",
-   "date": "2026-11-14",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad22da05f713be0150f63c2/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfeOeQyctIDcVlDEiBQr4v6CxYZLje-Okq1cl1utAjn-EWzLw/viewform",
-    "formId": "1FAIpQLSfeOeQyctIDcVlDEiBQr4v6CxYZLje-Okq1cl1utAjn-EWzLw",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "a554bfca904ad",
-   "name": "Technical Visit to NVC Factory",
-   "org": "HKIE Events",
-   "date": "2026-11-14",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad850945f713be0151187e6/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScoXGIaYP-_tlgUFfTQRENXUn23_SsW0PByHWcgqbvjBndotQ/viewform",
-    "formId": "1FAIpQLScoXGIaYP-_tlgUFfTQRENXUn23_SsW0PByHWcgqbvjBndotQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.565502605",
-      "profileField": "englishName",
-      "label": "Name (English):",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.941222996",
-      "profileField": "chineseName",
-      "label": "Name (Chinese):",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.853600966",
-      "profileField": "organisation",
-      "label": "Company / Organization:",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1795133542",
-      "profileField": null,
-      "label": "Mobile Number:",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1560606162",
-      "profileField": null,
-      "label": "Mainland Mobile Number (if applicable):",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1041504581",
-      "profileField": "email",
-      "label": "Email Address:",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1872759083",
-      "profileField": null,
-      "label": "Organization",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.802341350",
-      "profileField": "hkieNumber",
-      "label": "Membership No. ：",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1337436063",
-      "profileField": null,
-      "label": "Contact Person:",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.888473421",
-      "profileField": null,
-      "label": "Relationship:",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.754723017",
-      "profileField": null,
-      "label": "Contact Number:",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1516718579",
-      "profileField": null,
-      "label": "Dietary requirements (please specify):",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1377923989",
-      "profileField": null,
-      "label": "Others:",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.292635725",
-      "profileField": null,
-      "label": "Confirmation 確認",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   }
-  },
-  {
-   "id": "aab866f38a4a2",
-   "name": "ITCTS Recruitment Day",
-   "org": "CIC",
-   "date": "2026-11-14",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.cic.hk/en/events/detail.page-20261114",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "CIC 建造業議會 Events",
-   "group": "CIC",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_captcha_blocked"
-   }
-  },
   {
    "id": "acb64e41d7252",
    "name": "HKIUD - Discussion Forum at NM Fishpond",
@@ -2462,7 +2217,7 @@
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "http_404"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -7178,6 +6933,42 @@
    }
   },
   {
+   "id": "a4be27e7d76e9",
+   "name": "Webinar on Design for Safety Excellence Award 2026",
+   "org": "Safety Specialist Committee",
+   "date": "2026-12-28",
+   "time": "18:30-19:30",
+   "hrs": 1.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b209ad05fa12af322a33aeb/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Webinar",
+   "modeText": "ONLINE",
+   "attendanceMode": "ONLINE",
+   "description": "Event: Webinar for Design for Safety Excellence Award 2026 Date: 28 Dec 2026 (Monday) Time: 18:30 - 19:30 Event Highlight: Following the successful conclusion of the Design for Safety Excellence Award 2026, SSC is delighted to organise a special webinar featuring award-winning teams who will share their valuable experiences, innovative approaches and best practices in Design for Safety. The webinar will provide a platform for awardees to showcase how safety considerations have been effectively integrated into engineering design, construction planning and project implementation. Through real-life project examples, participants will gain practical insights into overcoming design challenges, mitigating potential hazards and enhancing safety performance through innovative solutions. This webinar aims to promote knowledge sharing among engineering professionals and encourage the wider adoption of Design for Safety principles across the industry, contributing to a safer and more sustainable built environment in Hong Kong. Join us to learn from the award winners and discover how innovative design can make a difference in workplace safety!",
+   "venueSource": "event_detail",
+   "division": "Safety Specialist Committee",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "HKIE_PORTAL",
+    "destination": "https://event.hkie.org.hk/events/share?id=6b209ad05fa12af322a33aeb&companyCode=hkie",
+    "status": "LOGIN_REQUIRED",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_portal"
+   }
+  },
+  {
    "id": "ab130258f34a5",
    "name": "Integrated ASNT PT & MT NDT Level (1) ASNT Professional Course",
    "org": "HKIE",
@@ -8328,6 +8119,70 @@
    "mode": "ONLINE"
   },
   {
+   "id": "aca52aca849d2",
+   "name": "Fire Division CPD Training Course 2027",
+   "org": "Fire Division",
+   "date": "2027-01-12",
+   "time": "",
+   "hrs": 3,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "Fire"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b20fd1e5fa12af322a3cac5/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=HA5vq75zw0S3-i6N3oGq5zp52dk95QBHj6RFfRWxZ91UMzZLODlHUUQ2MUpENTU3TjVXMFFJNTBQWC4u",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "requiresManualCompletion": true
+   },
+   "venue": "1/F, Auditorium, Christian Family Service Centre, 3 Tsui Ping Road, Kwun Tong, Kowloon, Hong Kong",
+   "description": "Programme Highlight The HKIE Fire Division CPD Training Course 2027 consists of six lectures with case studies. It is suitable for all field practitioners ranging from graduate engineers to experienced engineers including veterans who are interested to join the Fire Discipline of the HKIE. It covers a wide range of knowledge from building design, statutory submission to facility management. We are honored to have eminent academics, experienced professionals, senior consultants and government officials who possess substantial practical experience and rich knowledge. The course is specially tailored for a full spectrum of fire engineering-related professionals such as consultants, surveyors, architects, project managers, facility managers and engineers of other disciplines, who interact frequently with fire engineers or have been practicing fire engineering works and would like to better equip themselves by taking a closer look at the doctrines of Fire Engineers or the latest fire engineering knowledge through case studies. Lecture Date Topic Speaker(s) 1 12/1/2027 (Tue) AI in Construction: Use Cases and Applications Related to Fire Services The Evolution of Fire Safety with New Energy System (# English) Ir George YY WONG Chief Digitalisation Officer, Industry Development Construction Industry Council Ms TANG Siew Ching Portfolio Manager Siemens Malaysia L ecture Date Topic Speaker(s) 1 12/1/2027 (Tue) AI in Construction: Use Cases and Applications Related to Fire Services Ir George YY WONG Chief Digitalisation Officer, Industry Development Construction Industry Council The Evolution of Fire Safety with New Energy System (# English) Ms TANG Siew Ching Portfolio Manager Siemens Malaysia 2 19/1/2027 (Tue) Fire Safety Requirements and Fire Engineering Approach of Smoke Extraction System Design Ir Anny IP Associate Director Arup Mr. Joseph FUNG Mechanical Engineer Arup Hot Smoke Test of Smoke Extraction System (# English) Mr. Philip Raymond Healey Director Active Energy M",
+   "venueSource": "event_detail",
+   "division": "Fire Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a53cbae61f6db",
+   "name": "Fire Division",
+   "org": "HKIE Fire Division",
+   "date": "2027-01-12",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/fe/events/event-detail/6b20fd1e5fa12af322a3cac5/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Fire Division",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "ab92e3de75c47",
    "name": "EIHK - Training Course on Energy Audit for Building Energy Efficiency (21st Intake) (12, 14, 19 & 21 Jan 2027)",
    "org": "HKGBC",
@@ -8663,12 +8518,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "OSHC_PORTAL",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity",
+    "discoveryMethod": "oshc_activity_closed_text",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
@@ -8687,6 +8542,98 @@
     "venue",
     "venueSource"
    ]
+  },
+  {
+   "id": "a787d3ba63a71",
+   "name": "Becoming an Inspirational Leader",
+   "org": "TQM Consultants",
+   "date": "2027-01-15",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/becoming-an-inspirational-leader/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a5be7d5303fd4",
@@ -9784,6 +9731,98 @@
    "mode": "HYBRID"
   },
   {
+   "id": "a0fd9b67dfc6f",
+   "name": "Creativity at the Workplace",
+   "org": "TQM Consultants",
+   "date": "2027-02-26",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/creativity-at-the-workplace/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "ae5fd79ad6851",
    "name": "17th February Economic and Policy Briefing",
    "org": "CIC (UK) Events",
@@ -10021,6 +10060,98 @@
     "confidence": "LOW",
     "discoveryMethod": "hkgbc_detail_no_reg"
    }
+  },
+  {
+   "id": "a77e6f56139a3",
+   "name": "Effective Problem Solving and Decision Making",
+   "org": "TQM Consultants",
+   "date": "2027-03-19",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/effective-problem-solving-and-decision-making/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a9948ad56c092",
@@ -10265,6 +10396,219 @@
    "venue": "Hokkaido",
    "venueSource": "event_detail",
    "division": "PFMD"
+  },
+  {
+   "id": "a5ddf7bdd5dc3",
+   "name": "Effective Win-win Business Negotiation",
+   "org": "TQM Consultants",
+   "date": "2027-04-16",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/effective-win-win-business-negotiation/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a3b5b1de31045",
+   "name": "2027 Annual Technical Delegation to Kuala Lumpur and Penang of Malaysia",
+   "org": "HKIE Fire Division",
+   "date": "2027-05-11",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/fe/events/event-detail/6b1bc8035fa12af3229f91d8/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Fire Division",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
+   "id": "a93e93916241f",
+   "name": "Effectively Building up Your Successful Team",
+   "org": "TQM Consultants",
+   "date": "2027-05-21",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/effectively-building-up-your-successful-team/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a4a2f83834d4e",
