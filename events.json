@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T05:37+08:00",
+ "updated": "2026-12-17T10:26+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 3,
+   "raw_candidates": 2,
    "rejects": {}
   },
   {
@@ -89,11 +89,13 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 40,
+   "n": 39,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
    "raw_candidates": 40,
-   "rejects": {}
+   "rejects": {
+    "social": 1
+   }
   },
   {
    "source": "HKIE Building Division",
@@ -143,14 +145,14 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 35
+    "date_range": 36
    }
   },
   {
@@ -176,10 +178,10 @@
    "source": "HKICM Learning / CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "method": "hkicm+detail",
    "page_title": "Learning / CPD - HKICM",
-   "raw_candidates": 2,
+   "raw_candidates": 1,
    "rejects": {}
   },
   {
@@ -210,22 +212,22 @@
   },
   {
    "source": "IET Online Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 1,
    "method": "generic",
-   "page_title": "",
-   "raw_candidates": 0,
+   "page_title": "IET events and courses search",
+   "raw_candidates": 1,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 2,
    "method": "generic",
-   "page_title": "One moment, please...",
-   "raw_candidates": 0,
+   "page_title": "Events | Construction Industry Council",
+   "raw_candidates": 2,
    "rejects": {}
   },
   {
@@ -242,62 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "acb64e41d7252",
-   "name": "HKIUD - Discussion Forum at NM Fishpond",
-   "org": "HKGBC",
-   "date": "2026-11-15",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1097",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
-  {
-   "id": "a6d65524ca365",
-   "name": "存量物業的綠色升級與價值提升——城市更新、運營改善與綠色金融",
-   "org": "HKIS CPD",
-   "date": "2026-11-15",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6888",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://www.hkis.org.hk/uploads/editor/CPD%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D%E6%B5%81%E7%A8%8B%E5%8F%8AZOOM%E8%AE%B2%E5%BA%A7%E6%93%8D%E4%BD%9C.pdf",
-    "status": "CLOSED",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_closed_text"
-   }
-  },
   {
    "id": "ade4c69a74c66",
    "name": "Hong Kong Airworthiness Course",
@@ -2217,7 +2163,7 @@
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "http_404"
    }
   },
   {
@@ -6190,18 +6136,19 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "group": "Labour Dept",
    "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9954",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
    "venue": "Online Seminar",
    "modeText": "Online Seminar",
    "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9954",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
+   "mode": "ONLINE"
   },
   {
    "id": "ab6eea0845e3f",
@@ -6375,6 +6322,35 @@
    "venueSource": "event_detail",
    "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "af5ac92ecfddb",
+   "name": "IET Hong Kong YMS AGM 2026 Luncheon",
+   "org": "IET Online Events",
+   "date": "2026-12-19",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://events.theiet.org/events/iet-hong-kong-yms-agm-2026-luncheon/",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "IET Online Events",
+   "group": "IET",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
   },
   {
    "id": "aeb3ad5d38d32",
@@ -8119,41 +8095,6 @@
    "mode": "ONLINE"
   },
   {
-   "id": "aca52aca849d2",
-   "name": "Fire Division CPD Training Course 2027",
-   "org": "Fire Division",
-   "date": "2027-01-12",
-   "time": "",
-   "hrs": 3,
-   "hrs_est": false,
-   "hrs_source": "organiser",
-   "type": "Technical",
-   "disc": [
-    "Fire"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6b20fd1e5fa12af322a3cac5/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=HA5vq75zw0S3-i6N3oGq5zp52dk95QBHj6RFfRWxZ91UMzZLODlHUUQ2MUpENTU3TjVXMFFJNTBQWC4u",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_msform",
-    "requiresManualCompletion": true
-   },
-   "venue": "1/F, Auditorium, Christian Family Service Centre, 3 Tsui Ping Road, Kwun Tong, Kowloon, Hong Kong",
-   "description": "Programme Highlight The HKIE Fire Division CPD Training Course 2027 consists of six lectures with case studies. It is suitable for all field practitioners ranging from graduate engineers to experienced engineers including veterans who are interested to join the Fire Discipline of the HKIE. It covers a wide range of knowledge from building design, statutory submission to facility management. We are honored to have eminent academics, experienced professionals, senior consultants and government officials who possess substantial practical experience and rich knowledge. The course is specially tailored for a full spectrum of fire engineering-related professionals such as consultants, surveyors, architects, project managers, facility managers and engineers of other disciplines, who interact frequently with fire engineers or have been practicing fire engineering works and would like to better equip themselves by taking a closer look at the doctrines of Fire Engineers or the latest fire engineering knowledge through case studies. Lecture Date Topic Speaker(s) 1 12/1/2027 (Tue) AI in Construction: Use Cases and Applications Related to Fire Services The Evolution of Fire Safety with New Energy System (# English) Ir George YY WONG Chief Digitalisation Officer, Industry Development Construction Industry Council Ms TANG Siew Ching Portfolio Manager Siemens Malaysia L ecture Date Topic Speaker(s) 1 12/1/2027 (Tue) AI in Construction: Use Cases and Applications Related to Fire Services Ir George YY WONG Chief Digitalisation Officer, Industry Development Construction Industry Council The Evolution of Fire Safety with New Energy System (# English) Ms TANG Siew Ching Portfolio Manager Siemens Malaysia 2 19/1/2027 (Tue) Fire Safety Requirements and Fire Engineering Approach of Smoke Extraction System Design Ir Anny IP Associate Director Arup Mr. Joseph FUNG Mechanical Engineer Arup Hot Smoke Test of Smoke Extraction System (# English) Mr. Philip Raymond Healey Director Active Energy M",
-   "venueSource": "event_detail",
-   "division": "Fire Division",
-   "mode": "FACE_TO_FACE"
-  },
-  {
    "id": "a53cbae61f6db",
    "name": "Fire Division",
    "org": "HKIE Fire Division",
@@ -8352,6 +8293,41 @@
     "confidence": "HIGH",
     "discoveryMethod": "event_url_oshc_activity"
    }
+  },
+  {
+   "id": "aca52aca849d2",
+   "name": "Fire Division CPD Training Course 2027",
+   "org": "Fire Division",
+   "date": "2027-01-12",
+   "time": "18:45-21:45",
+   "hrs": 3,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "Fire"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b20fd1e5fa12af322a3cac5/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=HA5vq75zw0S3-i6N3oGq5zp52dk95QBHj6RFfRWxZ91UMzZLODlHUUQ2MUpENTU3TjVXMFFJNTBQWC4u",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_msform",
+    "requiresManualCompletion": true
+   },
+   "venue": "1/F, Auditorium, Christian Family Service Centre, 3 Tsui Ping Road, Kwun Tong, Kowloon, Hong Kong",
+   "description": "Programme Highlight The HKIE Fire Division CPD Training Course 2027 consists of six lectures with case studies. It is suitable for all field practitioners ranging from graduate engineers to experienced engineers including veterans who are interested to join the Fire Discipline of the HKIE. It covers a wide range of knowledge from building design, statutory submission to facility management. We are honored to have eminent academics, experienced professionals, senior consultants and government officials who possess substantial practical experience and rich knowledge. The course is specially tailored for a full spectrum of fire engineering-related professionals such as consultants, surveyors, architects, project managers, facility managers and engineers of other disciplines, who interact frequently with fire engineers or have been practicing fire engineering works and would like to better equip themselves by taking a closer look at the doctrines of Fire Engineers or the latest fire engineering knowledge through case studies. L ecture Date Topic Speaker(s) 1 12/1/2027 (Tue) AI in Construction: Use Cases and Applications Related to Fire Services Ir George YY WONG Chief Digitalisation Officer, Industry Development Construction Industry Council The Evolution of Fire Safety with New Energy System (# English) Ms TANG Siew Ching Portfolio Manager Siemens Malaysia 2 19/1/2027 (Tue) Fire Safety Requirements and Fire Engineering Approach of Smoke Extraction System Design Ir Anny IP Associate Director Arup Mr. Joseph FUNG Mechanical Engineer Arup Hot Smoke Test of Smoke Extraction System (# English) Mr. Philip Raymond Healey Director Active Energy Management Limited (AEM) 3 26/1/2027 (Tue) Lithium-Ion Battery Fire and Extinguishment Mr. Victor LI General Manager Dunwell Environmental Management Co. Ltd. Recently Advancement of Flame Retardant Coating Technologies Coupled by Atomistic Model Characterisations Ir Prof. YUEN Anthony Chun Yin Assistant Professor, Presidential Young Sc",
+   "venueSource": "event_detail",
+   "division": "Fire Division",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a2ab08ddb37e4",
@@ -8848,139 +8824,8 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdgS4oFzzItM5DqWysWWmwP9i2fybKamKISUV1ihqDGpMHZsQ/viewform",
     "formId": "1FAIpQLSdgS4oFzzItM5DqWysWWmwP9i2fybKamKISUV1ihqDGpMHZsQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.596836427",
-      "profileField": "email",
-      "label": "Re-type Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1948907952",
-      "profileField": "phone",
-      "label": "Mobile Phone Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.173346409",
-      "profileField": null,
-      "label": "Age",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1604757983",
-      "profileField": null,
-      "label": "Gender",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.99036598",
-      "profileField": null,
-      "label": "Title",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.88192021",
-      "profileField": null,
-      "label": "Last Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1490241748",
-      "profileField": null,
-      "label": "First Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.487026138",
-      "profileField": null,
-      "label": "Company / Organization Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1178137832",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.504454828",
-      "profileField": null,
-      "label": "Professional Associations/Institutions",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.627615799",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership No.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.396761149",
-      "profileField": "primaryDiscipline",
-      "label": "Discipline",
-      "type": "DROPDOWN",
-      "safePrefill": true,
-      "options": [
-       "Aircraft (ACE)",
-       "Biomedical (BME)",
-       "Building Services (BSS)",
-       "Building (BUD)",
-       "Control, Automation & Instrumentation (CAI)",
-       "Chemical (CML)",
-       "Civil (CVL)",
-       "Electrical (ELL)",
-       "Electronics (ENS)",
-       "Environmental (ENV)",
-       "Energy (ENY)",
-       "Fire (FRE)",
-       "Gas (GAS)",
-       "Geotechnical (GEL)",
-       "Information (INF)",
-       "Logistics & Transportation (LTE)",
-       "Materials (MAT)",
-       "Mechanical (MCL)",
-       "Manufacturing, Industrial & Systems (MIS)",
-       "Marine & Naval Architecture (MNA)",
-       "Nuclear (NUE)",
-       "Structural (STL)",
-       "Others"
-      ]
-     },
-     {
-      "entryId": "entry.1561352935",
-      "profileField": null,
-      "label": "Please let us know if you have any advanced questions about the topic that you would like to ask in the event.",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1262819182",
-      "profileField": null,
-      "label": "I confirm that I will be physically present to attend this event, and I will complete any payment before the deadline upon notice of successful registration.",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1194592234",
-      "profileField": null,
-      "label": "I confirm my consent to follow any instructions given by the organizer(s) for participation in the above event. I understand that neither the Institution nor the parties concerned would accept any liability in connection with the above event.",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     }
-    ],
+    "status": "CLOSED",
+    "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
@@ -9281,10 +9126,49 @@
    "venue": "HKIE Headquarters",
    "modeText": "ONSITE",
    "attendanceMode": "ONSITE",
-   "description": "Job Interview Workshop Date, Time & Venue 23 Jan 2027 (Sat); 10:00 am - 12:00 pm; HKIE Headquarters Programme Highlights Ready to turn your strength into a promising graduate job opportunity? Join the Job Interview Workshop, and practice before your next job interviews. Through mock interviews, young members can rehearse introducing themselves, responding to questions and explaining their skills, achievements and project experience. This is an opportunity to become more familiar with interview conversations and consider how to present your potential to employers. Whether you are unsure where to start or keen to sharpen your approach, come prepared to practice, reflect and take your next step to advance your career. Fee HKD 100 per participant Registration & Enquiries The number of participants is limited to 30 participants. Applications will be accepted on a first-come-first-served basis and priority will be given to Young Members. For registration, please complete the enrollment form https://forms.gle/cRgCRsn586DSVm837 on or before 4 Jan 2027 (Mon) 12:00 pm (Hong Kong Time) . Successful applicants will be notified individually by email/phone. For enquiries, please contact our representatives via e-mail: ymcspg@gmail.com.",
+   "description": "Job Interview Workshop Date, Time & Venue 23 Jan 2027 (Sat); 10:00 am - 12:00 pm; HKIE Headquarters Programme Highlights Ready to turn your strength into a promising graduate job opportunity? Join the Job Interview Workshop, and practice before your next job interviews. Through mock interviews, young members can rehearse introducing themselves, responding to questions and explaining their skills, achievements and project experience. This is an opportunity to become more familiar with interview conversations and consider how to present your potential to employers. Whether you are unsure where to start or keen to sharpen your approach, come prepared to practice, reflect and take your next step to advance your career. Fee HKD 100 per participant Registration & Enquiries The number of participants is limited to 30 participants. Applications will be accepted on a first-come-first-served basis and priority will be given to Young Members. For registration, please complete the enrollment form https://forms.gle/cRgCRsn586DSVm837 on or before 4 Jan 2027 (Mon) 12:00 pm (Hong Kong Time) . Successful applicants will be notified individually by email/phone. For enquiries, please contact our representatives via e-mail: ymcspg@gmail.com. Supporting Organisations: Electronics Division Student Chapter - The Hong Kong University of Science and Technology Student Chapter - City University of Hong Kong Student Chapter - Hong Kong Metropolitan University Student Chapter - The University of Hong Kong Student Chapter - Hong Kong Institute of Vocational Education (Haking Wong)",
    "venueSource": "event_detail",
    "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "ab353bddbaa3f",
+   "name": "Proposed AI Governance for Surveyors - Proposed Practice and Procedures",
+   "org": "HKIS",
+   "date": "2027-01-25",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6916",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027014",
+   "registration_closing_date": "2027-01-21",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-21T23:59:59+08:00"
+   },
+   "venue": "By online media - ZOOM",
+   "modeText": "By online media - ZOOM",
+   "attendanceMode": "By online media - ZOOM",
+   "venueSource": "event_detail",
+   "division": "QSD",
+   "mode": "ONLINE"
   },
   {
    "id": "ad2d27e5b614e",
@@ -9852,6 +9736,176 @@
    }
   },
   {
+   "id": "a5550ad636e4a",
+   "name": "Geo Appreciation at Geopark Rock Column Palace 地質公園岩柱聖殿導賞團 [Jointly Organised with HKIE CPDC]",
+   "org": "Young Members Committee",
+   "date": "2027-02-27",
+   "time": "13:00-17:00",
+   "hrs": 4.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b22aeeb5fa12af322a53350/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdgcGNWgEDi_FYbfiJ9smTmN1xHw-rCJLXA1RN0qpqTsI2JKQ/viewform",
+    "formId": "1FAIpQLSdgcGNWgEDi_FYbfiJ9smTmN1xHw-rCJLXA1RN0qpqTsI2JKQ",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.596836427",
+      "profileField": "email",
+      "label": "Re-type Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1948907952",
+      "profileField": "phone",
+      "label": "Mobile Phone Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.173346409",
+      "profileField": null,
+      "label": "Age",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1604757983",
+      "profileField": null,
+      "label": "Gender",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.99036598",
+      "profileField": null,
+      "label": "Title",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.88192021",
+      "profileField": null,
+      "label": "Last Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1490241748",
+      "profileField": null,
+      "label": "First Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.487026138",
+      "profileField": null,
+      "label": "Company / Organization Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1178137832",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.504454828",
+      "profileField": null,
+      "label": "Professional Associations/Institutions",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.627615799",
+      "profileField": "hkieNumber",
+      "label": "HKIE Membership No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.396761149",
+      "profileField": "primaryDiscipline",
+      "label": "Discipline",
+      "type": "DROPDOWN",
+      "safePrefill": true,
+      "options": [
+       "Aircraft (ACE)",
+       "Biomedical (BME)",
+       "Building Services (BSS)",
+       "Building (BUD)",
+       "Control, Automation & Instrumentation (CAI)",
+       "Chemical (CML)",
+       "Civil (CVL)",
+       "Electrical (ELL)",
+       "Electronics (ENS)",
+       "Environmental (ENV)",
+       "Energy (ENY)",
+       "Fire (FRE)",
+       "Gas (GAS)",
+       "Geotechnical (GEL)",
+       "Information (INF)",
+       "Logistics & Transportation (LTE)",
+       "Materials (MAT)",
+       "Mechanical (MCL)",
+       "Manufacturing, Industrial & Systems (MIS)",
+       "Marine & Naval Architecture (MNA)",
+       "Nuclear (NUE)",
+       "Structural (STL)",
+       "Others"
+      ]
+     },
+     {
+      "entryId": "entry.1561352935",
+      "profileField": null,
+      "label": "Please let us know if you have any advanced questions about the topic that you would like to ask in the event.",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1262819182",
+      "profileField": null,
+      "label": "I confirm that I will be physically present to attend this event, and I will complete any payment before the deadline upon notice of successful registration.",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1194592234",
+      "profileField": null,
+      "label": "I confirm my consent to follow any instructions given by the organizer(s) for participation in the above event. I understand that neither the Institution nor the parties concerned would accept any liability in connection with the above event.",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Sai Kung East Country Park",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Geo Appreciation at Geopark Rock Column Palace 地質公園岩柱聖殿導賞團 [Jointly Organised with HKIE CPDC] Date, Time & Venue 27 February 2027 (Saturday); 1:00 pm – 5:00 pm; Sai Kung East Country Park Programme Highlights Join the HKIE YMC for an immersive geo-appreciation tour at one of Hong Kong UNESCO Global Geopark’s most iconic sites. About 140 million years ago, intense volcanic activity in the Sai Kung area produced silica-rich pyroclastic flows that cooled into spectacular hexagonal columnar joints — among the finest examples of their kind in the world. The East Dam of High Island Reservoir offers close-up views of these columns, coastal erosion landforms, and the reservoir’s engineering heritage. Experience the geology, landscapes, and stories behind this remarkable site with a Recommended Geopark Guide (R2G), and discover how natural processes and human engineering intersect at the edge of the South China Sea. This event is jointly organised with HKIE Continuing Professional Development Committee. All participants must bring valid HKIE membership card on the day of the event. Language English and Cantonese Registration & Enquiries The number of participants is limited to 25 and prior registration is required. The registration fee is HK$50 (Full amount of the fee will be returned upon attendance of the event). Application will be accepted on a first-come-first-served basis with priority given to members of YMC. For registration, please complete the online application form at https://forms.gle/rQVziycDorLsV87T9 by 18 January 2027 . Successful applicants will be notified by email. For enquiries, please contact Ir P Y Chan by email: scag.hkieymc@gmail.com .",
+   "venueSource": "event_detail",
+   "division": "Young Members Committee",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a0df111fe485d",
    "name": "Kinetic structures: structural design for movement and adaptability",
    "org": "IStructE Events",
@@ -10274,12 +10328,12 @@
    "group": "HKIS",
    "auto": true,
    "course_code": "2027012",
-   "registration_closing_date": "2027-01-14",
+   "registration_closing_date": "2026-12-15",
    "registration": {
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfDfdwDAv4pWwsDNQxy4z6hvB3TkxeCIwBw5rDVAsDG4U-87w/viewform",
     "formId": "1FAIpQLSfDfdwDAv4pWwsDNQxy4z6hvB3TkxeCIwBw5rDVAsDG4U-87w",
-    "status": "OPEN",
+    "status": "CLOSED",
     "fields": [
      {
       "entryId": "entry.82200570",
@@ -10391,7 +10445,8 @@
     "sourceUrlClass": "UNKNOWN",
     "confidence": "HIGH",
     "discoveryMethod": "page_scan_google_forms",
-    "deadline": "2027-01-14T23:59:59+08:00"
+    "deadline": "2026-12-15T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "venue": "Hokkaido",
    "venueSource": "event_detail",
