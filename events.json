@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17T10:26+08:00",
+ "updated": "2026-12-18T09:32+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 2,
+   "raw_candidates": 1,
    "rejects": {}
   },
   {
@@ -37,12 +37,12 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 8
+    "date_range": 9
    }
   },
   {
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 39,
+   "n": 38,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 40,
+   "raw_candidates": 39,
    "rejects": {
     "social": 1
    }
@@ -145,14 +145,14 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 1,
+   "n": 2,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 36
+    "date_range": 35
    }
   },
   {
@@ -176,12 +176,12 @@
   },
   {
    "source": "HKICM Learning / CPD",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 1,
+   "status": "EMPTY_UNVERIFIED",
+   "ok": false,
+   "n": 0,
    "method": "hkicm+detail",
    "page_title": "Learning / CPD - HKICM",
-   "raw_candidates": 1,
+   "raw_candidates": 0,
    "rejects": {}
   },
   {
@@ -244,194 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ade4c69a74c66",
-   "name": "Hong Kong Airworthiness Course",
-   "org": "Aircraft Division",
-   "date": "2026-11-16",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "Aircraft"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ab0d3b8a5c8f81c9509596a/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Cathay City, 8 Scenic Road, Hong Kong International Airport",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "Course Objectives & Learning Outcomes: The first week of this course is based on the foundation module of Cranfield University’s MSc Airworthiness. The second week will focus on the Hong Kong airworthiness requirements. The aim of the course is to provide a fundamental knowledge of the EASA and CAD requirements for airworthiness in aircraft design, production, operation and maintenance. On completion of this module, delegates will be able to: • Describe the legal basis which underpins airworthiness regulation in aircraft design, production, operation and maintenance; • Interpret the principles of airworthiness as applied to the process of aircraft and engine certification; • Communicate the importance of airworthiness requirements as they relate aircraft design, production, operation and maintenance; • Articulate the process for Continuing Airworthiness management for different types and sizes of operator. For details and registration, please refer to https://hkie.org.hk/ac/announcements/hong-kong-airworthiness-course/",
-   "venueSource": "event_detail",
-   "division": "Aircraft Division",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ab0d3b8a5c8f81c9509596a&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "aef2b181c8663",
-   "name": "COSH、CIC、HKIHRM及OSHC - 香港無煙領先企業大獎2026 [截止報名日期：2026年11月16日] (Chinese only)",
-   "org": "HKGBC",
-   "date": "2026-11-16",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1079",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
-  {
-   "id": "a2f3918835b55",
-   "name": "Technical Visit to the Route 6- Central Kowloon Bypass (Kowloon Bay Section)",
-   "org": "Geotechnical Division",
-   "date": "2026-11-16",
-   "time": "14:00-16:00",
-   "hrs": 2.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Geotechnical",
-    "Civil"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6aed9c7c1f1d426669c1d6bd/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeyS4ofsCb77YbO_o_oBYDq-FwkF1YAcQzh1WK7KjDWnNaAGQ/viewform",
-    "formId": "1FAIpQLSeyS4ofsCb77YbO_o_oBYDq-FwkF1YAcQzh1WK7KjDWnNaAGQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.622779266",
-      "profileField": null,
-      "label": "Title",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.140934641",
-      "profileField": null,
-      "label": "Surname",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.301955072",
-      "profileField": null,
-      "label": "Given name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.316645265",
-      "profileField": null,
-      "label": "Other name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1763600254",
-      "profileField": "phone",
-      "label": "Mobile no.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.691445747",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1110084305",
-      "profileField": "organisation",
-      "label": "Organisation",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.697870861",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.728187877",
-      "profileField": "hkieNumber",
-      "label": "HKIE membership no.",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1583048997",
-      "profileField": "primaryDiscipline",
-      "label": "Division (e.g., Geo. Civil)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.772755793",
-      "profileField": null,
-      "label": "Age Group",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1151640832",
-      "profileField": null,
-      "label": "Confirmation",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "Successful applicants will be advised of the assembly venue",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "Central Kowloon Bypass (Kowloon Bay Section), formerly The Trunk Road T2 and Cha Kwo Ling (CKL) Tunnel, forms the middle section of Route 6, connecting the Central Kowloon Route (CKR) to the west and the Tseung Kwan O–Lam Tin Tunnel (TKO-LTT) to the east. Route 6 is crucial for Hong Kong’s road network, linking West Kowloon to Tseung Kwan O (TKO) New Town with interchanges at Kai Tak and Lam Tin. It supports developments like the West Kowloon Cultural District, Kai Tak Development (KTD), and Kowloon East CBD. Upon completion of Route 6, peak hour travel time between Yau Ma Tei and Tseung Kwan O Town Centre will reduce from 65 minutes to 12 minutes. The project involves a 3.4 km dual two-lane trunk road, 3.1 km of which is in the form of tunnels, plus two ventilation buildings and associated works. Participants will gather at the assembly venue for a session on the project’s works and challenges, followed by a tour of Tunnel Boring Machine Bored Tunnel and Cross Passages to observe advanced design, construction technologies, and project management. With the Central Kowloon Bypass (Kowloon Bay Section) nearing completion, the Civil Engineering and Development Department’s Project Team invite the Hong Kong Institution of Engineers to visit the project site ahead of its scheduled opening on 6 December 2026. The visit will provide an opportunity to learn about the project and its construction. Upon completion of the entire Route 6, peak-hour journey time between Tseung Kwan O Town Centre and Yau Ma Tei is expected to fall from about 65 minutes to approximately 12 minutes. Registration and enquiries Prior registration is required. The number of participants is limited to 30. Applications will be accepted on a first-come first-served basis with priority being given to members of HKIE Civil/Geotechnical. Please register online via the following QR code: https://docs.google.com/forms/d/e/1FAIpQLSeyS4ofsCb77YbO_o_oBYDq-FwkF1YAcQzh1WK7KjDWnNaAGQ/viewform?usp=send_form The dead",
-   "venueSource": "event_detail",
-   "division": "Geotechnical Division",
-   "civil_related": true,
-   "mode": "FACE_TO_FACE"
-  },
   {
    "id": "a119423674472",
    "name": "Online Open Seminar on \"Exploring the Applications of Generative Artificial Intelligence (GenAI) in Occupational Health and Safety\"",
@@ -6866,18 +6678,19 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9964",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
    "venue": "Online Seminar",
    "modeText": "Online Seminar",
    "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9964",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
+   "mode": "ONLINE"
   },
   {
    "id": "a3885400434a0",
@@ -7038,6 +6851,39 @@
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
     "discoveryMethod": "labour_oshsreg_listing_no_per_event_link"
+   }
+  },
+  {
+   "id": "a8771842aa2f1",
+   "name": "Environment and Conservation Fund Green Building Education and Capacity Building Programmes - Micro-credential Topical Course - Circular Building Design",
+   "org": "HKGBC",
+   "date": "2027-01-05",
+   "time": "16:00-18:00",
+   "hrs": 2,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1105",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKGBC 綠建環評",
+   "group": "HKGBC",
+   "auto": true,
+   "venue": "Room 109-110, Jockey Club Environmental Building (Address: 77 Tat Chee Avenue, Kowloon Tong) or Online",
+   "modeText": "Room 109-110, Jockey Club Environmental Building (Address: 77 Tat Chee Avenue, Kowloon Tong) or Online",
+   "venueSource": "event_detail",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "MICROSOFT_FORMS",
+    "destination": "https://forms.cloud.microsoft/r/DZCB4ZSe4N",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
    }
   },
   {
@@ -7735,6 +7581,13 @@
     "status": "OPEN",
     "fields": [
      {
+      "entryId": "entry.945280521",
+      "profileField": null,
+      "label": "All spots are currently full, previously registered participants will receive their confirmation email by 20 December 2026. \nPlease submit this form to join the waiting list, we will notify you if a seat is released.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
       "entryId": "entry.2092238618",
       "profileField": null,
       "label": "First name",
@@ -8365,6 +8218,42 @@
    "venueSource": "event_detail",
    "division": "Building Services Division",
    "mode": "HYBRID"
+  },
+  {
+   "id": "a293a9506d40e",
+   "name": "Veneree Club Monthly Talk cum 15th Anniversary celebration (13 January 2027)",
+   "org": "Veneree Club",
+   "date": "2027-01-13",
+   "time": "10:00-12:00",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b126d2e5fa12af322979901/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Chan Yat Mei Sophie Room, 9/F, The HKIE Headquarters",
+   "modeText": "HYBRID / online(Zoom)",
+   "attendanceMode": "HYBRID / online(Zoom)",
+   "description": "Date: Wednesday, 13 January 2027 Time: 10:0 0 am – 12:00nn Platforms: (a) Face-to-Face ( Chan Yat Mei Sophie Room , 9/F, The HKIE Headquarter s) (Limited number of seats on first-come first-served basis ) (b) Online (The ZOOM webinar link and information will be sent through email upon successful registration.) Talk: “An Engineer Venture in Seven Seas of The World” Speaker: Ir Prof Norman W M KO Ir Prof KO was Chair Professor in the Department of Mechanical Engineering at HKU, until he retired in 2000. He continues to be an Emeritus Professor and Honorary Professor in the Department of Mechanical Engineering. He is Honorary Fellow of both HKU and Open University of HK (now HKMU), and University Fellow of PolyU. Ir Prof KO has multiple talents. Apart from his achievements in engineering, he is more well known as a world-renowned sculptor and underwater photographer. Ir Prof KO’s creative artworks are displayed in many public places, universities, etc. He has held 25 solo exhibitions in sculpture, painting, underwater photography and installation art, and has participated in over 70 joint exhibitions. He is a Fellow Member of the UK Royal Society of Arts, Member of the Chinese Artists Association and a founding member of the Hong Kong Sculptors Association. To honour his achievements and contributions to the society, HKIE named Ir Prof KO as the Gold Medal recipient in 2021. H ighlights: Ir Prof KO’s fascination with the underwater world started in secondary school. He borrowed a classmate’s dive mask and snorkel. The moment he put his head underwater, he was captivated. The vibrate life of fish and coral opened his eyes to a world he had never known. That experience sparked a lifelong passion. In his own words, it began a ‘journey of no return.’ His diving experiences were not without risk. Once, in the Red Sea, at a depth of 30 metres, he ran out of air. Fortunately, he found his diving partner, shared his partners air, and surfaced. He suffered severe headache afte",
+   "venueSource": "event_detail",
+   "division": "Veneree Club",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "HKIE_PORTAL",
+    "destination": "https://event.hkie.org.hk/events/share?id=6b126d2e5fa12af322979901&companyCode=hkie",
+    "status": "LOGIN_REQUIRED",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_portal"
+   }
   },
   {
    "id": "a43133ed11dfe",
