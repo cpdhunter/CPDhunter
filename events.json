@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-18T09:32+08:00",
+ "updated": "2026-12-19T09:19+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 1,
+   "n": 3,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 1,
+   "raw_candidates": 3,
    "rejects": {}
   },
   {
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 8,
+   "n": 9,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
-   "raw_candidates": 590,
+   "raw_candidates": 592,
    "rejects": {
-    "date_range": 582
+    "date_range": 583
    }
   },
   {
@@ -37,12 +37,12 @@
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 9
+    "date_range": 10
    }
   },
   {
@@ -77,22 +77,22 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 8
+    "date_range": 9
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 38,
+   "n": 39,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 39,
+   "raw_candidates": 40,
    "rejects": {
     "social": 1
    }
@@ -133,26 +133,26 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 17,
+   "n": 18,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 13
+    "date_range": 12
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 2,
+   "n": 3,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 35
+    "date_range": 34
    }
   },
   {
@@ -234,269 +234,16 @@
    "source": "TQM Consultants Training",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 6,
+   "n": 5,
    "method": "tqm-list+detail",
    "page_title": "Upcoming | TQM Consultants Co. Limited",
    "raw_candidates": 8,
    "rejects": {
-    "date_range": 2
+    "date_range": 3
    }
   }
  ],
  "events": [
-  {
-   "id": "a119423674472",
-   "name": "Online Open Seminar on \"Exploring the Applications of Generative Artificial Intelligence (GenAI) in Occupational Health and Safety\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-11-17",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9905",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9905",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "a8599f0e5b478",
-   "name": "Curtain Wall Inspection Methodology",
-   "org": "HKIS CPD",
-   "date": "2026-11-17",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6846",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
-   }
-  },
-  {
-   "id": "aa45341f9df2b",
-   "name": "中九龍繞道（九龍灣段）實地參觀",
-   "org": "HKIS CPD",
-   "date": "2026-11-17",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6893",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a7303947888d6",
-   "name": "Your professional review application: start the journey",
-   "org": "ICE",
-   "date": "2026-11-17",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/professional-qualification-training/your-professional-review-application-start-the-journey-17-nov-26",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://events.teams.microsoft.com/event/0a6e5614-0956-454e-9dd0-5e888ad48e8a@114d2b23-fca7-4089-9fd7-23ab03af1a7a?source=copyLinkLegacyShareLinkDialog",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a65157991646a",
-   "name": "Side road zebras in Wales: policy, practice and Westminster trials",
-   "org": "ICE",
-   "date": "2026-11-17",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/side-road-zebras-in-wales-policy-practice-and-westminster-trials",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://www.ciht.org.uk/event/side-road-zebras-in-wales-policy-practice-and-westminster-trials/",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a129f62ad4c98",
-   "name": "Multi-cultural celebration for global delivery teams",
-   "org": "ICE",
-   "date": "2026-11-17",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/fir-multi-cultural-celebration-for-global-delivery-teams",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://www.eventbrite.co.uk/e/multi-cultural-celebration-for-global-delivery-teams-tickets-2003395370483?aff=oddtdtcreator",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "ac4470acffc73",
-   "name": "Online Seminar on “ Office Practitioners: Effective Strategies for Managing Workplace Verbal Abuse” for Sedentary and Professional Services Industry",
-   "org": "OSHC",
-   "date": "2026-11-17",
-   "time": "15:30-16:45",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9921",
-   "region": "HK",
-   "online": true,
-   "free": null,
-   "source": "OSHC 職安局 研討會",
-   "group": "OSHC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9921",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
-    "requiresManualCompletion": true
-   },
-   "venue": "Online Seminar",
-   "mode": "ONLINE",
-   "sources": [
-    "OSHC 職安局 研討會",
-    "公務員事務局 職安健活動 (勞工處/OSHC)"
-   ],
-   "merged_sources": [
-    "OSHC 職安局 研討會",
-    "公務員事務局 職安健活動 (勞工處/OSHC)"
-   ],
-   "merged_fields": [
-    "mode"
-   ]
-  },
-  {
-   "id": "a61aea65202a8",
-   "name": "Technical Seminar: Enhancing River Biodiversity by Nature-based Solutions",
-   "org": "Civil Division",
-   "date": "2026-11-17",
-   "time": "19:00-20:00",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Civil"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6af41b361f1d426669c4579d/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdO6nHPipAk2FO2NU_rlM4cGts1xhaj6tNwfVyOL2rFqidlKw/viewform",
-    "formId": "1FAIpQLSdO6nHPipAk2FO2NU_rlM4cGts1xhaj6tNwfVyOL2rFqidlKw",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "Chun Wo & Hsin Chong Room, 10/F, Island Beverley, No 1 Great George Street,Causeway Bay",
-   "modeText": "Hybrid with Webinar",
-   "attendanceMode": "Hybrid with Webinar",
-   "description": "Technical Seminar: Enhancing River Biodiversity by Nature-based Solutions Date/Time: 17 Nov 2026,07:00 PM - 08:00 PM (06:30 PM Registration) Venue: Chun Wo & Hsin Chong Room, 10/F, Island Beverley, No 1 Great George Street,Causeway Bay / Hybrid with Webinar Speaker: Ms Julia CHAN Wing Yin (Environment & Society Market Leader Asia of Mott MacDonald) Language: English & Cantonese Free of Charge Programme Highlights: Channelization of natural streams leads to: loss of original stream courses and their dynamics; a decline in natural flow regimes; and degradation in ecological habitats and overall species biodiversity. To balance preservation of natural streams with the need for flood prevention, a wide range of environmentally-friendly drainage channel designs have been implemented in Hong Kong in last two decades. To further enhance the water friendliness of the urban river and to promote river biodiversity in line with the Hong Kong Biodiversity Strategic Action Plan, the involvement of Ecologist, Landscape Architect, Botanist in the design process with consideration of nature-based solutions, will provide additional benefit on ecosystem services, climate resilience and improve in ecological connectivity of the river catchment. Julia will share the ecological enhancement features that are benefit to the aquatic fauna and flora adopted in various studies, and the positive social outcome. Speaker: Ms. Julia Chan is an environmental professional and aquatic ecologist, currently the Environment and Society Market Leader for Asia Unit of Mott MacDonald. She has over 27 years’ experience in environmental management, ecological monitoring and impact assessment. She is also specialised in biodiversity conservation and blue-green infrastructures design by nature-based solutions. She was the Project Manager for Eco-hydraulics Study on Green Channels Stage 1 and 2, Enhancement of Shek Sheung River Investigation Study and Enhancing of Existing River Sections Investigation Study f",
-   "venueSource": "event_detail",
-   "division": "Civil Division",
-   "civil_related": true,
-   "mode": "HYBRID"
-  },
   {
    "id": "a1d9ccaa41695",
    "name": "Site Visit to St. Stephen's College Heritage Trail",
@@ -7276,6 +7023,39 @@
    }
   },
   {
+   "id": "a7c1023bc7733",
+   "name": "HKGBC & ACE CityU - Solid Waste Utilisation for Construction Sustainability and Circular Built Environment Forum",
+   "org": "HKGBC",
+   "date": "2027-01-07",
+   "time": "08:30-17:10",
+   "hrs": 8.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1107",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKGBC 綠建環評",
+   "group": "HKGBC",
+   "auto": true,
+   "venue": "Wong Cheung Lo Hui Yuet Hall (5/F LAU Building), City University of Hong Kong (Address: 83 Tat Chee Avenue, Kowloon Tong, Hong Kong)",
+   "modeText": "Wong Cheung Lo Hui Yuet Hall (5/F LAU Building), City University of Hong Kong (Address: 83 Tat Chee Avenue, Kowloon Tong, Hong Kong)",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://www.ace.cityu.edu.hk/Solid_Waste_Utilisation/Registration.html",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "hkgbc_detail_pos_text,in_detail,title_close"
+   }
+  },
+  {
    "id": "af6a85f1b929e",
    "name": "Full Day Study Visit to Qianhai",
    "org": "Building Services Division",
@@ -7434,6 +7214,39 @@
    "venueSource": "event_detail",
    "division": "Building Services Division",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a89d57a5eb4ec",
+   "name": "Seminar on AI and Its Applications to Indoor Positioning and Intelligent Buildings",
+   "org": "Other Organiser(s)",
+   "date": "2027-01-08",
+   "time": "15:00-18:00",
+   "hrs": 3.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b24b69b5fa12af322a62641/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Room LT-2, Yeung Kin Man Academic Building, City University of Hong Kong",
+   "description": "Host: City University of Hong Kong, IEEE Hong Kong Section, Asian Institute of Intelligent Buildings, Building Services Operation and Maintenance Executives Society (BSOMES) and The Hong Kong Association of Property Management Companies Limited Email: tonchan@cityu.edu.hk Event Website: https://www.hy8.com/ai/s2701 For the registration code: HKIE For the password code: HKIE",
+   "venueSource": "event_detail",
+   "division": "Other Organiser(s)",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
   },
   {
    "id": "abd85cb1eb99d",
@@ -7777,7 +7590,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeINuMNjMBLegaliMYRwb_ZfK6uIm5VqlEVSQU9ppL5qSZx_Q/viewform",
     "formId": "1FAIpQLSeINuMNjMBLegaliMYRwb_ZfK6uIm5VqlEVSQU9ppL5qSZx_Q",
-    "status": "OPEN",
+    "status": "CLOSED",
     "fields": [
      {
       "entryId": "entry.1108561684",
@@ -7861,7 +7674,8 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_gform",
-    "deadline": "2026-12-18T23:59:59+08:00"
+    "deadline": "2026-12-18T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "registration_deadline": "2026-12-18T23:59:59+08:00",
    "venue": "BSI Hong Kong office, 23rd Floor, Cambridge House, Taikoo Place, 979 King’s Road, Hong Kong",
@@ -8180,6 +7994,45 @@
    "description": "Programme Highlight The HKIE Fire Division CPD Training Course 2027 consists of six lectures with case studies. It is suitable for all field practitioners ranging from graduate engineers to experienced engineers including veterans who are interested to join the Fire Discipline of the HKIE. It covers a wide range of knowledge from building design, statutory submission to facility management. We are honored to have eminent academics, experienced professionals, senior consultants and government officials who possess substantial practical experience and rich knowledge. The course is specially tailored for a full spectrum of fire engineering-related professionals such as consultants, surveyors, architects, project managers, facility managers and engineers of other disciplines, who interact frequently with fire engineers or have been practicing fire engineering works and would like to better equip themselves by taking a closer look at the doctrines of Fire Engineers or the latest fire engineering knowledge through case studies. L ecture Date Topic Speaker(s) 1 12/1/2027 (Tue) AI in Construction: Use Cases and Applications Related to Fire Services Ir George YY WONG Chief Digitalisation Officer, Industry Development Construction Industry Council The Evolution of Fire Safety with New Energy System (# English) Ms TANG Siew Ching Portfolio Manager Siemens Malaysia 2 19/1/2027 (Tue) Fire Safety Requirements and Fire Engineering Approach of Smoke Extraction System Design Ir Anny IP Associate Director Arup Mr. Joseph FUNG Mechanical Engineer Arup Hot Smoke Test of Smoke Extraction System (# English) Mr. Philip Raymond Healey Director Active Energy Management Limited (AEM) 3 26/1/2027 (Tue) Lithium-Ion Battery Fire and Extinguishment Mr. Victor LI General Manager Dunwell Environmental Management Co. Ltd. Recently Advancement of Flame Retardant Coating Technologies Coupled by Atomistic Model Characterisations Ir Prof. YUEN Anthony Chun Yin Assistant Professor, Presidential Young Sc",
    "venueSource": "event_detail",
    "division": "Fire Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a53f524393c9a",
+   "name": "HKIE YMC X CPDC - Workshop on Generative AI",
+   "org": "Young Members Committee",
+   "date": "2027-01-12",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b253a7c5fa12af322a6622d/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdBGTgIQT8zMBRjPO2oPuXp4nKw_IXfdTOcsPygHbX6TU-3Tw/viewform",
+    "formId": "1FAIpQLSdBGTgIQT8zMBRjPO2oPuXp4nKw_IXfdTOcsPygHbX6TU-3Tw",
+    "status": "CLOSED",
+    "fields": [],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Chan Yat Mei Sophie Room, 9/F, HKIE Headquarters, Causeway Bay",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "HKIE YMC X CPDC - Workshop on Generative AI Date, Time & Venue 12 January 2027 (Tue); 7:00pm-8:30pm; HKIE Headquarters Programme Highlights Artificial Intelligence is rapidly transitioning from a speculative tech trend into a foundational engineering capability. To maintain a competitive edge and drive project innovation, young engineers must evolve from passive tech consumers into strategic AI collaborators. HKIE YMC therefore organises a Generative AI workshop, which aims to achieve the following learning outcomes: ● Introduction to AI in Engineering: Transitioning from abstract AI concepts to practical, real-world workplace applications. ● Foundations of Technical Productivity: Utilizing AI tools for fast document/drawing parsing, literature research, and contract/specification summarization. ● Daily Workflow Integration: Seamlessly embedding AI into daily tasks (e.g., meeting intelligence, email management, and rapid data analysis), and streamlining administrative tasks ● Responsible AI & Risk Management: Understanding data privacy, confidentiality, and verification strategies to mitigate AI \"hallucinations\" in engineering applications. Speaker(s): Professional Coach Language: The workshop will be conducted in Cantonese and held in person. Registration & Enquiries This seminar is free of charge and the number of participants is limited to 35. The applications will be accepted on a first-come first-served basis while young member will be prioritized. For registration, please fill in the registration form at LINK . Successful applicants will be noticed individually. For enquiries, please contact Ir CHUNG, Sze Ho by e-mail: hkiegpgymc@gmail.com .",
+   "venueSource": "event_detail",
+   "division": "Young Members Committee",
    "mode": "FACE_TO_FACE"
   },
   {
@@ -8906,6 +8759,39 @@
    "mode": "HYBRID"
   },
   {
+   "id": "aa85648d0d0ef",
+   "name": "Online Seminar on Pedestrian–Vehicle Safety for the Logistics and Freight Transport Industry: Identifying Moving Vehicle Risks and Safety Measures",
+   "org": "OSHC",
+   "date": "2027-01-21",
+   "time": "18:45-20:00",
+   "hrs": 1.25,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9971",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE",
+   "registration": {
+    "mechanism": "OSHC_PORTAL",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9971",
+    "status": "OPEN",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
    "id": "a13ec9a2325c1",
    "name": "Hong Kong’s First Five-Year Plan and Global Lessons for the Northern Metropolis",
    "org": "HKIS",
@@ -9021,6 +8907,39 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "ac56d5d7051ef",
+   "name": "前瞻2037：科技如何影響未來 —— 具身智能篇 暨 慶祝香港回歸三十周年峰會",
+   "org": "Other Organiser(s)",
+   "date": "2027-01-25",
+   "time": "09:00-17:00",
+   "hrs": 8.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b249dcd5fa12af322a616bc/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Grand Hall, 1/F, Building 12W, Hong Kong Science Park, New Territories",
+   "description": "Host: 大灣區國際信息科技協會及香港科技園公司 Tel:3583 5619 Email: orgcomm@gbaita.org Event Website: https://gbaita.org/index.php/en/upcoming-events/ For registration: https://gbaitaforesight2037.ievent.hk/sgroup/3103/public",
+   "venueSource": "event_detail",
+   "division": "Other Organiser(s)",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
+  },
+  {
    "id": "ab353bddbaa3f",
    "name": "Proposed AI Governance for Surveyors - Proposed Practice and Procedures",
    "org": "HKIS",
@@ -9133,6 +9052,79 @@
    "mode": "HYBRID"
   },
   {
+   "id": "a8da99d46550b",
+   "name": "Online Seminar on RMAA and External Wall Works Safety",
+   "org": "OSHC",
+   "date": "2027-01-27",
+   "time": "14:30-17:00",
+   "hrs": 2.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=9421",
+   "region": "HK",
+   "online": true,
+   "free": null,
+   "source": "OSHC Seminars & Conferences",
+   "group": "OSHC",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=9421",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
+   "venue": "Online Seminar",
+   "modeText": "Online Seminar",
+   "venueSource": "event_detail",
+   "mode": "ONLINE"
+  },
+  {
+   "id": "a0434f6021849",
+   "name": "From Streets to Skies – How AI is Changing City Operations in Shenzhen",
+   "org": "HKIS",
+   "date": "2027-01-29",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6918",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027015",
+   "registration_closing_date": "2027-01-27",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-27T23:59:59+08:00"
+   },
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "LSD",
+   "mode": "HYBRID"
+  },
+  {
    "id": "a1f6c5e20e35e",
    "name": "Visit to Christ The King Chapel (基督君王小堂)",
    "org": "HKIS",
@@ -9170,6 +9162,45 @@
    "venueSource": "event_detail",
    "division": "BSD",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a17511b8efbd6",
+   "name": "Drainage Design in High Rise Buildings",
+   "org": "HKIS",
+   "date": "2027-02-01",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6907",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027008",
+   "registration_closing_date": "2027-01-28",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-28T23:59:59+08:00"
+   },
+   "venue": "By Online Media – Zoom",
+   "modeText": "By Online Media – Zoom",
+   "attendanceMode": "By Online Media – Zoom",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "ONLINE"
   },
   {
    "id": "a94fc85f1105c",
@@ -10095,6 +10126,41 @@
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a069273b1bb50",
+   "name": "2027 HKIE Geotechnical Division Delegation Visit to London, UK",
+   "org": "Geotechnical Division",
+   "date": "2027-03-21",
+   "time": "00:00-23:59",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "Geotechnical",
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b24b6ae5fa12af322a62655/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "London, UK",
+   "description": "Date: Sunday 21 st to Thursday 25 th March 2027 Itinerary Highlights: The HKIE Geotechnical Division is pleased to announce a professional delegation visit to London, UK from 21 st to 25 th March 2027. This exciting visit provides an excellent platform for Hong Kong's geotechnical engineering professionals to explore London's rich cultural heritage, iconic architecture and world-class infrastructure developments, while gaining valuable insights into innovative geotechnical engineering practices in one of the world's most historic and dynamic metropolitan cities. Through a series of technical visits, professional exchanges and networking activities, participants will explore the engineering challenges and innovative solutions associated with major infrastructure developments along the River Thames, complex underground construction and the application of advanced digital technologies in geotechnical engineering. The delegation will also participate in professional knowledge exchanges with the British Geotechnical Association and leading London-based engineering consultants and designers. A key highlight of the programme will be participation in the prestigious 65 th Rankine Lecture to be held on 24 th March 2027 in the Imperial College, London, delivered by Prof. Charles Ng of the Hong Kong University of Science and Technology, providing an exceptional opportunity to engage with internationally renowned experts and gain insights into the latest research and advancements in geotechnical engineering. Join us for an inspiring journey of technical discovery, professional collaboration and cultural enrichment, bringing new knowledge, international connections and innovative perspectives back to Hong Kong's geotechnical engineering community. Costs: HK$ 18,500 (non-refundable; and notify the method of payment separately) Registration & Enquiries: The deadline for registration is 30 th December 2026. Only successful applicants will be notified separately via email for paymen",
+   "venueSource": "event_detail",
+   "division": "Geotechnical Division",
+   "civil_related": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
   },
   {
    "id": "a9948ad56c092",
