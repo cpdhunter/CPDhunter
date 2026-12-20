@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:19+08:00",
+ "updated": "2026-12-20T08:55+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 39,
+   "n": 34,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 40,
+   "raw_candidates": 35,
    "rejects": {
     "social": 1
    }
@@ -212,133 +212,35 @@
   },
   {
    "source": "IET Online Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 1,
+   "status": "EMPTY_UNVERIFIED",
+   "ok": false,
+   "n": 0,
    "method": "generic",
    "page_title": "IET events and courses search",
-   "raw_candidates": 1,
+   "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 2,
-   "method": "generic",
-   "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 2,
-   "rejects": {}
+   "status": "FAIL",
+   "ok": false,
+   "n": 0,
+   "err": "讀取網頁失敗：逾時"
   },
   {
    "source": "TQM Consultants Training",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 5,
+   "n": 6,
    "method": "tqm-list+detail",
    "page_title": "Upcoming | TQM Consultants Co. Limited",
-   "raw_candidates": 8,
+   "raw_candidates": 7,
    "rejects": {
-    "date_range": 3
+    "date_range": 1
    }
   }
  ],
  "events": [
-  {
-   "id": "a1d9ccaa41695",
-   "name": "Site Visit to St. Stephen's College Heritage Trail",
-   "org": "HKIS CPD",
-   "date": "2026-11-18",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6887",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "aec05b5701573",
-   "name": "Boost your fitness the easy way",
-   "org": "ICE",
-   "date": "2026-11-18",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/ben-fund-boost-your-fitness-the-easy-way",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://www.eventbrite.co.uk/e/boost-your-fitness-the-easy-way-tickets-1988557487977?aff=oddtdtcreator",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "ad8fa708c4fa0",
-   "name": "Joint Technical Seminar on Case Study Sharing: Active Chilled Beam and AI-Based Waterside & Airside Energy Optimization",
-   "org": "Building Services Division",
-   "date": "2026-11-18",
-   "time": "18:45-20:00",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Building Services"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae43982235f6d2201377cdb/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScDRL4QH_6sV4h68QduhefW_-ZMWOQSdbjeSfP0p9SrAWr97A/viewform",
-    "formId": "1FAIpQLScDRL4QH_6sV4h68QduhefW_-ZMWOQSdbjeSfP0p9SrAWr97A",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "HKIE Headquarters, Chun Wo & Hsin Chong Room, 10/F Island Beverley, Causeway Bay, Hong Kong",
-   "modeText": "HYBRID / Zoom",
-   "attendanceMode": "HYBRID / Zoom",
-   "description": "Joint Technical Seminar on Case Study Sharing: Active Chilled Beam and AI-Based Waterside & Airside Energy Optimization Date: 18 November 2026 (Wednesday) Time: 06:45 pm – 08:00 pm (Registration start at 6:30 pm) Venue: (Online) Zoom; (Physical) HKIE Headquarters, Chun Wo & Hsin Chong Room, 10/F Island Beverley, Causeway Bay, Hong Kong Fee: Free of Charge Limited of Participants: 30 (Physical); 500 (Online) Seminar Overview This seminar explores the implementation of Active Chilled Beam technology at ATAL Tower and the application of AI-driven energy optimization in commercial buildings. Through practical case studies, participants will gain insights into Active Chilled Beam design, smart building integration, BMS and IoT applications, and AI-based airside and waterside optimization, together with practical strategies for improving energy efficiency, building performance and sustainability. Seminar Agenda & Speaker Profiles: 1. Smart Building Energy Optimization Framework at ATAL Tower Speaker: Ir Billy Cheung An overview of ATAL Tower’s smart building and energy optimization framework, covering BMS, IoT, analytics and energy management integration to enhance operational efficiency and building performance. Ir Billy Cheung, Sales & Service Director of Intelligent & Green Building Solutions at ATAL Engineering Group, has over 20 years of experience in smart buildings, digital engineering, building automation and energy management. He holds MHKIE (CAI & ENS), BEAM Pro (NB), EA-ZCRB, REA, CEM®, LEED AP (BD+C), SmartScore AP and WiredScore AP. 2. Active Chilled Beam System: Design and Implementation at ATAL Tower Speaker: Edmond Yeung A practical case study of the Active Chilled Beam system at ATAL Tower, covering operating principles, benefits, design considerations, implementation challenges and lessons learned. Edmond Yeung, Senior Sales Manager at ATAL Engineering Group, has over 20 years of building services engineering experience, specializing in HVAC, energy mana",
-   "venueSource": "event_detail",
-   "division": "Building Services Division",
-   "mode": "HYBRID"
-  },
   {
    "id": "a3d3ddcd83f77",
    "name": "Talk on \"Occupational Health of Office Workers Series (II) Prevention of Musculoskeletal Disorders for Office Workers\"",
@@ -1717,12 +1619,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "http_404"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
@@ -9647,12 +9549,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
@@ -10220,12 +10122,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
@@ -10658,6 +10560,98 @@
     "deadline": "2026-11-16T23:59:59+08:00",
     "status_reason": "deadline_passed"
    }
+  },
+  {
+   "id": "ad38426c8cd94",
+   "name": "CPD0611/2027 Sustainable Development Planning and ESG for Engineers",
+   "org": "TQM Consultants",
+   "date": "2027-06-18",
+   "time": "13:30-17:00",
+   "hrs": 3.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/cpd0611-2027-sustainable-development-planning-and-esg-workshop/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   }
  ]
 }
