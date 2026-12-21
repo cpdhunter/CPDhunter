@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:55+08:00",
+ "updated": "2026-12-21T09:13+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 34,
+   "n": 35,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 35,
+   "raw_candidates": 36,
    "rejects": {
     "social": 1
    }
@@ -222,10 +222,13 @@
   },
   {
    "source": "CIC (UK) Events",
-   "status": "FAIL",
+   "status": "EMPTY_UNVERIFIED",
    "ok": false,
    "n": 0,
-   "err": "讀取網頁失敗：逾時"
+   "method": "generic",
+   "page_title": "One moment, please...",
+   "raw_candidates": 0,
+   "rejects": {}
   },
   {
    "source": "TQM Consultants Training",
@@ -241,66 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a3d3ddcd83f77",
-   "name": "Talk on \"Occupational Health of Office Workers Series (II) Prevention of Musculoskeletal Disorders for Office Workers\"",
-   "org": "Labour Department",
-   "date": "2026-11-19",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
-    "destination": "https://www.labour.gov.hk/common/osh/pdf/OHPT/Public_Talk_Flyer_EN.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "PDF_FLYER",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_pdf_flyer"
-   }
-  },
-  {
-   "id": "a7e807cda73df",
-   "name": "辦公室僱員職業健康系列(II) 辦公室僱員 - 預防肌骨骼疾病",
-   "org": "Labour Dept",
-   "date": "2026-11-19",
-   "time": "15:30-17:00",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www1.oshsreg.gov.hk/ocrs/talk/view.xhtml?selectedTalkHdr=234",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "勞工處 職業健康公開講座",
-   "group": "Labour Dept",
-   "auto": true,
-   "venue": "香港中央圖書館演講廳 香港銅鑼灣高士威道66號 (維多利亞公園對面/ 港鐵天后站B出口)",
-   "description": "本講座目的是講解辦公室僱員因長時間進行重複性的工作或保持不正確的坐姿，容易引致腰背及上肢筋肌勞損。內容包括介紹肌骨骼疾病的成因及預防措施，並示範和練習工作間運動。",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "labour_oshsreg_listing_no_per_event_link"
-   }
-  },
   {
    "id": "ad197e4684c76",
    "name": "Online Seminar on \"Mobile Elevating Work Platforms Safety and Working at Height Safety: Accident Cases Analysis, Testing Technique, Safety Practices, and Innovative Technology Applications\"",
@@ -1619,12 +1562,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -9549,12 +9492,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -10122,12 +10065,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -10652,6 +10595,41 @@
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "ac9f220015f6e",
+   "name": "Structural Engineering Competition for the Youth 2027",
+   "org": "Structural Division",
+   "date": "2027-06-19",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Structural",
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6a9fd161a5c8f81c95ff08d6/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Li Dak Sum Yip Yio Chin Academic Building, City University of Hong Kong",
+   "description": "Structural Engineering Competition for the Youth 2027 Event Information: Date: 2027-06-19 (Briefing) and 2027-07-03 (Competition) Time: 09:30 to 11:30 (Briefing) and 09:00 - 17:00 (Competition) Venue: Li Dak Sum Yip Yio Chin Academic Building, City University of Hong Kong Organizers: Structural Division Co-organized by: Structural Division, The Hong Kong Institution of Engineers Department of Architecture and Civil Engineering, City University of Hong Kong Supported by (tentative): Education Bureau, The Government of the Hong Kong Special Administrative Region of the People’s Republic of China Department of Civil Engineering, The University of Hong Kong Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University Department of Civil and Environmental Engineering, The Hong Kong University of Science and Technology Department of Construction, Environment and Engineering, Technological and Higher Education Institute of Hong Kong Target participants: Secondary school Form 4 to Form 5 students (or equivalent levels). Each team consists of four students. Each secondary school may form only one team for the competition. Objective of Activity: The main purpose of this competition is to raise secondary school students’ understanding and interest in structural engineering through the design and construction of a paper tower subjected to gravity loads. Hopefully, this competition can provide students with valuable experience which can facilitate the career planning of students and enrich their knowledge of engineering industry or the career paths of engineers. Registration: Online registration form will be available on April 2027 and the deadline of registration will be on June 2027. Contact: For enquiries, please contact Ir Prof Paul Lam of the Structural Division of The Hong Kong Institution of Engineers. (Email: paullam@cityu.edu.hk).",
+   "venueSource": "event_detail",
+   "division": "Structural Division",
+   "civil_related": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
   }
  ]
 }
