@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:13+08:00",
+ "updated": "2026-12-22T11:22+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -15,12 +15,12 @@
    "source": "OSHC Seminars & Conferences",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 9,
+   "n": 8,
    "method": "oshc-table+detail",
    "page_title": "Seminars & Conferences",
    "raw_candidates": 592,
    "rejects": {
-    "date_range": 583
+    "date_range": 584
    }
   },
   {
@@ -35,14 +35,14 @@
   },
   {
    "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 2,
+   "status": "VERIFIED_EMPTY",
+   "ok": false,
+   "n": 0,
    "method": "csb-table+oshc-detail+pdf",
    "page_title": "Civil Service Bureau -  COMING EVENTS",
    "raw_candidates": 12,
    "rejects": {
-    "date_range": 10
+    "date_range": 12
    }
   },
   {
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 35,
+   "n": 36,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 36,
+   "raw_candidates": 37,
    "rejects": {
     "social": 1
    }
@@ -133,12 +133,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 18,
+   "n": 20,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 12
+    "date_range": 10
    }
   },
   {
@@ -216,18 +216,18 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "IET events and courses search",
+   "page_title": "",
    "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 2,
    "method": "generic",
-   "page_title": "One moment, please...",
-   "raw_candidates": 0,
+   "page_title": "Events | Construction Industry Council",
+   "raw_candidates": 2,
    "rejects": {}
   },
   {
@@ -244,317 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ad197e4684c76",
-   "name": "Online Seminar on \"Mobile Elevating Work Platforms Safety and Working at Height Safety: Accident Cases Analysis, Testing Technique, Safety Practices, and Innovative Technology Applications\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-11-20",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9919",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9919",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "a83dfa7413660",
-   "name": "Seminar on \"Indoor Air Quality and Occupational Health\"",
-   "org": "Civil Service Bureau",
-   "date": "2026-11-20",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.csb.gov.hk/english/oshcs/events/files/20112026R.pdf",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
-    "destination": "https://www.csb.gov.hk/english/oshcs/events/files/20112026R.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "PDF_FLYER",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_pdf_flyer"
-   }
-  },
-  {
-   "id": "ae4705712716f",
-   "name": "ITCTS Recruitment Day",
-   "org": "CIC",
-   "date": "2026-11-20",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.cic.hk/en/events/detail.page-20261120",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "CIC 建造業議會 Events",
-   "group": "CIC",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_captcha_blocked"
-   }
-  },
-  {
-   "id": "a07aa00679669",
-   "name": "Webinar on “Construction Workers Registration Ordinance” (CWRO)",
-   "org": "CIC",
-   "date": "2026-11-20",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.cic.hk/eform/cwrbriefingsession/regform.aspx?lang=en-US",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "CIC 建造業議會 Events",
-   "group": "CIC",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_captcha_blocked"
-   }
-  },
-  {
-   "id": "ad82ca8cdd568",
-   "name": "Six Sigma Green Belt Training – Day 3 (of 4)",
-   "org": "TQM Consultants",
-   "date": "2026-11-20",
-   "time": "09:30-17:00",
-   "hrs": 7.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://tqm.com.hk/course/6sigma-greenbelt-3/",
-   "region": "HK",
-   "online": null,
-   "free": false,
-   "source": "TQM Consultants Training",
-   "group": "TQM",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
-    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.545664848",
-      "profileField": "organisation",
-      "label": "Company Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1007484970",
-      "profileField": null,
-      "label": "Participant Name(s) (Printed on Certificate)",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1736159923",
-      "profileField": null,
-      "label": "Salutation",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.640835039",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.150201030",
-      "profileField": "phone",
-      "label": "Contact Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.231818007",
-      "profileField": "hkieNumber",
-      "label": "Please provide your HKIE membership no. for CPD record",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1338818222",
-      "profileField": null,
-      "label": "Please choose the course you would like to register.",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.492224450",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
-   },
-   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "a4d23f5651b2a",
-   "name": "Seminar/Webinar on Firestop Systems for M&E Services",
-   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "date": "2026-11-20",
-   "time": "18:30-20:00",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Mechanical",
-    "Marine & Naval Architecture",
-    "Chemical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae14fb0235f6d2201364ef3/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Chan Yat Mei Sophie Room, 9/F Island Beverley",
-   "modeText": "HYBRID",
-   "attendanceMode": "HYBRID",
-   "description": "Introduction Firestop systems are passive fire protection measures used to maintain the fire resistance rating of walls, floors, and other fire compartment barriers when penetrated by Mechanical & Electrical (M&E) services such as cables, cable trays, conduits, pipes, ducts, and busbars. During a fire, openings created for building services can allow the spread of flame, smoke, and hot gases between fire compartments. Firestop systems are specifically designed and tested to seal these penetrations and restore the fire performance of the compartment wall or floor. Agenda -> Fire Safety Concept & Design Standard -> Firestop Test -> Proper Installation & Quality check Speaker: Ms. Wong Lai Yan Lillian, Technical Engineering Manager of Engineering Department from Hilti Hong Kong Limited Lillian is the Technical Engineering Manager of Hilti Hong Kong Limited, brings over 14 years of experience in the construction sector. She holds a BEng (Hons) in Product Analysis and Engineering Design from The Hong Kong Polytechnic University and has spent the last 9 years driving complex project engineering, code compliance, and technical approvals at Hilti (HK) Limited.",
-   "venueSource": "event_detail",
-   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ae14fb0235f6d2201364ef3&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "a51c8d2e44cba",
-   "name": "Webinar on The Emerging Space Economy: Opportunities and Challenges",
-   "org": "Aircraft Division",
-   "date": "2026-11-20",
-   "time": "18:30-20:30",
-   "hrs": 2.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Aircraft"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad70fb75f713be015110308/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Online zoom",
-   "modeText": "ONLINE",
-   "attendanceMode": "ONLINE",
-   "description": "Webinar on The Emerging Space Economy: Opportunities and Challenges Date, Time & Venue: · Friday, 20 th November 2026 ; 18:30 hrs to 20:30 hrs; · Webinar Webinar Highlights: The rapid expansion of the commercial aerospace economy presents transformative prospects for Hong Kong, China’s growing innovation and technology ecosystem. In this seminar, Professor Chih-Yung Wen explores how cutting-edge aerospace advancements - spanning cost-effective reusable rockets , high-density LEO satellite constellations, and next-generation space data centers - intersect with the global new-space race, contextualising their relevance for Hong Kong and the Greater Bay Area (GBA). Highlighting local research strengths, talent cultivation, and technology transfer, the presentation examines how Hong Kong can leverage its world-class academic institutions and advanced engineering capabilities to capture high-value space ventures. Professor Wen will also address key technological and operational challenges, charting a strategic roadmap for the region’s aerospace future. Speaker background: Professor Chih-Yung Wen joined The Hong Kong Polytechnic University in 2012 and has since held key academic leadership roles, including Associate Head of the Department of Mechanical Engineering and Head of the Department of Aeronautical and Aviation Engineering. Currently, he is the Chair Professor of Aeronautical Engineering at The Hong Kong Polytechnic University, where he also serves as the Director of both the Research Institute for Large Aircraft and the Research Centre for Unmanned Autonomous Systems . A world-class authority in hypersonics, high-speed aerodynamics, and fluid dynamics, Professor Wen has established a highly distinguished career marked by massive research funding success and consecutive placement among the World’s Top 2% of most-cited scientists globally. With a prolific academic footprint, Professor Wen has authored over 400 scientific publications—including more than 300 SCI jou",
-   "venueSource": "event_detail",
-   "division": "Aircraft Division",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ad70fb75f713be015110308&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "a89bbe0bfcd00",
-   "name": "Technical Seminar - From Emergency Response to Safety Resilience: Managing Climate-Related OH&S Risks through ISO/PAS 45007:2026",
-   "org": "Electrical Division",
-   "date": "2026-11-20",
-   "time": "19:00-20:30",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "H&S",
-   "disc": [
-    "Electrical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6af3c44d1f1d426669c43343/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "W502g, The Hong Kong Polytechnic University",
-   "description": "[Event] Dear members Technical Seminar - From Emergency Response to Safety Resilience: Managing Climate-Related OH&S Risks through ISO/PAS 45007:2026 Jointly organised by IOSH Hong Kong Community, HKIE EL Division and Industrial Centre of The Hong Kong Polytechnic University 20 November 2026 Please note that the Technical Seminar - From Emergency Response to Safety Resilience: Managing Climate-Related OH&S Risks through ISO/PAS 45007:2026 will be held on 20 November 2026 from 7:00pm to 8:30pm at W502g, The Hong Kong Polytechnic University . The event is free of charge. Registration is required. The number of participants is limited to 30. Applications will be accepted on a first-come first-served basis. Priority will be given to members of EL Division. For details, please click here . For registration, please register online at https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUNUMxSEdITVU3T05CQVY0UloyNFZFVDdLMi4u . The deadline for registration is 18 November 2026 . Successful applicants will be notified separately. For enquiries, please contact EL Division via Email: techprogramme.hkie.ele.div@gmail.com . Electrical Division Committee 2023 © HKIE",
-   "venueSource": "event_detail",
-   "division": "Electrical Division",
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUNUMxSEdITVU3T05CQVY0UloyNFZFVDdLMi4u",
-    "status": "CLOSED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_msform",
-    "deadline": "2026-11-18T23:59:59+08:00",
-    "status_reason": "deadline_passed"
-   }
-  },
   {
    "id": "a1621fbbd960d",
    "name": "Event 123 - Testing",
@@ -1567,7 +1256,7 @@
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "http_404"
    }
   },
   {
@@ -8752,6 +8441,39 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "afb8effdabbc5",
+   "name": "The HKIEGS Masters 2027",
+   "org": "Golf Society",
+   "date": "2027-01-23",
+   "time": "11:30-21:00",
+   "hrs": 9.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b289cdd77f401c3b4f7ab59/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Heshan Golf Club, Jiangmen, China (鶴山高爾夫俱樂部)",
+   "description": "For Event Details and Registration details, please refer to the HKIE Golf Society webpage: http://hkie.org.hk/membership/interest-group/golf-society/",
+   "venueSource": "event_detail",
+   "division": "Golf Society",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
+  },
+  {
    "id": "ac56d5d7051ef",
    "name": "前瞻2037：科技如何影響未來 —— 具身智能篇 暨 慶祝香港回歸三十周年峰會",
    "org": "Other Organiser(s)",
@@ -8931,6 +8653,45 @@
    "mode": "ONLINE"
   },
   {
+   "id": "a9a6dd015d0ad",
+   "name": "Enhancing Vitality in Commercial Premises through Design, Property Management and Facilities Management: Ming Tang (Bright-Hall) in Traditional Chinese Spatial Philosophy",
+   "org": "HKIS",
+   "date": "2027-01-29",
+   "time": "",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6920",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027017",
+   "registration_closing_date": "2027-01-27",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-27T23:59:59+08:00"
+   },
+   "venue": "By online media - ZOOM",
+   "modeText": "By online media - ZOOM",
+   "attendanceMode": "By online media - ZOOM",
+   "venueSource": "event_detail",
+   "division": "HKIS",
+   "mode": "ONLINE"
+  },
+  {
    "id": "a0434f6021849",
    "name": "From Streets to Skies – How AI is Changing City Operations in Shenzhen",
    "org": "HKIS",
@@ -9075,6 +8836,45 @@
     "confidence": "LOW",
     "discoveryMethod": "page_no_candidate"
    }
+  },
+  {
+   "id": "a54e18a798592",
+   "name": "From Fire Lab to Field: Smart Fire Detection for Hong Kong's Existing Buildings",
+   "org": "HKIS",
+   "date": "2027-02-16",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6919",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027016",
+   "registration_closing_date": "2027-02-12",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-02-12T23:59:59+08:00"
+   },
+   "venue": "By Online Media – Zoom",
+   "modeText": "By Online Media – Zoom",
+   "attendanceMode": "By Online Media – Zoom",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "ONLINE"
   },
   {
    "id": "a09856b1c53c7",
