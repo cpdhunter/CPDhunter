@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:22+08:00",
+ "updated": "2026-12-23T10:13+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -77,12 +77,12 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 1,
+   "n": 3,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 9
+    "date_range": 7
    }
   },
   {
@@ -150,9 +150,9 @@
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
-    "hkgbc_pseudo": 2,
+    "hkgbc_pseudo": 3,
     "paid": 1,
-    "date_range": 34
+    "date_range": 33
    }
   },
   {
@@ -216,7 +216,7 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "",
+   "page_title": "IET events and courses search",
    "raw_candidates": 0,
    "rejects": {}
   },
@@ -244,472 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a1621fbbd960d",
-   "name": "Event 123 - Testing",
-   "org": "The Hong Kong Institution of Engineers",
-   "date": "2026-11-21",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae314c9235f6d2201370e92/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "HKIE HQ",
-   "description": "Content -1234 content -1324 ads alksdhjfk a akh asdkjfhjdshf asdkjfhjkdshfj",
-   "venueSource": "event_detail",
-   "division": "The Hong Kong Institution of Engineers",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ae314c9235f6d2201370e92&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_empty"
-   }
-  },
-  {
-   "id": "a153070c1c33f",
-   "name": "IAMC & HKU - International Conference on Modular Construction 2026",
-   "org": "HKGBC",
-   "date": "2026-11-21",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1082",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
-  {
-   "id": "aa25a10d0ff01",
-   "name": "Seminar on Liquid Oxygen Energy Storage Rock Blasting Technology (液態氧儲能岩石破碎技術)",
-   "org": "Associate Members Committee",
-   "date": "2026-11-21",
-   "time": "09:00-12:00",
-   "hrs": 3.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6afaedea1f1d426669c6ec25/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScPrW3i2BbAwrVNwADDKYGDiIHpbp8ViGAW8Ef5B0bbrB6OAQ/viewform",
-    "formId": "1FAIpQLScPrW3i2BbAwrVNwADDKYGDiIHpbp8ViGAW8Ef5B0bbrB6OAQ",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.1968107654",
-      "profileField": null,
-      "label": "Surname (Family name) (姓) in English e.g. CHAN, YEUNG",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.14004546",
-      "profileField": null,
-      "label": "Given Name (名) in English e.g. Tai Man, Shiu Lung",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2039845248",
-      "profileField": null,
-      "label": "Physical attendance",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1979041707",
-      "profileField": null,
-      "label": "Please select",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1608460433",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership No.  (2個英文字母及7個數字)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2145430396",
-      "profileField": "primaryDiscipline",
-      "label": "Discipline (for corporate member) or Division (for graduate member, affiliate and student member)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1240273288",
-      "profileField": null,
-      "label": "是否有興趣參加HKlE成為仲會員 (Associate member)",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1124900561",
-      "profileField": null,
-      "label": "Registration Fee:",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1180322018",
-      "profileField": "organisation",
-      "label": "Company FULL name (公司/ 機構 全名)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1966113115",
-      "profileField": "position",
-      "label": "Post (職位)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1831991240",
-      "profileField": "phone",
-      "label": "Mobile phone no. (手機號碼) 注意：香港地區不須要輸入852字頭",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1358087880",
-      "profileField": "email",
-      "label": "Email address (電子郵件地址)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.925732189",
-      "profileField": null,
-      "label": "I agree to provide the personal data to the HKIE and the AMC/EVD for internal use and promotion such as Institution/ Committee’s seminars, courses, visits and other related activities.",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "James Chiu & Dragages Room, HKIE, 9/F, Island Beverley, No. 1 Great George Street, Causeway Bay, HK",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "Programme Highlights: Blasting technology primarily uses explosives in industries such as mining, highway, railway, and tunnel construction. However, the vibrations, flying rocks, and shock waves generated during blasting can pose safety hazards, easily damage the surrounding buildings and structures, and even cause casualties. In recent years, rock-breaking technology based on liquid oxygen energy storage has been developed as an alternative to traditional blasting methods. This seminar will introduce the principle of liquid oxygen energy storage type blasting method and the latest advancement in this non-explosive rock-breaking technology. The speaker will share some case studies with the audience. Guest Speaker: Dr Zhen Lei 雷振博士 Guizhou Institute of Technology貴州理工學院 Guangdong Zhongren Blasting Engineering Co. Ltd. 廣東中人爆破工程有限公司 Language: PowerPoint in English/Chinese and presentation in Potunghua, supplemented by Cantonese Registration & Enquiries: The number of the participants is 20 physical attendance. Free of charge for HKIE members and $50 registration fee for non-HKIE members. Priority will be given to associate members. Application will be accepted on a first-come, first-served basis, and will be closed on 16 November 2026. Attendance certificate will be delivered to the participants fulfilled attendance requirements not less than ¾ of the total duration. For registration, please complete the online enrollment form HERE . Successful applicants will be notified before the event. For enquiries, please email to amccpd@gmail.com . For further information, please visit AMC website http://amc.hkie.org.hk/ .",
-   "venueSource": "event_detail",
-   "division": "Associate Members Committee",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "aea695487f353",
-   "name": "Technical Seminar on Trusted Resilience Powering Global Maritime Trade",
-   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "date": "2026-11-21",
-   "time": "09:00-12:15",
-   "hrs": 3.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Mechanical",
-    "Marine & Naval Architecture",
-    "Chemical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6aeb537f1f1d426669c0c39b/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdskYsmS7C9-9MSFT1Lu2Skxpwv8cu8_9pYFTbKLxXLHW5whw/viewform",
-    "formId": "1FAIpQLSdskYsmS7C9-9MSFT1Lu2Skxpwv8cu8_9pYFTbKLxXLHW5whw",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.604143385",
-      "profileField": null,
-      "label": "Name (e.g. Chan Tai Man, John)\nYour name will be printed on the attendance certificate.",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1884098456",
-      "profileField": "phone",
-      "label": "Contact Number (e.g. 98765432)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1646824263",
-      "profileField": "email",
-      "label": "Email Address",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2138586744",
-      "profileField": null,
-      "label": "Are you member of HKIE MMNC / HKJB / HKIMT?",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1750595719",
-      "profileField": "hkieNumber",
-      "label": "Membership No. (e.g. GW0000000)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1854785789",
-      "profileField": "organisation",
-      "label": "Company / Organization",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.714303716",
-      "profileField": "position",
-      "label": "Company / Organization Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2129786509",
-      "profileField": null,
-      "label": "Declaration\nI sign below to confirm my consent to follow any and all safety instruction given by the organizer(s) and / or the owner of the premises / sites. I understand that neither the institute not the parties concerned would accept any liability in connection with the above events.",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "Chan Yat Mei Sophie Room, 9/F Island Beverley, 1 Great George Street, Causeway Bay",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "PROGRAMME HIGHLIGHTS: Being part of the Hong Kong Maritime Week 2026 activities, the seminar with three topics on Trusted Resilience Powering Global Maritime Trade have been co-organised by the HKIMT, the HKJB of RINA & IMarEST and HKIE-MMNC Division. SESSION 1 “Pinglu Canal – the Mega-canal Project in China” by Prof. Zhanbin Meng Pinglu Canal is a project of the century in Guangxi Province, China, this direct river-to-sea new corridor officially opened to navigation in September 2026. This vital link for Southwest China to the Beibu Gulf dramatically optimizes the Inland-Sea trade, reduces the overall freight by slashing maritime transit distances, and changing the industry’s traditional ‘Eastern Detour’ through Guangdong Province to the sea. This will accelerate the logistics and economic integration between the inland Chinese markets and the ASEAN. This session will focus on the project's overview, summarizing the canal's operation for over two months. Prof. Meng will introduce the engineering feat in addressing the 65-metre elevation difference along the canal by constructing three(3) massive ship-lock complexes, and the six(6) key technologies / elements to achieve the goal: water-saving navigation locks, concrete durability, low-impact construction, collaboration in bridges reconstruction and demolition, earthwork resource utilization, and digital model technology for the canal. SESSION 2 “Review of Maritime Claim Cases and Challenges” by Mr. Robert Hodge & Ms. Maria Michael What happens when a technical decision is questioned following a casualty, equipment failure or unexpected performance issue? Marine engineers, naval architects and surveyors may find their advice, calculations, designs or inspections examined in detail, sometimes years after the work was completed. Through real claims handled by International Transport Intermediaries Management Co., Ltd. (“ITIC”), this presentation will explore how technical issues can develop into significant professiona",
-   "venueSource": "event_detail",
-   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "a3f1e77f29697",
-   "name": "International Conference on Modular Construction 2026",
-   "org": "Other Organiser(s)",
-   "date": "2026-11-21",
-   "time": "09:00-17:45",
-   "hrs": 9.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae97a901f1d426669bfc883/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Meeting Room N101, Hong Kong Convention and Exhibition Centre (HKCEC)",
-   "description": "Host: International Association for Modular Construction (IAMC) and The University of Hong Kong (HKU) Email: civevent@hku.hk Event Website: https://iamc.ac/icmc-2026/",
-   "venueSource": "event_detail",
-   "division": "Other Organiser(s)",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "a218e3082dc4b",
-   "name": "Technical Visit: Linde HKO Ltd",
-   "org": "Environmental Division",
-   "date": "2026-11-21",
-   "time": "09:30-12:30",
-   "hrs": 3.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Environmental"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae988f61f1d426669bfd5de/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdkENGKmt9dipZpzG-Ra0PQDbRRCy0fLPTK4NM4WUrYYfOSNg/viewform",
-    "formId": "1FAIpQLSdkENGKmt9dipZpzG-Ra0PQDbRRCy0fLPTK4NM4WUrYYfOSNg",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.2092238618",
-      "profileField": null,
-      "label": "Title",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1357828981",
-      "profileField": null,
-      "label": "Last Name / Family Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1736205510",
-      "profileField": null,
-      "label": "First Name / Given Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.479301265",
-      "profileField": "organisation",
-      "label": "Organization / Company / Institution",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1502677887",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.473254242",
-      "profileField": "phone",
-      "label": "Mobile Number / Contact Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1556369182",
-      "profileField": "email",
-      "label": "Email Address",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.158673878",
-      "profileField": null,
-      "label": "Please advise if you are member(s) of the following organisations / divisions",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1296675807",
-      "profileField": "hkieNumber",
-      "label": "HKIE Membership No. (if available)",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2109138769",
-      "profileField": null,
-      "label": "An attendance certificate will be issued after completion of the technical visit.",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "LINDE HKO Ltd",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "venueSource": "event_detail",
-   "division": "Environmental Division",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "a86ae34fc03fc",
-   "name": "Where Cultures Meet and Dice Roll 文化相遇處・骰子啟航時",
-   "org": "Young Members Committee",
-   "date": "2026-11-21",
-   "time": "15:00-18:00",
-   "hrs": 3.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6acc36325f713be0150d06e3/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfEtO3sv1PYLFoABIsaC5pVpJdzkcB3Kll4rMSqhGzdMehGaw/viewform",
-    "formId": "1FAIpQLSfEtO3sv1PYLFoABIsaC5pVpJdzkcB3Kll4rMSqhGzdMehGaw",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "Lai Chi Kok",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "Where Cultures Meet and Dice Roll 文化相遇處・骰子啟航時 Date, Time & Venue 21 November 2026 (Saturday); 3:00 pm – 6:00 pm; Lai Chi Kok Programme Highlights HKIE YMC invites you to embark on a multicultural journey through tabletop games from around the globe. Meet young engineers from different backgrounds, discover games that connect communities across cultures, and enjoy an afternoon of laughter, friendly competition, and meaningful conversations. From classic favorites to regional gems, each game originating from different countries offers a unique glimpse into the traditions and social customs of different parts of the world. Join us as we celebrate diversity, friendship, and cultural exchange through the universal language of play. Language English and Cantonese Registration & Enquiries The number of participants is limited to 10 and prior registration is required. The registration fee is HK$50. Application will be accepted on a first-come-first-served basis with priority given to members of YMC. For registration, please complete the online application form at https://forms.gle/HTft6FcnWkJjzq2R7 by 3 0 October 2026 . Successful applicants will be notified by email. For enquiries, please contact Ir P Y Chan by email: scag.hkieymc@gmail.com .",
-   "venueSource": "event_detail",
-   "division": "Young Members Committee",
-   "mode": "FACE_TO_FACE"
-  },
   {
    "id": "ad548211c0553",
    "name": "Debriefing Session on the BS APC – Practical Task November 2026",
@@ -6039,6 +5573,35 @@
    }
   },
   {
+   "id": "a0da52e17d84b",
+   "name": "Optimization of Air Distribution Systems through Psychrometric Analysis",
+   "org": "HKIE",
+   "date": "2026-12-28",
+   "time": "19:00-22:00",
+   "hrs": 3.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/cpd-courses/optimization-of-air-distribution-systems-through-psychrometric-analysis-3/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE CPD Calendar",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "ab130258f34a5",
    "name": "Integrated ASNT PT & MT NDT Level (1) ASNT Professional Course",
    "org": "HKIE",
@@ -9270,6 +8833,38 @@
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
    "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "a21f08d315027",
+   "name": "Understanding the Framework and Actions of ISO ESG Implementation Principles (IWA 48)",
+   "org": "HKIE",
+   "date": "2027-02-26",
+   "time": "10:00-17:00",
+   "hrs": 7.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/cpd-courses/understanding-the-framework-and-actions-of-iso-esg-implementation-principles-iwa-48-4/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE CPD Calendar",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1HhXLeKjkc4Erio9J-udYlYkYJkntMlWbQebmglj2sFI/viewform",
+    "formId": "1HhXLeKjkc4Erio9J-udYlYkYJkntMlWbQebmglj2sFI",
+    "status": "LOGIN_REQUIRED",
+    "fields": [],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text,in_detail"
+   }
   },
   {
    "id": "ae5fd79ad6851",
