@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:13+08:00",
+ "updated": "2026-12-24T10:40+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -133,12 +133,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 20,
+   "n": 21,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 10
+    "date_range": 9
    }
   },
   {
@@ -164,15 +164,10 @@
   },
   {
    "source": "CIPHE Hong Kong Events",
-   "status": "VERIFIED_EMPTY",
+   "status": "FAIL",
    "ok": false,
    "n": 0,
-   "method": "ciphe",
-   "page_title": "CIPHE",
-   "raw_candidates": 26,
-   "rejects": {
-    "date_range": 26
-   }
+   "err": "讀取網頁失敗：逾時"
   },
   {
    "source": "HKICM Learning / CPD",
@@ -216,19 +211,16 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "IET events and courses search",
+   "page_title": "",
    "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 2,
-   "method": "generic",
-   "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 2,
-   "rejects": {}
+   "status": "FAIL",
+   "ok": false,
+   "n": 0,
+   "err": "讀取網頁失敗：逾時"
   },
   {
    "source": "TQM Consultants Training",
@@ -244,34 +236,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ad548211c0553",
-   "name": "Debriefing Session on the BS APC – Practical Task November 2026",
-   "org": "HKIS CPD",
-   "date": "2026-11-22",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6900",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
   {
    "id": "aa90ded4f6271",
    "name": "Construction Innovation Expo 2026 (CIExpo 2026)",
@@ -785,12 +749,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "http_404"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
@@ -7928,6 +7892,45 @@
    "mode": "HYBRID"
   },
   {
+   "id": "aa4502503c750",
+   "name": "Building Care….. Who Have to Take Care",
+   "org": "HKIS",
+   "date": "2027-01-22",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6921",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027018",
+   "registration_closing_date": "2027-01-20",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_no_candidate",
+    "requiresManualCompletion": true,
+    "deadline": "2027-01-20T23:59:59+08:00"
+   },
+   "venue": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong",
+   "modeText": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong",
+   "attendanceMode": "The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F",
+   "venueSource": "event_detail",
+   "division": "BSD",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a3385ab99339a",
    "name": "Quality Supervision of Soil Nail Construction 2026",
    "org": "Geotechnical Division",
@@ -8887,12 +8890,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
@@ -9460,12 +9463,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
