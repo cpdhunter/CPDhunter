@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T10:40+08:00",
+ "updated": "2026-12-25T10:35+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 4,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 3,
+   "raw_candidates": 4,
    "rejects": {}
   },
   {
@@ -133,26 +133,26 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 21,
+   "n": 22,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 9
+    "date_range": 8
    }
   },
   {
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 4,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 3,
     "paid": 1,
-    "date_range": 33
+    "date_range": 32
    }
   },
   {
@@ -164,10 +164,15 @@
   },
   {
    "source": "CIPHE Hong Kong Events",
-   "status": "FAIL",
+   "status": "VERIFIED_EMPTY",
    "ok": false,
    "n": 0,
-   "err": "讀取網頁失敗：逾時"
+   "method": "ciphe",
+   "page_title": "CIPHE",
+   "raw_candidates": 26,
+   "rejects": {
+    "date_range": 26
+   }
   },
   {
    "source": "HKICM Learning / CPD",
@@ -236,90 +241,6 @@
   }
  ],
  "events": [
-  {
-   "id": "aa90ded4f6271",
-   "name": "Construction Innovation Expo 2026 (CIExpo 2026)",
-   "org": "CIC",
-   "date": "2026-11-23",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.cic.hk/en/events/detail.page-20261123",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "CIC 建造業議會 Events",
-   "group": "CIC",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_captcha_blocked"
-   }
-  },
-  {
-   "id": "a324b3859ae00",
-   "name": "「6號幹線『螢』造未來」光影時尚音樂夜",
-   "org": "HKIS CPD",
-   "date": "2026-11-23",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6902",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a00c208d03564",
-   "name": "DEVB & CSTID & CIC - CIExpo 2026 (23-25 Nov 2026)",
-   "org": "HKGBC",
-   "date": "2026-11-23",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1088",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
   {
    "id": "ae8d9b546d4a1",
    "name": "Online Open Seminar on \"Code of Practice on Safety Management and the related Safety Regulations\"",
@@ -5980,7 +5901,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfyVlQ8_s_rVag6lJTD9WrPrHt82m9imgUFhb4lCUH6KupUOQ/viewform",
     "formId": "1FAIpQLSfyVlQ8_s_rVag6lJTD9WrPrHt82m9imgUFhb4lCUH6KupUOQ",
-    "status": "OPEN",
+    "status": "CLOSED",
     "fields": [
      {
       "entryId": "entry.131592138",
@@ -6036,7 +5957,8 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_gform",
-    "deadline": "2026-12-24T23:59:59+08:00"
+    "deadline": "2026-12-24T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "registration_deadline": "2026-12-24T23:59:59+08:00",
    "venue": "HKIE Headquarter",
@@ -7297,12 +7219,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
+    "mechanism": "OSHC_PORTAL",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "CLOSED",
+    "status": "OPEN",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
+    "discoveryMethod": "event_url_oshc_activity",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
@@ -7445,6 +7367,85 @@
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
     "discoveryMethod": "event_url_oshc_activity"
+   }
+  },
+  {
+   "id": "a8d76c722d21b",
+   "name": "HKIA - BLA Seminar: Beyond Carbon Neutrality - Learning from Copenhagen",
+   "org": "HKGBC",
+   "date": "2027-01-15",
+   "time": "18:45-21:15",
+   "hrs": 2.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1110",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKGBC 綠建環評",
+   "group": "HKGBC",
+   "auto": true,
+   "venue": "HKIA Premises (address: 19/F, One Hysan Avenue, Causeway Bay) This Seminar would also be conducted in the form of webinar in parallel.",
+   "modeText": "HKIA Premises (address: 19/F, One Hysan Avenue, Causeway Bay) This Seminar would also be conducted in the form of webinar in parallel.",
+   "venueSource": "event_detail",
+   "mode": "HYBRID",
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSc8EAHJPgDtVdhkDbpiD3Hugatot8tHMV05l77xhPv2hTTZcw/viewform",
+    "formId": "1FAIpQLSc8EAHJPgDtVdhkDbpiD3Hugatot8tHMV05l77xhPv2hTTZcw",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.112848092",
+      "profileField": null,
+      "label": "Title",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1904422748",
+      "profileField": null,
+      "label": "First Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1577845607",
+      "profileField": null,
+      "label": "Last Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1843133817",
+      "profileField": null,
+      "label": "Professional Institute (if applicable)",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1499188133",
+      "profileField": "hkieNumber",
+      "label": "HKIA Membership No. (put N/A for non-member)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.3231779",
+      "profileField": "email",
+      "label": "Email address",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkgbc_detail_zoom_reg,pos_text,in_detail"
    }
   },
   {
@@ -9207,6 +9208,45 @@
    "description": "[Event] Dear members Professional Short Course 2027 – Engineering the Future Organised by EL Division 2 March 2027 (Tue), 3 March 2027 (Wed), 9 March 2027 (Tue) and 10 March 2027 (Wed) Please note that the Professional Short Course 2027 – Engineering the Future will be held on 2 March 2027 (Tue), 3 March 2027 (Wed), 9 March 2027 (Tue) and 10 March 2027 (Wed) from 7:00pm to 9:00pm at Chan Yat Mei Sophie Room, 9/F, the HKIE Headquarters and online . Registration is required. The number of participants is limited to 60 (Physical) and 100 (Online). Applications will be accepted on a first-come first-served basis. Priority will be given to members of EL Division. For details, please click here . For registration, please register online at https://forms.gle/983XSTBgAufWbSRMA . The fee of the course is HK$300 per class (HKIE member) or HK$400 per class (non-HKIE member). The deadline for registration is 19 February 2027 . Successful applicants will be notified separately. For enquiries, please contact Ir T.T. Suen via Email: hkiettsuen@gmail.com . Electrical Division Committee 2023 © HKIE",
    "venueSource": "event_detail",
    "division": "Electrical Division",
+   "mode": "HYBRID"
+  },
+  {
+   "id": "a0b3552f837a0",
+   "name": "Daily AI for Quantity Surveyors: Tools, RAG & Agents",
+   "org": "HKIS",
+   "date": "2027-03-03",
+   "time": "19:00-20:30",
+   "hrs": 1.5,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6922",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027019",
+   "registration_closing_date": "2027-02-26",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-02-26T23:59:59+08:00"
+   },
+   "venue": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By onli",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
+   "venueSource": "event_detail",
+   "division": "QSD",
    "mode": "HYBRID"
   },
   {
