@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:35+08:00",
+ "updated": "2026-12-26T10:20+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -216,16 +216,19 @@
    "ok": false,
    "n": 0,
    "method": "generic",
-   "page_title": "",
+   "page_title": "IET events and courses search",
    "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "FAIL",
-   "ok": false,
-   "n": 0,
-   "err": "讀取網頁失敗：逾時"
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 2,
+   "method": "generic",
+   "page_title": "Events | Construction Industry Council",
+   "raw_candidates": 2,
+   "rejects": {}
   },
   {
    "source": "TQM Consultants Training",
@@ -241,188 +244,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ae8d9b546d4a1",
-   "name": "Online Open Seminar on \"Code of Practice on Safety Management and the related Safety Regulations\"",
-   "org": "Occupational Safety and Health Council",
-   "date": "2026-11-24",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/online/activityE.aspx?activityid=9915",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9915",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "a89102dba6dca",
-   "name": "HKIA - HKIA 70th Anniversary International Symposium 2026 (24-25 Nov 2026)",
-   "org": "HKGBC",
-   "date": "2026-11-24",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1087",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
-  {
-   "id": "a9cbe70761493",
-   "name": "Environment and Conservation Fund Green Building Education and Capacity Building Programmes - Micro-credential Topical Course - Energy-efficient Airflow Management for Green Data Centres: Principles, Practices and Retrofit Approaches",
-   "org": "HKGBC",
-   "date": "2026-11-24",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1090",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/r/90sujC2Nhn",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
-   }
-  },
-  {
-   "id": "a55a3fca5b02d",
-   "name": "RCx CPD Webinar - M&V Essentials for RCx Professionals - Why It Matters, the Required Skills, and the IPMVP Role",
-   "org": "HKGBC",
-   "date": "2026-11-24",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1091",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/r/rBNZY3t9jk",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
-   }
-  },
-  {
-   "id": "a13a6cc220813",
-   "name": "Asia-Pacific Energy Transition Think Tank Forum 2026",
-   "org": "Other Organiser(s)",
-   "date": "2026-11-24",
-   "time": "13:30-18:30",
-   "hrs": 5.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ac4510a5f713be0150a2617/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Hong Kong Institute of Certified Public Accountants (27/F, Wu Chung House, 213 Queen’s Road East, Wan Chai, Hong Kong)",
-   "description": "Host: Our Hong Kong Foundation (OHKF), Global Sustainable Development Research Institute and Hong Kong Green Energy Week Secretariat Tel: 2603 3001 Email: events@ourhkfoundation.org.hk Event Website: https://www.ourhkfoundation.org.hk/en/events/%E4%BA%9E%E5%A4%AA%E8%83%BD%E6%BA%90%E8%BD%89%E5%9E%8B%E6%99%BA%E5%BA%AB%E8%AB%96%E5%A3%87-2026",
-   "venueSource": "event_detail",
-   "division": "Other Organiser(s)",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "a0c6e2b920d03",
-   "name": "Talk on Streamlined Membership Pathway for ICE Members to become HKIE Corporate Member (Civil Discipline)",
-   "org": "Civil Division",
-   "date": "2026-11-24",
-   "time": "18:30-19:30",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Civil"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6afeb4821f1d426669c8e4c5/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Chan Yat Mei Sophia Room, HKIE, 9/F, Island Beverley, No. 1 Great George Street, Causeway Bay, Hong Kong",
-   "modeText": "Hybrid with Webinar Link (Link to be provided after registration before one day of the event)",
-   "attendanceMode": "Hybrid with Webinar Link (Link to be provided after registration before one day ",
-   "description": "Update: 24 Nov 2026 seminar start time changed from 06:00 PM to 06:30PM Talk on Streamlined Membership Pathway for ICE Members to become HKIE Corporate Member (Civil Discipline) Date/Time: 24 Nov 2026,06:30 PM - 07:30 PM Venue: Chan Yat Mei Sophia Room, HKIE, 9/F, Island Beverley, No. 1 Great George Street, Causeway Bay, Hong Kong/ Hybrid with Webinar Link (Link to be provided after registration before one day of the event) Organised by: HKIE Civil Division and Civil Discipline Advisory Panel Language : English & Cantonese Free of Charge Programme Highlights: The Hong Kong Institution of Engineers (HKIE) is pleased to invite Members of the Institution of Civil Engineers (ICE) to utilise a tailor-made simplified pathway to Corporate Membership in the Civil Discipline of HKIE. Based on the renewed Reciprocal Recognition Agreement (RRA) between HKIE and ICE, the Members of ICE qualified as a Chartered Civil Engineer, satisfying the relevant requirements, can enjoy the streamlined application process, which may include a direct entry without professional interview. We welcome MICEs to join our vibrant engineering community and expand your professional recognition in Hong Kong and beyond. About the Seminar: The talk will cover the RRA process including eligibility criteria, the use of dedicated checklist, the key document preparation tips, the benefit and the application details of the streamlined pathway, and the timeline for processing the application. Registration & Enquiries: * The number of in-person participants is limited to 70. Interested MICEs are invited to register by clicking the link below: https://lnkd.in/g3RixAx7 * Application will be accepted on a first-come-first-served basis. Successful applicants will be informed by email. *For enquiry, please contact Ir Stephen Mak via email : hkieciviltechnicalmeeting@gmail.com",
-   "venueSource": "event_detail",
-   "division": "Civil Division",
-   "civil_related": true,
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
   {
    "id": "ac93e8dcb4a2f",
    "name": "Seminar on \"Understanding and Responding to Verbal Violence (Part I: for frontline staff)\"",
@@ -670,12 +491,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "http_404"
    }
   },
   {
@@ -8891,12 +8712,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -9503,12 +9324,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
