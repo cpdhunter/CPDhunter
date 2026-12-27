@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:20+08:00",
+ "updated": "2026-12-27T09:29+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -234,215 +234,14 @@
    "source": "TQM Consultants Training",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 6,
+   "n": 7,
    "method": "tqm-list+detail",
    "page_title": "Upcoming | TQM Consultants Co. Limited",
    "raw_candidates": 7,
-   "rejects": {
-    "date_range": 1
-   }
+   "rejects": {}
   }
  ],
  "events": [
-  {
-   "id": "ac93e8dcb4a2f",
-   "name": "Seminar on \"Understanding and Responding to Verbal Violence (Part I: for frontline staff)\"",
-   "org": "Civil Service Bureau",
-   "date": "2026-11-25",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.csb.gov.hk/english/oshcs/events/files/25112026R.pdf",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "公務員事務局 職安健活動 (勞工處/OSHC)",
-   "group": "Labour Dept",
-   "auto": true,
-   "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
-    "destination": "https://www.csb.gov.hk/english/oshcs/events/files/25112026R.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "PDF_FLYER",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_pdf_flyer"
-   }
-  },
-  {
-   "id": "a9b2553337d58",
-   "name": "Wales National Flood Conference 2026",
-   "org": "ICE",
-   "date": "2026-11-25",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.ice.org.uk/events/upcoming-events/wales-national-flooding-conference-2026",
-   "region": "Overseas",
-   "online": true,
-   "free": true,
-   "source": "ICE Upcoming Events",
-   "group": "ICE",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": "https://members.ciwem.org/civicrm/event/register?reset=1&id=432",
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "HIGH",
-    "discoveryMethod": "ice_cloudflare_or_403"
-   }
-  },
-  {
-   "id": "a6bd958331076",
-   "name": "[By Labours Department / Occupation Safety & Health Council] 28th Boilers & Pressure Vessels Safety Seminar",
-   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "date": "2026-11-25",
-   "time": "08:45-17:00",
-   "hrs": 8.0,
-   "hrs_est": true,
-   "type": "H&S",
-   "disc": [
-    "Mechanical",
-    "Marine & Naval Architecture",
-    "Chemical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6adff5cd5f713be015149831/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Crystal Ballroom, Holiday Inn Golden Mile B3/F, 50 Nathan Road, Tsim Sha Tsui, Kowloon, Hong Kong",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "[Organized by Labours Department / Occupation Safety & Health Council]",
-   "venueSource": "event_detail",
-   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "a85c2c3e1dd0f",
-   "name": "The HKIEGS Chairman Cup 2026",
-   "org": "Golf Society",
-   "date": "2026-11-25",
-   "time": "09:15-21:00",
-   "hrs": 12.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad82da65f713be015117576/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Yinli Foreign Businessmen Golf Club, Dongguan, China (東莞銀利外商高爾夫球俱樂部)",
-   "description": "For Event Details and Registration details, please refer to the HKIE Golf Society webpage: https://hkie.org.hk/membership/interest-groups/golf-society/ .",
-   "venueSource": "event_detail",
-   "division": "Golf Society",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "ad10ddb1d8e0f",
-   "name": "Veneree Club Monthly Talk (25 November 2026)",
-   "org": "Veneree Club",
-   "date": "2026-11-25",
-   "time": "10:00-12:00",
-   "hrs": 2.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae2ab2f235f6d220136dd82/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Chan Yat Mei Sophie Room, 9/F, The HKIE Headquarters",
-   "modeText": "HYBRID / online(Zoom)",
-   "attendanceMode": "HYBRID / online(Zoom)",
-   "description": "Date: Wednesday, 25 November 2026 Time: 10:0 0 am – 12:00nn Platforms: (a) Face-to-Face ( Chan Yat Mei Sophie Room , 9/F, The HKIE Headquarter s) (Limited number of seats on first-come first-served basis ) (b) Online (The ZOOM webinar link and information will be sent through email upon successful registration.) Talk: “ 馬術世界 - 人 、 馬與運動 The World of Equestrian Sports” Speaker: Mr Johnny M W LEE 李滿華先生 Mr Johnny M W LEE is a seasoned general management professional in power industry with substantial operational experience gained in Hong Kong, and China over 40 years with proven track records in executive management, and over 30 years on sports management. Johnny has extensive global experience on power and energy industries, power business, plant acquisition and merging, due diligence studies, asset management, coal procurement, environmental management, and energy optimization to profitable operation. Academically, Johnny is a professional engineer on Environmental Engineering, Mechanical Engineering and Electrical Engineering, and a holder of Master Degree of Business Administration. Regarding professional and industrial affiliation, Johnny was a Corporate Member of American Society of Mechanical Engineers (USA), Chartered Management Institute (UK), Institution of Plant Engineers (UK), Institution of Electrical and Electronic Engineers (USA), and Associated Member of Hong Kong Institution of Engineers. Athletically, Johnny commenced Equestrian Sports since 1986 and serving Federation of Equestrian International (FEI) and China Hong Kong Equestrian Federation (EFHKC) as Official on stewardship for Para-Dressage, Dressage, Jumping, and Eventing since 2006, Race Official of International Dragon Boat Federation (IDBF) and China Hong Kong Dragon Boat Association, Grade I Umpire and Intermediate Level Coach on Dragon Boating of China, NCCP Level III Coach of Canada. For Community Services, Johnny was appointed member of Rural Areas Committee, Traffic and Environment Affair",
-   "venueSource": "event_detail",
-   "division": "Veneree Club",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6ae2ab2f235f6d220136dd82&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "a685323cd4558",
-   "name": "Public Speaking Workshop (Jointly Organised with HKIE CPDC)",
-   "org": "Young Members Committee",
-   "date": "2026-11-25",
-   "time": "19:00-20:30",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae17141235f6d220136617e/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdo6a9F77PhAwaFlDtg1O1mn963EZPvwUDC1vaghqt7932tqQ/viewform",
-    "formId": "1FAIpQLSdo6a9F77PhAwaFlDtg1O1mn963EZPvwUDC1vaghqt7932tqQ",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "HKIE Headquarters",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "Public Speaking Workshop (Jointly Organised with HKIE CPDC) Date, Time & Venue 25 November 2026 (Wed); 7:00pm-8:30pm; HKIE Headquarters Programme Highlights Public speaking is more than just a communication skill, but an essential tool for engineers looking to present ideas clearly and drive meaningful impact. This interactive workshop is designed to help participants enhance their practical presentation skills and gain confidence in applying them into real engineering scenarios. HKIE YMC therefore organises this workshop, which will cover: How to effectively structure a clear and persuasive speech Techniques to convey charisma and confidence on stage Practical tips for delivering presentations in a professional engineering environment Common public speaking pitfalls and strategies to avoid them Speaker(s): Hugo Lo – certified Everything DiSC® trainer, NLP Practitioner and NLP Coach Language: The workshop will be conducted in Cantonese. Registration & Enquiries This seminar is free of charge and the number of participants is limited to 35. The applications will be accepted on a first-come first-served basis with priority given to Young Members. For registration, please fill in the registration form at LINK by 23 November 2026. Successful applicants will be notified individually. For enquiries, please contact Ir CHUNG, Sze Ho by e-mail: hkiegpgymc@gmail.com . Participants will be required to fill in a short survey feedback form before getting the CPD certificate.",
-   "venueSource": "event_detail",
-   "division": "Young Members Committee",
-   "mode": "FACE_TO_FACE"
-  },
   {
    "id": "ab161ac4c7edc",
    "name": "IndiaGBC - Green Building Congress 2026 (26 - 28 Nov 2026)",
@@ -9889,6 +9688,98 @@
     "confidence": "LOW",
     "discoveryMethod": "hkie_eventdetail_no_reg_link"
    }
+  },
+  {
+   "id": "a796375d3c9f1",
+   "name": "CPD0614/2027 Project Management and Impactful Communication",
+   "org": "TQM Consultants",
+   "date": "2027-06-25",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://tqm.com.hk/course/cpd0614-2027-project-management-and-impactful-communication/",
+   "region": "HK",
+   "online": null,
+   "free": false,
+   "source": "TQM Consultants Training",
+   "group": "TQM",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
+    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.545664848",
+      "profileField": "organisation",
+      "label": "Company Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1007484970",
+      "profileField": null,
+      "label": "Participant Name(s) (Printed on Certificate)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1736159923",
+      "profileField": null,
+      "label": "Salutation",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.640835039",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.150201030",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.231818007",
+      "profileField": "hkieNumber",
+      "label": "Please provide your HKIE membership no. for CPD record",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1338818222",
+      "profileField": null,
+      "label": "Please choose the course you would like to register.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.492224450",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_google_forms,pos_text"
+   },
+   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
   }
  ]
 }
