@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:10+08:00",
+ "updated": "2026-12-29T12:23+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -77,12 +77,12 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 1,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 7
+    "date_range": 9
    }
   },
   {
@@ -133,12 +133,12 @@
    "source": "HKIS CPD",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 22,
+   "n": 23,
    "method": "hkis-list+detail",
    "page_title": "THE HONG KONG INSTITUTE OF SURVEYORS :: CPD",
    "raw_candidates": 30,
    "rejects": {
-    "date_range": 8
+    "date_range": 7
    }
   },
   {
@@ -212,12 +212,12 @@
   },
   {
    "source": "IET Online Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 1,
    "method": "generic",
    "page_title": "IET events and courses search",
-   "raw_candidates": 0,
+   "raw_candidates": 1,
    "rejects": {}
   },
   {
@@ -242,322 +242,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a3ba2e784f523",
-   "name": "BEAM Society Knowledge Sharing Symposium 2026",
-   "org": "Environmental Division",
-   "date": "2026-11-27",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "Environmental"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6abc9f3b5f713be0150762db/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Auditorium, G/F, Jockey Club Environmental Building, 77 Tat Chee Avenue, Kowloon Tong, Kowloon",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "HKIE EVD is a supporting organisation for the captioned event. The symposium serves as a key platform for industry stakeholders to exchange ideas and explore practical approaches to sustainable development. With the theme “Smart Moves for a Greener Future: AI, Carbon Reduction and Circularity in the Built Environment”, the event will explore circular economy practices, digital transformation, artificial intelligence applications across the building life cycle, and carbon-reduction strategies. See registration details at: https://portal.beamsociety.org.hk/index.php?filterby=training&word=Symposium",
-   "venueSource": "event_detail",
-   "division": "Environmental Division",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "a4cd6a73709a4",
-   "name": "BSL - BEAM Society Knowledge Sharing Symposium 2026",
-   "org": "HKGBC",
-   "date": "2026-11-27",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1075",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
-    "destination": "https://hkgbc.org.hk/eng/news-events/news/2026/images/20261127_BEAM-Society-Knowledge-Sharing-Symposium-2026.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "hkgbc_detail_pdf,in_detail,title_close"
-   }
-  },
-  {
-   "id": "a72878f522756",
-   "name": "BSOMES, HKHA & CIPHE HKB – Smart and Sustainable Water Use in Hospitality Industry Symposium 2026",
-   "org": "HKGBC",
-   "date": "2026-11-27",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1089",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
-  {
-   "id": "a039b185e9402",
-   "name": "BEC - BEC EnviroSeries Conference Nov 2026",
-   "org": "HKGBC",
-   "date": "2026-11-27",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1101",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_ambiguous_date_match"
-   }
-  },
-  {
-   "id": "a6de651c4f20a",
-   "name": "BEC EnviroSeries Conference November 2026",
-   "org": "Other Organiser(s)",
-   "date": "2026-11-27",
-   "time": "09:30-16:50",
-   "hrs": 7.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6aeab2d41f1d426669c07864/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Silverbox Ballroom, Level 1, Hotel ICON",
-   "modeText": "Online",
-   "attendanceMode": "Online",
-   "description": "Host: Business Environment Council Limited (BEC) Tel: 2784 3958 Email: event@bec.org.hk Event Website: https://www.bec.org.hk/en/eventinfo?eid=565",
-   "venueSource": "event_detail",
-   "division": "Other Organiser(s)",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "abcefb823861c",
-   "name": "Six Sigma Green Belt Training – Day 4 (of 4)",
-   "org": "TQM Consultants",
-   "date": "2026-11-27",
-   "time": "09:30-17:00",
-   "hrs": 7.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://tqm.com.hk/course/6sigma-greenbelt-4/",
-   "region": "HK",
-   "online": null,
-   "free": false,
-   "source": "TQM Consultants Training",
-   "group": "TQM",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A/viewform",
-    "formId": "1FAIpQLSfjCkv-8D3wO9_t1q9G31YWgvqm0mtb1h7CK9z1dPRAX2fB9A",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.545664848",
-      "profileField": "organisation",
-      "label": "Company Name",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1007484970",
-      "profileField": null,
-      "label": "Participant Name(s) (Printed on Certificate)",
-      "type": "PARAGRAPH",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.1736159923",
-      "profileField": null,
-      "label": "Salutation",
-      "type": "DROPDOWN",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.640835039",
-      "profileField": "position",
-      "label": "Position",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.150201030",
-      "profileField": "phone",
-      "label": "Contact Number",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.231818007",
-      "profileField": "hkieNumber",
-      "label": "Please provide your HKIE membership no. for CPD record",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1338818222",
-      "profileField": null,
-      "label": "Please choose the course you would like to register.",
-      "type": "CHECKBOX",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.492224450",
-      "profileField": "email",
-      "label": "Email",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
-   },
-   "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "aac2ad90a976f",
-   "name": "[HKIE-MMNC x HKUEAA] Technical Visit to Integrated Wheelset Maintenance Centre",
-   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "date": "2026-11-27",
-   "time": "16:00-17:00",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Mechanical",
-    "Marine & Naval Architecture",
-    "Chemical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6af75bfe1f1d426669c58ffe/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Hung Hom (Exact location to be sent to successful participants)",
-   "description": "Programme Highlights This technical visit provides participants with an opportunity to visit the Integrated Wheelset Maintenance Centre in Hung Hom and gain an understanding of wheelset maintenance activities and facilities associated with railway operations. During the visit, participants will be introduced to the wheelset maintenance process, including inspection, maintenance and related engineering practices adopted to support the safe and reliable operation of railway rolling stock. The visit will also provide an opportunity for participants to exchange technical knowledge with the Centre's representatives and enhance their understanding of railway wheelset maintenance, engineering requirements and maintenance management. Registration & Enquiries This technical visit is free of charge and prior registration is required. The number of participants is limited to 20 . Applications will be accepted on a first-come-first-served basis with priority given to members of HKIE-MMNC and HKUEAA. Only online registration https://hkie.org.hk/mc/events/event-detail/6af75bfe1f1d426669c58ffe/ shall be accepted. Attendance certificates will be issued after the event.",
-   "venueSource": "event_detail",
-   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6af75bfe1f1d426669c58ffe&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
-  {
-   "id": "aecb18b6b971f",
-   "name": "Technical Seminar - Working Smarter with AI: Practical Tools and Tips for Engineers",
-   "org": "Electrical Division",
-   "date": "2026-11-27",
-   "time": "18:30-20:00",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Electrical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6afc55801f1d426669c79f86/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Paul Y Room, 10/F, HKIE HQ",
-   "modeText": "HYBRID / online",
-   "attendanceMode": "HYBRID / online",
-   "description": "Dear members Technical Seminar Working Smarter with AI: Practical Tools and Tips for Engineers Organised by EL Division 27 November 2026 Please note that the Technical Seminar Working Smarter with AI: Practical Tools and Tips for Engineers will be held on 27 November 2026 from 6:30PM - 8:30PM at Paul Y Room, 10/F, the HKIE Headquarters . The event is free of charge. Registration is required. The number of participants is limited to 14 (online is limited to 500 ). Applications will be accepted on a first-come first-served basis. Priority will be given to members of EL Division. For details, please click here . For registration, please register online at https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUNVU4QlhOWDg3R08wUEI4MUQ2TDZMQUxZVS4u&origin=QRCode . The deadline for registration is 24 November 2026 . Successful applicants will be notified separately. For enquiries, please contact Ir. Dr. KF Wong via Email: hkkfwong@yahoo.com.hk . Electrical Division Committee",
-   "venueSource": "event_detail",
-   "division": "Electrical Division",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Tj-JM5czq0y7PJIkv36vutF8FfD2vOZOv5HIVv2-RbNUNVU4QlhOWDg3R08wUEI4MUQ2TDZMQUxZVS4u&amp",
-    "status": "CLOSED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_msform",
-    "deadline": "2026-11-24T23:59:59+08:00",
-    "status_reason": "deadline_passed"
-   }
-  },
   {
    "id": "aa0549543b32f",
    "name": "Seminar on HK GeoCode x Geospatial Intelligence",
@@ -5606,6 +5290,158 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "a038a5fa5b799",
+   "name": "Technical Visit to QianHai",
+   "org": "Building Services Division",
+   "date": "2027-01-08",
+   "time": "07:30-18:40",
+   "hrs": 6,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "Building Services"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b32740977f401c3b4fc0082/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdb46jzn4fbxf-hMs-w9eM6zU8XQn3r7K65r-ZA7QrTjHJftA/viewform",
+    "formId": "1FAIpQLSdb46jzn4fbxf-hMs-w9eM6zU8XQn3r7K65r-ZA7QrTjHJftA",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1460886046",
+      "profileField": null,
+      "label": "Title",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1670167141",
+      "profileField": null,
+      "label": "Surname (e.g. Chan)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1871296322",
+      "profileField": null,
+      "label": "First Name (e.g. Tai Man, Peter)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.860639020",
+      "profileField": "chineseName",
+      "label": "Chinese Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1069750602",
+      "profileField": "hkieNumber",
+      "label": "Membership No. (e.g. MW1234567)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1559939468",
+      "profileField": "organisation",
+      "label": "Company",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1266575660",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.591052941",
+      "profileField": "email",
+      "label": "Email Address:",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.761658724",
+      "profileField": "phone",
+      "label": "Mobile No.:",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1902023905",
+      "profileField": null,
+      "label": "Emergency Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.434596132",
+      "profileField": null,
+      "label": "Emergency Contact Person",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1487086856",
+      "profileField": null,
+      "label": "Relationship to Participant",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2012124167",
+      "profileField": null,
+      "label": "Are you member of HKIE-BS Division?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1087758573",
+      "profileField": null,
+      "label": "Are you Young Members of HKIE (Age 35 or below)?",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.283942917",
+      "profileField": null,
+      "label": "Note 1: All successful participants should be required their own valid passport, entry permit or visa, Home Return Permit during the time of the visit",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.292835726",
+      "profileField": null,
+      "label": "Important Note:  I confirm my consent to follow any and all safety instructions given by the organizer (s) and/or the owner of the premises/sites and to well equip myself with necessary safety gear for participation in the event.  I understand that neither the Institution nor the parties concerned would accept any liability in connection with the above event.  The information provided will only be used for the purpose of communicating with you on matters related to the activity. You have rights of access and correction with respect to your personal data held by us. If you wish to exercise these rights, please contact the Division/ Committee concerned or the HKIE Secretariat. The personal information collected is solely for the arrangement on this event and they will be destroyed after the event.",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Qianhai, Shenzhen",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Details Date : 8 January 2027 (Friday) Time : 07:30am – 06:40pm (Assembly at Kowloon Tong Station) Venue : Qianhai, Shenzhen Programme Highlights: What does Hong Kong–Shenzhen cooperation look like on the ground? Come to Qianhai and see it for yourself. You’ll see how Qianhai supports young innovators and start-ups, and how Hong Kong standards are being brought into Shenzhen projects. You’ll also see green district cooling at work, and you’ll end the day with a driverless vehicle ride. It’s a chance to connect what you’ve learned with real projects, and to explore the opportunities across the Greater Bay Area. Application Fee: This technical visit is free of charge Language: Cantonese with English Terminology CPD Certificate: CPD attendance certificate (6-hour credit) will be distributed to the participants after the visit by email. The organizer reserves the right to disqualify and terminate those non-properly registered participants to attend the visit. Registration & Enquiry: The visit is free of charge and prior registration is required. For registration, please register via the enrolment website: https://forms.gle/LHTWBWTtZdBktP5P9 The maximum number of participants is 15. Registration will be accepted on a first-come-firstserved basis and priority will be given to members of organizers. Successful members will be informed by confirmation emails not later than 5 January 2027. For any enquiries, please contact Ir Steven POON at 6074 1830 or email: hkiebsd.seminar@gmail.com.",
+   "venueSource": "event_detail",
+   "division": "Building Services Division",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "a89d57a5eb4ec",
    "name": "Seminar on AI and Its Applications to Indoor Positioning and Intelligent Buildings",
    "org": "Other Organiser(s)",
@@ -6588,6 +6424,35 @@
    ]
   },
   {
+   "id": "a10c37eecd2bd",
+   "name": "Technical Visit to CIC-Centre for Future Construction (CFC) in Kowloon Bay",
+   "org": "IET Online Events",
+   "date": "2027-01-15",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://events.theiet.org/events/technical-visit-to-cic-centre-for-future-construction-cfc-in-kowloon-bay/",
+   "region": "Overseas",
+   "online": null,
+   "free": null,
+   "source": "IET Online Events",
+   "group": "IET",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "LISTING_PAGE",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
+   }
+  },
+  {
    "id": "a787d3ba63a71",
    "name": "Becoming an Inspirational Leader",
    "org": "TQM Consultants",
@@ -7384,6 +7249,119 @@
    }
   },
   {
+   "id": "af7566926c2a4",
+   "name": "OD2027 Series: Technical Visit to T·PARK – Waste-to-Energy",
+   "org": "Young Members Committee",
+   "date": "2027-01-24",
+   "time": "09:30-13:00",
+   "hrs": 3.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b31d7d777f401c3b4fbb72c/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeyqow8lLJyWe4HDCy7ZBkSdpszZ4a-wc54SzsfpIGntyrPgw/viewform",
+    "formId": "1FAIpQLSeyqow8lLJyWe4HDCy7ZBkSdpszZ4a-wc54SzsfpIGntyrPgw",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.605514415",
+      "profileField": null,
+      "label": "First Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2136298930",
+      "profileField": null,
+      "label": "Last Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1303928878",
+      "profileField": "phone",
+      "label": "Phone Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.222967807",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.711759027",
+      "profileField": "primaryDiscipline",
+      "label": "Discipline",
+      "type": "RADIO",
+      "safePrefill": true,
+      "options": [
+       "Aircraft",
+       "Biomedical",
+       "Building",
+       "Building Services",
+       "Control, Automation & Instrumentation",
+       "Chemical",
+       "Civil",
+       "Electrical",
+       "Electronics",
+       "Environmental",
+       "Energy",
+       "Fire",
+       "Gas",
+       "Geotechnical",
+       "Information",
+       "Logistics & Transportation Engineering",
+       "Materials",
+       "Mechanical",
+       "Manufacturing, Industrial & Systems",
+       "Marine & Naval Architecture",
+       "Nuclear",
+       "Structural"
+      ]
+     },
+     {
+      "entryId": "entry.1899916319",
+      "profileField": null,
+      "label": "HKIE Membership grade",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.311560063",
+      "profileField": null,
+      "label": "HKIE Membership no.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "T·PARK, 25 Nim Wan Road, Tsang Tsui, Tuen Mun",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "OD2027 Series: Technical Visit to T·PARK – Waste-to-Energy Date, Time & Venue 24 January 2027 (Sunday); 9:30 am – 13:00 pm; T·PARK, 25 Nim Wan Road, Tsang Tsui, Tuen Mun Programme Highlights This technical visit to T·PARK, Hong Kong's first self-sustained sludge treatment facility, aims to provide participants with insights into waste-to-energy technologies and sustainable waste management practices. Through a guided tour, participants will learn about the sludge treatment process, including incineration, energy recovery and electricity generation. The visit will also introduce the facility's innovative water management systems, including seawater desalination and wastewater recycling. Participants will gain a better understanding of how advanced engineering technologies support resource recovery, environmental protection and sustainable development in Hong Kong. Fee Free of charge Registration & Enquiries No PPE is required for this visit. The number of participants is limited to 25. The applications will be accepted on a first-come first-serve basis and priority will be given to young members. For registration, please register online at https://forms.gle/KLnebPjnMMDEZuDm7 by 16 January 2027 . Successful applicants will be notified individually by email before the event. For enquiries, please contact Ms. Olivia Lam via e-mail: od.hkieymc@gmail.com .",
+   "venueSource": "event_detail",
+   "division": "Young Members Committee",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "ac56d5d7051ef",
    "name": "前瞻2037：科技如何影響未來 —— 具身智能篇 暨 慶祝香港回歸三十周年峰會",
    "org": "Other Organiser(s)",
@@ -7567,7 +7545,7 @@
    "name": "Enhancing Vitality in Commercial Premises through Design, Property Management and Facilities Management: Ming Tang (Bright-Hall) in Traditional Chinese Spatial Philosophy",
    "org": "HKIS",
    "date": "2027-01-29",
-   "time": "",
+   "time": "19:00-20:30",
    "hrs": 1.5,
    "hrs_est": false,
    "hrs_source": "organiser",
@@ -8590,6 +8568,45 @@
    "attendanceMode": "1) The Hong Kong Institute of Surveyors, Surveyors Learning Centre, Room 3006, 3",
    "venueSource": "event_detail",
    "division": "QSD",
+   "mode": "HYBRID"
+  },
+  {
+   "id": "a63e7bb3fa81e",
+   "name": "Pilot Patent Valuation Support Scheme (PVSS) and the role that surveyors can play in patent valuation",
+   "org": "HKIS",
+   "date": "2027-03-04",
+   "time": "19:00-20:00",
+   "hrs": 1,
+   "hrs_est": false,
+   "hrs_source": "organiser",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6923",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIS CPD",
+   "group": "HKIS",
+   "auto": true,
+   "course_code": "2027020",
+   "registration_closing_date": "2027-03-01",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "OPEN",
+    "sourceUrlClass": "UNKNOWN",
+    "confidence": "HIGH",
+    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form",
+    "requiresManualCompletion": true,
+    "deadline": "2027-03-01T23:59:59+08:00"
+   },
+   "venue": "1) The Hong Kong Institute of Surveyors, Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media -",
+   "modeText": "1) The Hong Kong Institute of Surveyors, Learning Centre, Room 3006, 30/F, World Trade Centre, 280 Gloucester Road, Causeway Bay, Hong Kong 2) By online media - ZOOM",
+   "attendanceMode": "1) The Hong Kong Institute of Surveyors, Learning Centre, Room 3006, 30/F, World",
+   "venueSource": "event_detail",
+   "division": "GPD",
    "mode": "HYBRID"
   },
   {
