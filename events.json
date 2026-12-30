@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T12:23+08:00",
+ "updated": "2026-12-30T10:50+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {}
   },
   {
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 36,
+   "n": 37,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 37,
+   "raw_candidates": 38,
    "rejects": {
     "social": 1
    }
@@ -212,23 +212,20 @@
   },
   {
    "source": "IET Online Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 1,
+   "status": "EMPTY_UNVERIFIED",
+   "ok": false,
+   "n": 0,
    "method": "generic",
-   "page_title": "IET events and courses search",
-   "raw_candidates": 1,
+   "page_title": "",
+   "raw_candidates": 0,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "OK_WITH_EVENTS",
-   "ok": true,
-   "n": 2,
-   "method": "generic",
-   "page_title": "Events | Construction Industry Council",
-   "raw_candidates": 2,
-   "rejects": {}
+   "status": "FAIL",
+   "ok": false,
+   "n": 0,
+   "err": "讀取網頁失敗：逾時"
   },
   {
    "source": "TQM Consultants Training",
@@ -242,194 +239,6 @@
   }
  ],
  "events": [
-  {
-   "id": "aa0549543b32f",
-   "name": "Seminar on HK GeoCode x Geospatial Intelligence",
-   "org": "HKIS CPD",
-   "date": "2026-11-28",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6889",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": "https://www.hkis.org.hk/uploads/editor/Standard_Reservation_Form%20(2026)_r3.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_scan_pdf,pos_text|rejected_generic_form"
-   }
-  },
-  {
-   "id": "acd5467354121",
-   "name": "Visit to Loop at Hong Kong-Shenzhen Innovation and Technology Park (HSITP)",
-   "org": "HKIS CPD",
-   "date": "2026-11-28",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkis.org.hk/en/professional_cpd2.html?id=6842",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIS CPD",
-   "group": "HKIS",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a582b25aebf2b",
-   "name": "環境及自然保育基金資助 綠建教育與能力建設計劃 「綠色建築基礎證書課程」( 2026年11月28日及12月12日 ) (Chinese Only)",
-   "org": "HKGBC",
-   "date": "2026-11-28",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1083",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "MICROSOFT_FORMS",
-    "destination": "https://forms.cloud.microsoft/r/wrpjQ6aTev",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_microsoft_forms,pos_text,in_detail"
-   }
-  },
-  {
-   "id": "a82ac0b765d1d",
-   "name": "Joint Technical Visit to Shun Cheong MiMEP Factory in Dongguan",
-   "org": "Building Services Division",
-   "date": "2026-11-28",
-   "time": "09:00-17:30",
-   "hrs": 8.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Building Services"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6af515671f1d426669c4b469/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdt0VAvURzteIaObfRqrLwh3MAstDmsyaBs02A1h8b2vUlepQ/viewform",
-    "formId": "1FAIpQLSdt0VAvURzteIaObfRqrLwh3MAstDmsyaBs02A1h8b2vUlepQ",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "MiMEP Factory in Dongguan, Guangdong, China",
-   "description": "Joint Technical Visit to Shun Cheong MiMEP Factory in Dongguan Date: 28 November 2026 (Saturday) Time: 9:00am – 5:30pm (Registration: 8:45am, assembly at Kowloon Tong Station) Venue: MiMEP Factory in Dongguan, Guangdong, China Programme Highlights: In this technical visit, members would be guided to have an insider visit at MIMEP factory of Shun Cheong Engineering Group in Dongguan. During the visit, members would appreciate how the advanced MiMEPengineering transforms complex MEP systems into precision-engineered and prefabricated modules . The showcase of the overall manufacturing cycle of installation with the adoption of MiMEP from design to off-site fabrication and in-situ assembly , members will explore how MiMEP solution achieve the collective goal of enhancement of safety, construction waste management and project productivity. Members will gain the exposure to cutting-edge manufacturing lines, digital management tools, and proven project applications, including Pioneering MiMEP Fabrication , Signature Project Applications , Full-Cycle In-Situ Execution and Automated trunking Production . Application Fee: This technical visit is free of charge Language: Cantonese with English Terminology CPD Certificate: CPD attendance certificate (6-hour credit) will be distributed to the participants after the visit by email. The organizer reserves the right to disqualify and terminate those non-properly registered participants to attend the visit. Registration & Enquiry: The visit is free of charge and prior registration is required. For registration, please register via the enrolment website: https://forms.gle/3pF7DxRqvzAaRMzi9 The maximum number of participants is 30. Registration will be accepted on a first-come-first-served basis and priority will be given to members of organizers. Successful members will be informed by confirmation emails not later than 21 November 2026 . For any enquiries, please contact Ir Steven POON at 6074 1830 or email: hkiebsd.seminar@gmail.co",
-   "venueSource": "event_detail",
-   "division": "Building Services Division"
-  },
-  {
-   "id": "abc658131ecea",
-   "name": "CXC Visit - Safety by Design: Intelligent Technologies for Safer Construction Operations",
-   "org": "Safety Specialist Committee",
-   "date": "2026-11-28",
-   "time": "09:30-12:30",
-   "hrs": 3.0,
-   "hrs_est": true,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ac5ddec5f713be0150ac7a7/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdo2xQiDbEWL67PJhRAZk5cqwJZHOqXLM4m1k3L4aQmHu9nfA/viewform",
-    "formId": "1FAIpQLSdo2xQiDbEWL67PJhRAZk5cqwJZHOqXLM4m1k3L4aQmHu9nfA",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "Hilti Customer Experience Center, Tuen Mun",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "Event Title: CXC Visit - Safety by Design: Intelligent Technologies for Safer Construction Operations Organizer: The Hong Kong Institution of Engineers (HKIE) – Safety Specialist Committee Date, Time & Venue: • Date: 28 November 2026 • Time: 09:30 - 12:30 • Venue: Hilti Customer Experience Center Programme Highlights: As cordless tools become increasingly common in construction and industrial applications, enhancing equipment safety, protecting worker health, and reducing jobsite risks have become key priorities for the industry. This workshop will focus on the latest developments in battery safety, intelligent protection systems, and occupational health technologies, exploring how innovation can contribute to safer and more productive working environments. Participants will gain insights into the multiple layers of safety features incorporated into modern battery systems. Topics include electronic component sealing technologies that help protect sensitive circuitry from dust, moisture, and harsh site conditions, as well as impact-resistant structural designs that reduce the risk of damage from accidental drops. The workshop will also introduce Battery Management Systems (BMS), which continuously monitor battery temperature and operating conditions to help prevent overcharging, over-discharging, and overheating, thereby enhancing safety, reliability, and service life. In addition, participants will learn how battery health monitoring functions can be used to quickly assess battery condition and identify potential safety concerns. The workshop will also explore the role of vibration reduction technologies in occupational health protection. Through advanced three-dimensional vibration control systems, tools can significantly reduce vibration transmitted to operators from multiple directions, helping improve user comfort and minimize long-term exposure risks associated with prolonged tool operation. Furthermore, participants will be introduced to a range of active safe",
-   "venueSource": "event_detail",
-   "division": "Safety Specialist Committee",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "acbaa95742703",
-   "name": "(FULL) 「6號幹線『螢』造未來」光影時尚音樂夜",
-   "org": "HKICM",
-   "date": "2026-11-28",
-   "time": "17:00-18:00",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Civil"
-   ],
-   "url": "https://hkicm.org.hk/event/cpd20261128v/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKICM Learning / CPD",
-   "group": "HKICM",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSdjg71DHHc87BwwtUu3erJXJmSzf2YhUqxN8ePnM3Rvee6stg/viewform",
-    "formId": "1FAIpQLSdjg71DHHc87BwwtUu3erJXJmSzf2YhUqxN8ePnM3Rvee6stg",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "UNKNOWN",
-    "confidence": "HIGH",
-    "discoveryMethod": "page_scan_google_forms,pos_text"
-   }
-  },
   {
    "id": "a03559f0a46f9",
    "name": "2026 Construction Workers Carnival",
@@ -6398,12 +6207,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "OSHC_PORTAL",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity",
+    "discoveryMethod": "oshc_activity_closed_text",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
@@ -8212,12 +8021,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
@@ -8646,6 +8455,246 @@
    }
   },
   {
+   "id": "a0d91aea75647",
+   "name": "YMC Got Talent 2027 青年好才藝2027",
+   "org": "Young Members Committee",
+   "date": "2027-03-13",
+   "time": "14:30-18:30",
+   "hrs": 4.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b31deac77f401c3b4fbbbb8/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfQPtSqlSsahWlhfFLRoGXXNI6yhdeeq8OkxM0Abd34FLQZLQ/viewform",
+    "formId": "1FAIpQLSfQPtSqlSsahWlhfFLRoGXXNI6yhdeeq8OkxM0Abd34FLQZLQ",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.596836427",
+      "profileField": "email",
+      "label": "Re-type Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1948907952",
+      "profileField": "phone",
+      "label": "Mobile Phone Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.173346409",
+      "profileField": null,
+      "label": "Age",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1604757983",
+      "profileField": null,
+      "label": "Gender",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.99036598",
+      "profileField": null,
+      "label": "Title",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.88192021",
+      "profileField": null,
+      "label": "Last Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1490241748",
+      "profileField": null,
+      "label": "First Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.487026138",
+      "profileField": null,
+      "label": "Company / Organization Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1178137832",
+      "profileField": "position",
+      "label": "Position",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.504454828",
+      "profileField": null,
+      "label": "Professional Associations/Institutions",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.627615799",
+      "profileField": "hkieNumber",
+      "label": "HKIE Membership No.",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.396761149",
+      "profileField": "primaryDiscipline",
+      "label": "Discipline",
+      "type": "DROPDOWN",
+      "safePrefill": true,
+      "options": [
+       "Aircraft (ACE)",
+       "Biomedical (BME)",
+       "Building Services (BSS)",
+       "Building (BUD)",
+       "Control, Automation & Instrumentation (CAI)",
+       "Chemical (CML)",
+       "Civil (CVL)",
+       "Electrical (ELL)",
+       "Electronics (ENS)",
+       "Environmental (ENV)",
+       "Energy (ENY)",
+       "Fire (FRE)",
+       "Gas (GAS)",
+       "Geotechnical (GEL)",
+       "Information (INF)",
+       "Logistics & Transportation (LTE)",
+       "Materials (MAT)",
+       "Mechanical (MCL)",
+       "Manufacturing, Industrial & Systems (MIS)",
+       "Marine & Naval Architecture (MNA)",
+       "Nuclear (NUE)",
+       "Structural (STL)",
+       "Others"
+      ]
+     },
+     {
+      "entryId": "entry.1561352935",
+      "profileField": null,
+      "label": "Performer or Audience",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1262819182",
+      "profileField": null,
+      "label": "I confirm that I will be physically present to attend this event, and I will complete any payment before the deadline upon notice of successful registration.",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1194592234",
+      "profileField": null,
+      "label": "I confirm my consent to follow any instructions given by the organizer(s) for participation in the above event. I understand that neither the Institution nor the parties concerned would accept any liability in connection with the above event.",
+      "type": "DROPDOWN",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.239799146",
+      "profileField": null,
+      "label": "Performance Type (e.g. Magic / Comedy / Dance)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1130473681",
+      "profileField": null,
+      "label": "Performance Title",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.159171571",
+      "profileField": null,
+      "label": "Performance Description (optional, not more than 100 words, this may be used by MC to introduce your performance)",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2010627314",
+      "profileField": null,
+      "label": "Performer Stage Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.90802891",
+      "profileField": null,
+      "label": "No. of Performers",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2089308350",
+      "profileField": null,
+      "label": "Performance Duration, in minutes (not more than 8 min)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.792706519",
+      "profileField": null,
+      "label": "Physical items that you will bring to the venue (if none, type \"None\")",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1064068603",
+      "profileField": null,
+      "label": "Non-physical items (e.g. Visual and Audio files) that you will bring to the venue (if none, type \"None\")",
+      "type": "PARAGRAPH",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.959484781",
+      "profileField": null,
+      "label": "There will be a testing session before the event on the event day. I would like to make use of this session to test the equipment/audio.",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.318695576",
+      "profileField": null,
+      "label": "I acknowledge the following:\n1. I understand that my proposed performance will be subject to vetting by the organizer.\n2. I understand that if my performance will be selected as one of the outstanding performances, I may be invited to perform at the YMC Annual Dinner tentatively scheduled on 3 Jun 2027 (Thu).\n3. I declare that the content of my performance is wholesome, not offensive/sensitive, and does not infringe copyright.\n4. I consent to being photographed/recorded during the event for the purpose of social media publication and the use of my personal data by the organizer.",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Lai Chi Kok",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "YMC Got Talent 2027 青年好才藝2027 Date, Time & Venue 13 March 2027 (Saturday); 2:30 pm – 6:30 pm; Lai Chi Kok Programme Highlights Lights, mic, action! The YMC Got Talent stage is waiting for YOU! Dance it, rap it, joke it, juggle it or magic it! Whatever your talent, it's time to shine. Show the crowd what you've got in this unforgettable event, and let the audience cheer, laugh, clap and vote for their favourite stars! Not up for the spotlight? Grab a seat, enjoy the show, vote for your favourites and have a blast with fellow young engineers and friends! Language English and Cantonese Registration & Enquiries Prior registration is required. The event is free of charge and application will be accepted on a first-come-first-served basis with priority given to members of YMC. For registration, please complete the online application form at https://forms.gle/xf8imn3gEdUDpn3Y9 by 12 February 2027 . Successful applicants will be notified by email. For enquiries, please contact Ir P Y Chan by email: scag.hkieymc@gmail.com .",
+   "venueSource": "event_detail",
+   "division": "Young Members Committee",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "af35a2dec0c9b",
    "name": "ARHC - ARHC 2027 (17-19 Mar 2027)",
    "org": "HKGBC",
@@ -8863,12 +8912,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "mechanism": "UNKNOWN",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
+    "discoveryMethod": "fetch_error:ConnectTimeout"
    }
   },
   {
