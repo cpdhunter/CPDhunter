@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30T10:50+08:00",
+ "updated": "2026-12-31T10:33+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 3,
+   "n": 4,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 3,
+   "raw_candidates": 4,
    "rejects": {}
   },
   {
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 37,
+   "n": 38,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 38,
+   "raw_candidates": 39,
    "rejects": {
     "social": 1
    }
@@ -145,14 +145,14 @@
    "source": "HKGBC 綠建環評",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 5,
    "method": "hkgbc+detail",
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
     "hkgbc_pseudo": 3,
     "paid": 1,
-    "date_range": 32
+    "date_range": 31
    }
   },
   {
@@ -212,20 +212,23 @@
   },
   {
    "source": "IET Online Events",
-   "status": "EMPTY_UNVERIFIED",
-   "ok": false,
-   "n": 0,
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 1,
    "method": "generic",
-   "page_title": "",
-   "raw_candidates": 0,
+   "page_title": "IET events and courses search",
+   "raw_candidates": 1,
    "rejects": {}
   },
   {
    "source": "CIC (UK) Events",
-   "status": "FAIL",
-   "ok": false,
-   "n": 0,
-   "err": "讀取網頁失敗：逾時"
+   "status": "OK_WITH_EVENTS",
+   "ok": true,
+   "n": 2,
+   "method": "generic",
+   "page_title": "Events | Construction Industry Council",
+   "raw_candidates": 2,
+   "rejects": {}
   },
   {
    "source": "TQM Consultants Training",
@@ -239,62 +242,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a03559f0a46f9",
-   "name": "2026 Construction Workers Carnival",
-   "org": "CIC",
-   "date": "2026-11-29",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.cwf.cic.hk/en/Home",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "CIC 建造業議會 Events",
-   "group": "CIC",
-   "auto": true,
-   "registration": {
-    "mechanism": "CAPTCHA_BLOCKED",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "CAPTCHA_BLOCKED",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "page_captcha_blocked"
-   }
-  },
-  {
-   "id": "ae60e9459c208",
-   "name": "建造業議會 - 2026建造工友嘉年華 (Chinese only)",
-   "org": "HKGBC",
-   "date": "2026-11-29",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1086",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_detail_no_reg"
-   }
-  },
   {
    "id": "ab0f938902632",
    "name": "HKBU - HKBU Professional Training Program on Sludge Treatment & Biosolids Management 2026 (30 Nov - 1 Dec 2026)",
@@ -5896,7 +5843,7 @@
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "LOW",
-    "discoveryMethod": "hkgbc_no_detail_for_date"
+    "discoveryMethod": "hkgbc_ambiguous_date_match"
    }
   },
   {
@@ -6042,6 +5989,39 @@
    "venueSource": "event_detail",
    "division": "Building Services Division",
    "mode": "HYBRID"
+  },
+  {
+   "id": "ae4b89619afb2",
+   "name": "HKAEE - Evolution of Building Management System and Practical Sharing for Energy Efficiency and Sustainable Development (12 & 14 Jan 2027)",
+   "org": "HKGBC",
+   "date": "2027-01-12",
+   "time": "19:00-21:00",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1112",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKGBC 綠建環評",
+   "group": "HKGBC",
+   "auto": true,
+   "venue": "Units 2001-2015, 20/F, Tower II, Grand Central Plaza, 138 Shatin Rural Committee Road, Shatin, N.T., Hong Kong",
+   "modeText": "Units 2001-2015, 20/F, Tower II, Grand Central Plaza, 138 Shatin Rural Committee Road, Shatin, N.T., Hong Kong",
+   "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://forms.gle/9718Px9TQQT74LKd8",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkgbc_detail_google_forms,in_detail,title_close"
+   }
   },
   {
    "id": "a293a9506d40e",
@@ -6207,12 +6187,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
+    "mechanism": "OSHC_PORTAL",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "CLOSED",
+    "status": "OPEN",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text",
+    "discoveryMethod": "event_url_oshc_activity",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
@@ -6351,6 +6331,43 @@
    },
    "venue": "TQM Training Centre, 11/F Lockhart Centre, 301-307 Lockhart Road, Hong Kong",
    "venueSource": "event_detail",
+   "mode": "FACE_TO_FACE"
+  },
+  {
+   "id": "ac05d60f4d0dc",
+   "name": "Visit to CLP Pulse",
+   "org": "Safety Specialist Committee",
+   "date": "2027-01-15",
+   "time": "14:30-16:30",
+   "hrs": 2.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b34c41f77f401c3b4fd0eb5/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://forms.gle/7CZ9nWiqE4DedRbL6",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform",
+    "requiresManualCompletion": true
+   },
+   "venue": "147 Argyle Street, Ho Man Tin, CLP Pulse",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "Event Title: Visit to CLP Pulse Date: 15 January 2027 (Friday) Time: 14:30 – 16:30 Venue: 147 Argyle Street, Ho Man Tin, CLP Pulse Event Highlight: CLP has been supplying electricity to Hong Kong citizens for more than 125 years, supporting the city’s commercial and industrial development by applying advanced engineering approaches and technologies to provide reliable power generation, transmission, and distribution services and to meet the community’s long-term needs and changes. CLP Pulse, CLP’s centre for heritage, culture and green education, has regular exhibitions tracing the history of Hong Kong’s electricity development. It is also presenting a special exhibition for CLP’s 125th Anniversary - “Echoes of Time” showing historic photographs that illustrate how power supply correlates with Hong Kong’s cityscape. The exhibition also interactively shows how electricity planning supports smart communities, e-mobility, and low-carbon living, the role of a diversified low-carbon fuel mix in the energy transition, and CLP’s planning for the Northern Metropolis. This technical visit includes a guided tour of the regular exhibition and the 125th Anniversary exhibition, which looks back on the history of electricity supply in Hong Kong and CLP’s development over the past 125 years, and explores CLP’s planning for Hong Kong's future energy needs. Fee: Free of Charge Language: Cantonese Registration: For registration, please register online at https://forms.gle/7CZ9nWiqE4DedRbL6 on or before 9 January 2027. The number of participants is limited to 20. Priority will be given to SSC member. Successful participants will be noticed separately. Remark: 1. Successful participant would be notified separately for the meeting place and venue. 2. CPD certificate will be issued 1 month after the events. Enquiries: For enquiries, please contact Ir Alan Au (ssc@hkie.org.hk)",
+   "venueSource": "event_detail",
+   "division": "Safety Specialist Committee",
    "mode": "FACE_TO_FACE"
   },
   {
@@ -8021,12 +8038,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
@@ -8912,12 +8929,12 @@
    "group": "CIC UK",
    "auto": true,
    "registration": {
-    "mechanism": "UNKNOWN",
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
     "destination": null,
     "status": "UNKNOWN",
     "sourceUrlClass": "LISTING_PAGE",
     "confidence": "LOW",
-    "discoveryMethod": "fetch_error:ConnectTimeout"
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
