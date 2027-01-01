@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T10:33+08:00",
+ "updated": "2027-01-01T10:45+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "method": "oshc-activity+detail",
    "page_title": "OSHC",
-   "raw_candidates": 4,
+   "raw_candidates": 3,
    "rejects": {}
   },
   {
@@ -77,22 +77,22 @@
    "source": "HKIE CPD Calendar",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 1,
+   "n": 3,
    "method": "hkie-cpd",
    "page_title": "CPD Calendar - HKIE",
    "raw_candidates": 10,
    "rejects": {
-    "date_range": 9
+    "date_range": 7
    }
   },
   {
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 38,
+   "n": 40,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 39,
+   "raw_candidates": 41,
    "rejects": {
     "social": 1
    }
@@ -150,9 +150,9 @@
    "page_title": "Events & Trainings | HKGBC",
    "raw_candidates": 40,
    "rejects": {
-    "hkgbc_pseudo": 3,
+    "hkgbc_pseudo": 2,
     "paid": 1,
-    "date_range": 31
+    "date_range": 32
    }
   },
   {
@@ -242,106 +242,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ab0f938902632",
-   "name": "HKBU - HKBU Professional Training Program on Sludge Treatment & Biosolids Management 2026 (30 Nov - 1 Dec 2026)",
-   "org": "HKGBC",
-   "date": "2026-11-30",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1063",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "OTHER_PUBLIC_FORM",
-    "destination": "https://hkgbc.org.hk/eng/news-events/news/2026/images/20261130-1201_HKBU_Professional_Training_Program_2026.pdf",
-    "status": "OPEN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "MEDIUM",
-    "discoveryMethod": "hkgbc_detail_pdf,in_detail,title_close"
-   }
-  },
-  {
-   "id": "a0b39c66eb14e",
-   "name": "[NEC x HKIE-YMC x ICE HKA G&S] NEC PSC Hong Kong Edition Briefing Session",
-   "org": "Young Members Committee",
-   "date": "2026-11-30",
-   "time": "18:30-19:45",
-   "hrs": 1.0,
-   "hrs_est": true,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ad883305f713be01511ab98/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLScgI3e-rvu1PD_CqbNBKEqJc2iwrx5kBLryYS1aT73_9-aGDg/viewform",
-    "formId": "1FAIpQLScgI3e-rvu1PD_CqbNBKEqJc2iwrx5kBLryYS1aT73_9-aGDg",
-    "status": "CLOSED",
-    "fields": [],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_gform"
-   },
-   "venue": "HKIC, Lecture Theatre, 44 Tai Yip Street, Kowloon Bay",
-   "modeText": "ONSITE",
-   "attendanceMode": "ONSITE",
-   "description": "[NEC x HKIE-YMC x ICE HKA G&S] NEC PSC Hong Kong Edition Briefing Session Date & Time: 30 November 2026 (Monday), 18:30 – 19:45 Venue: HKIC, Lecture Theatre, 44 Tai Yip Street, Kowloon Bay Programme Highlights The purpose of the NEC Professional Service Contract (PSC) is for the appointment of professional consultants and service providers such as architects, quantity surveyors, engineers, project managers, designers, while promoting collaboration, clarity, and proactive risk management across a project lifecycle. This seminar provides a comprehensive comparison between NEC4 PSC against NEC HK PSC. Speaker: Tim Knee-Robinson is a Chartered Civil Engineer with over 30 years of experience across civil engineering, infrastructure, energy, and the built environment. A leading specialist with over 25 years in NEC contracts, Tim has managed, advised on, and delivered training for more than 400 NEC-procured projects across the UK and Hong Kong. As a key member of the NEC4 drafting team, he led the creation of all 24 NEC4 user guides, contributed to the core ECC contract, and developed the Works Information structure used for the 2012 Olympics. In Hong Kong, he has advised on major initiatives for DSD and CLP Power and currently works with the Development Bureau drafting regional NEC contract editions. Tim also provides contract assurance to UK government bodies and is retained by Thomas Telford Ltd to deliver official NEC training and consultancy. Language English Registration & Enquiries The number of participants is limited to 40. Applications will be accepted on a first-come, first-served basis, with priority given to HKIE and ICE Members. For registration, please complete this Google Form https://forms.gle/veWhHwxMKMyrfrFh8 by 20 November 2026 . Successful applicants will be notified individually via email. For enquiries, please contact Ir Vanessa Chiong by email: hkie.seminarsgroup@gmail.com .",
-   "venueSource": "event_detail",
-   "division": "Young Members Committee",
-   "mode": "FACE_TO_FACE"
-  },
-  {
-   "id": "a92657ffbd0f7",
-   "name": "CERTIFIED CARBON AUDITOR TRAINING COURSE",
-   "org": "Environmental Division",
-   "date": "2026-11-30",
-   "time": "19:00-19:00",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "Environmental"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6a704493c3a8fba9b931cce8/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Online",
-   "modeText": "ONLINE",
-   "attendanceMode": "ONLINE",
-   "venueSource": "event_detail",
-   "division": "Environmental Division",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
   {
    "id": "ac3346432202c",
    "name": "Online Open Seminar on Safety and Health of Gas Welding and Flame Cutting Works",
@@ -4558,18 +4458,19 @@
    "source": "OSHC Seminars & Conferences",
    "group": "OSHC",
    "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_CLOSED",
+    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
+    "status": "CLOSED",
+    "sourceUrlClass": "DIRECT_REGISTRATION",
+    "confidence": "HIGH",
+    "discoveryMethod": "oshc_activity_closed_text",
+    "requiresManualCompletion": true
+   },
    "venue": "Online Seminar",
    "modeText": "Online Seminar",
    "venueSource": "event_detail",
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "OSHC_PORTAL",
-    "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9955",
-    "status": "OPEN",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity"
-   }
+   "mode": "ONLINE"
   },
   {
    "id": "a29502a782c83",
@@ -4634,7 +4535,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1FAIpQLSf69VbfuhS8tktxbuPo63VmO1-m8kXmPnV6ulKTAFAVPEG4vQ/viewform",
     "formId": "1FAIpQLSf69VbfuhS8tktxbuPo63VmO1-m8kXmPnV6ulKTAFAVPEG4vQ",
-    "status": "OPEN",
+    "status": "CLOSED",
     "fields": [
      {
       "entryId": "entry.2092238618",
@@ -4711,7 +4612,8 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_gform",
-    "deadline": "2026-12-31T23:59:59+08:00"
+    "deadline": "2026-12-31T23:59:59+08:00",
+    "status_reason": "deadline_passed"
    },
    "registration_deadline": "2026-12-31T23:59:59+08:00",
    "venue": "Lecture Theater Y302, 3 rd floor, Block Y, PolyU",
@@ -6187,12 +6089,12 @@
    "group": "OSHC",
    "auto": true,
    "registration": {
-    "mechanism": "OSHC_PORTAL",
+    "mechanism": "REGISTRATION_CLOSED",
     "destination": "https://sms.oshc.hk/online/activityE.aspx?activityid=9945",
-    "status": "OPEN",
+    "status": "CLOSED",
     "sourceUrlClass": "DIRECT_REGISTRATION",
     "confidence": "HIGH",
-    "discoveryMethod": "event_url_oshc_activity",
+    "discoveryMethod": "oshc_activity_closed_text",
     "requiresManualCompletion": true
    },
    "venue": "5/F London Chinese Restaurant, Good Hope Building, 612-618 Nathan Rd, Mong Kok",
@@ -6559,6 +6461,43 @@
    "venueSource": "event_detail",
    "division": "BSD",
    "mode": "ONLINE"
+  },
+  {
+   "id": "a3a3946f51d79",
+   "name": "Technical Visit to the Site Formation and Infrastructure Works for Public Housing Development at Three Urban Squatter Areas, Kowloon East",
+   "org": "Geotechnical Division",
+   "date": "2027-01-16",
+   "time": "09:00-12:00",
+   "hrs": 3.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Geotechnical",
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b35f00677f401c3b4fd8deb/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "venue": "Successful applicants will be advised of the assembly venue.",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "venueSource": "event_detail",
+   "division": "Geotechnical Division",
+   "civil_related": true,
+   "mode": "FACE_TO_FACE",
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "hkie_eventdetail_no_reg_link"
+   }
   },
   {
    "id": "a546a941b8543",
@@ -7001,6 +6940,101 @@
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal"
    }
+  },
+  {
+   "id": "a23a2c7164ebd",
+   "name": "HKIE GD x AGS(HK) x GSL-HKRG x HKGS: Geo-tour 2027 - Po Toi Island",
+   "org": "Geotechnical Division",
+   "date": "2027-01-23",
+   "time": "09:30-17:30",
+   "hrs": 8.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Geotechnical",
+    "Civil"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b3505f977f401c3b4fd28e1/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSc9SuGti0gSo4EV9m663kAG3lxCC6XQASwkQ11M7Kx973iG5A/viewform",
+    "formId": "1FAIpQLSc9SuGti0gSo4EV9m663kAG3lxCC6XQASwkQ11M7Kx973iG5A",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1418508622",
+      "profileField": "englishName",
+      "label": "Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.653111705",
+      "profileField": "phone",
+      "label": "Contact Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.171488008",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.549669855",
+      "profileField": null,
+      "label": "Affiliation",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.441158157",
+      "profileField": null,
+      "label": "Emergency Contact (Name)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2133418617",
+      "profileField": null,
+      "label": "Emergency Contact (Phone number)",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.159827773",
+      "profileField": null,
+      "label": "Reminder",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.676754237",
+      "profileField": null,
+      "label": "Declaration",
+      "type": "RADIO",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "Gathering Point: Aberdeen Pier",
+   "description": "🏞️ HKIE GD x AGS(HK) x GSL-HKRG x HKGS: Geo-tour 2027 - Po Toi Island 🌏🗺️⛰️Join our first Geo-tour in 2027 and visit Hong Kong’s “South Pole” – Po Toi Island, guided by chartered geologists to explore the fascinating granitic landform ⛰️🪨📸✨ Highlights 🌲Learn, observe and interpret the cross-cutting relationships and geological process that created the intrusions on the island 🌲Marvel at iconic rock formations, including the Tortoise Rock and Buddha's Palm Cliff, and uncover the power of weathering and erosion that sculpted them 🌲Visit the historic Nam Kok Tsui Lighthouse, the standing sentinel at the island's southern tip and take in panoramic views of the South China Sea 📆 Date: 23 January 2027 (Saturday) 🕣 Time: 09:30-17:30 📍 Gathering Point: Aberdeen Pier 💰 Fee: Free (Participants are responsible for their own lunch and ferry fares) 👥 Capacity: 30 (first come, first served) 🚨 Register by: 7 January 2026 ⚠️ Reminder: The tour involves walking along hiking trails on Po Toi Island. Participants should be moderately fit for the journey Register now at the following link (First come, first served) https://forms.gle/HxeTu3fAjExtmdWM9",
+   "venueSource": "event_detail",
+   "division": "Geotechnical Division",
+   "civil_related": true
   },
   {
    "id": "a4601f9719cda",
@@ -8009,7 +8043,7 @@
     "mechanism": "GOOGLE_FORMS",
     "destination": "https://docs.google.com/forms/d/e/1HhXLeKjkc4Erio9J-udYlYkYJkntMlWbQebmglj2sFI/viewform",
     "formId": "1HhXLeKjkc4Erio9J-udYlYkYJkntMlWbQebmglj2sFI",
-    "status": "LOGIN_REQUIRED",
+    "status": "UNKNOWN",
     "fields": [],
     "requiresManualCompletion": true,
     "sourceUrlClass": "EVENT_DETAIL",
@@ -8472,6 +8506,35 @@
    }
   },
   {
+   "id": "a21b4c7ee0dd0",
+   "name": "Risk Assessment for Graduate Engineers",
+   "org": "HKIE",
+   "date": "2027-03-12",
+   "time": "09:30-17:00",
+   "hrs": 7.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/cpd-courses/risk-assessment-for-graduate-engineers-3/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE CPD Calendar",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://eform.oshc.org.hk/course/dl/form/p68.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_official_pdf,in_detail"
+   }
+  },
+  {
    "id": "a0d91aea75647",
    "name": "YMC Got Talent 2027 青年好才藝2027",
    "org": "Young Members Committee",
@@ -8712,6 +8775,35 @@
    "mode": "FACE_TO_FACE"
   },
   {
+   "id": "aede02ab728e2",
+   "name": "Health and Safety for Graduate Engineers (Construction Industry)",
+   "org": "HKIE",
+   "date": "2027-03-15",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "H&S",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/cpd-courses/health-and-safety-for-graduate-engineers-construction-industry-4/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE CPD Calendar",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "OTHER_PUBLIC_FORM",
+    "destination": "https://eform.oshc.org.hk/course/dl/form/p68.pdf",
+    "status": "OPEN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "MEDIUM",
+    "discoveryMethod": "page_scan_official_pdf,in_detail"
+   }
+  },
+  {
    "id": "af35a2dec0c9b",
    "name": "ARHC - ARHC 2027 (17-19 Mar 2027)",
    "org": "HKGBC",
@@ -8742,6 +8834,35 @@
     "sourceUrlClass": "EVENT_DETAIL",
     "confidence": "LOW",
     "discoveryMethod": "hkgbc_detail_no_reg"
+   }
+  },
+  {
+   "id": "a2cf9f176a1ea",
+   "name": "Statutory Construction Adjudication – Do’s. Don’ts and More",
+   "org": "HKIE",
+   "date": "2027-03-19",
+   "time": "",
+   "hrs": null,
+   "hrs_est": false,
+   "hrs_source": "not_stated",
+   "type": "Technical",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/cpd-courses/statutory-construction-adjudication-dos-donts-and-more-2/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE CPD Calendar",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
+    "destination": null,
+    "status": "UNKNOWN",
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "LOW",
+    "discoveryMethod": "page_no_candidate"
    }
   },
   {
