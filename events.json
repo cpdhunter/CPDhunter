@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:45+08:00",
+ "updated": "2027-01-02T10:43+08:00",
  "status": [
   {
    "source": "OSHC 職安局 研討會",
@@ -89,10 +89,10 @@
    "source": "HKIE Events",
    "status": "OK_WITH_EVENTS",
    "ok": true,
-   "n": 40,
+   "n": 42,
    "method": "hkie-eventlist+detail",
    "page_title": "Events - HKIE",
-   "raw_candidates": 41,
+   "raw_candidates": 43,
    "rejects": {
     "social": 1
    }
@@ -242,480 +242,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ac3346432202c",
-   "name": "Online Open Seminar on Safety and Health of Gas Welding and Flame Cutting Works",
-   "org": "OSHC",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "H&S",
-   "disc": [
-    "General"
-   ],
-   "url": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=9326",
-   "region": "HK",
-   "online": true,
-   "free": null,
-   "source": "OSHC Seminars & Conferences",
-   "group": "OSHC",
-   "auto": true,
-   "mode": "ONLINE",
-   "registration": {
-    "mechanism": "REGISTRATION_CLOSED",
-    "destination": "https://sms.oshc.hk/portal/enrollment/activityE.aspx?activityid=9326",
-    "status": "CLOSED",
-    "sourceUrlClass": "DIRECT_REGISTRATION",
-    "confidence": "HIGH",
-    "discoveryMethod": "oshc_activity_closed_text"
-   }
-  },
-  {
-   "id": "aef528bd2afde",
-   "name": "eLearning series: Mastering AI Tools for Professional Technical Writing",
-   "org": "HKIE",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": 3.0,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/cpd-courses/elearning-series-mastering-ai-tools-for-professional-technical-writing-6/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE CPD Calendar",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "aeaa33aaed0b3",
-   "name": "eLearning series: The financial side of project management",
-   "org": "HKIE",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": 3.0,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/cpd-courses/elearning-series-the-financial-side-of-project-management-12/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE CPD Calendar",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a28885122d740",
-   "name": "eLearning series: Mistakes to avoid in conversational English",
-   "org": "HKIE",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": 3.0,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/cpd-courses/elearning-series-mistakes-to-avoid-in-conversational-english-12/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE CPD Calendar",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "abef9a747c0d9",
-   "name": "RIBA - Asia AI in Architecture Forum 2026",
-   "org": "HKGBC",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1081",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkgbc_ambiguous_date_match"
-   }
-  },
-  {
-   "id": "ad2175409efeb",
-   "name": "WISDP & HiESD - COP31 Post-Conference Sharing Session",
-   "org": "HKGBC",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.hkgbc.org.hk/eng/news-events/events-trainings/events-detail?eventId=1104",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKGBC 綠建環評",
-   "group": "HKGBC",
-   "auto": true,
-   "registration": {
-    "mechanism": "GOOGLE_FORMS",
-    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeA7rVgUyK1cl59-2pSC7yo4qYtkDpyDmP3EjddkGm9baiWnA/viewform",
-    "formId": "1FAIpQLSeA7rVgUyK1cl59-2pSC7yo4qYtkDpyDmP3EjddkGm9baiWnA",
-    "status": "OPEN",
-    "fields": [
-     {
-      "entryId": "entry.182998484",
-      "profileField": "englishName",
-      "label": "Full name / 姓名",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1382605412",
-      "profileField": "email",
-      "label": "Email / 電郵",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1724115630",
-      "profileField": "organisation",
-      "label": "Organisation / Company / 機構或公司",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.1249473792",
-      "profileField": "position",
-      "label": "Job title / 職位",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.2107735452",
-      "profileField": "phone",
-      "label": "Mobile / WhatsApp / 電話",
-      "type": "SHORT_TEXT",
-      "safePrefill": true
-     },
-     {
-      "entryId": "entry.924770172",
-      "profileField": null,
-      "label": "Audience group / 對象組別",
-      "type": "RADIO",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.2027124329",
-      "profileField": null,
-      "label": "CSDP No. (if applicable)",
-      "type": "SHORT_TEXT",
-      "safePrefill": false
-     },
-     {
-      "entryId": "entry.860607037",
-      "profileField": null,
-      "label": "How did you hear about this event? / 如何得知本活動",
-      "type": "RADIO",
-      "safePrefill": false
-     }
-    ],
-    "requiresManualCompletion": true,
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkgbc_detail_google_forms,in_detail,title_close"
-   }
-  },
-  {
-   "id": "a471e23839860",
-   "name": "AI in structural engineering: practical use cases, opportunities and limitations",
-   "org": "IStructE Events",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www.istructe.org/events/hq/2026/ai-in-structural-engineering/",
-   "region": "Overseas",
-   "online": null,
-   "free": null,
-   "source": "IStructE Events",
-   "group": "IStructE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "http_404"
-   }
-  },
-  {
-   "id": "a6b93008dcf84",
-   "name": "eLearning series: Mastering AI Tools for Professional Technical Writing",
-   "org": "HKIE",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/cpd-courses/elearning-series-mastering-ai-tools-for-professional-technical-writing-6/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE CPD Calendar",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a1ecd972ef46e",
-   "name": "eLearning series: The financial side of project management",
-   "org": "HKIE",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/cpd-courses/elearning-series-the-financial-side-of-project-management-12/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE CPD Calendar",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "a11329f5a1fdc",
-   "name": "eLearning series: Mistakes to avoid in conversational English",
-   "org": "HKIE",
-   "date": "2026-12-01",
-   "time": "",
-   "hrs": null,
-   "hrs_est": false,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/cpd-courses/elearning-series-mistakes-to-avoid-in-conversational-english-12/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE CPD Calendar",
-   "group": "HKIE",
-   "auto": true,
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "page_no_candidate"
-   }
-  },
-  {
-   "id": "af1ba630721d1",
-   "name": "NEC Asia Pacific Conference 2026",
-   "org": "Other Organiser(s)",
-   "date": "2026-12-01",
-   "time": "08:00-18:00",
-   "hrs": 10.0,
-   "hrs_est": true,
-   "type": "GPM",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6ae93d611f1d426669bf9b80/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Cordis Hotel, Hong Kong",
-   "description": "Host: NEC Contracts Tel: +852 9858 3728 Email: necapac@neccontract.com Event Website: https://www.neccontract.com/apac-26",
-   "venueSource": "event_detail",
-   "division": "Other Organiser(s)",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "a0ea27fb4bbd5",
-   "name": "PolyU Northern Metropolis Future Forum Season 4",
-   "org": "Other Organiser(s)",
-   "date": "2026-12-01",
-   "time": "09:00-13:00",
-   "hrs": 4.0,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6adb21e25f713be01512bce2/",
-   "region": "HK",
-   "online": null,
-   "free": null,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Chiang Chen Studio Theatre, Chung Sze Yuen Building, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong",
-   "description": "Host: The Jockey Club Design Institute for Social Innovation of The Hong Kong Polytechnic University Tel: 3400 2839 Email: disi.enquiry@polyu.edu.hk Event Website: https://events.polyu.edu.hk/polyunmff4/home",
-   "venueSource": "event_detail",
-   "division": "Other Organiser(s)",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "LOW",
-    "discoveryMethod": "hkie_eventdetail_no_reg_link"
-   }
-  },
-  {
-   "id": "af4ec016907f5",
-   "name": "體力處理操作及預防背部勞損",
-   "org": "Labour Dept",
-   "date": "2026-12-01",
-   "time": "15:30-17:00",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "General"
-   ],
-   "url": "https://www1.oshsreg.gov.hk/ocrs/talk/view.xhtml?selectedTalkHdr=235",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "勞工處 職業健康公開講座",
-   "group": "Labour Dept",
-   "auto": true,
-   "venue": "香港中央圖書館演講廳 香港銅鑼灣高士威道66號 (維多利亞公園對面/ 港鐵天后站B出口)",
-   "description": "本講座簡介背部結構及其功用，講解背部勞損的成因、預防措施和正確的體力處理操作，並示範和練習工作間運動。",
-   "venueSource": "event_detail",
-   "mode": "FACE_TO_FACE",
-   "registration": {
-    "mechanism": "REGISTRATION_LINK_NOT_FOUND",
-    "destination": null,
-    "status": "UNKNOWN",
-    "sourceUrlClass": "LISTING_PAGE",
-    "confidence": "LOW",
-    "discoveryMethod": "labour_oshsreg_listing_no_per_event_link"
-   }
-  },
-  {
-   "id": "aa08f65fc93cd",
-   "name": "Technical Seminar on Electric Powertrain Conversion and Latest Technology Developments",
-   "org": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "date": "2026-12-01",
-   "time": "18:30-20:00",
-   "hrs": 1.5,
-   "hrs_est": true,
-   "type": "Technical",
-   "disc": [
-    "Mechanical",
-    "Marine & Naval Architecture",
-    "Chemical"
-   ],
-   "url": "https://hkie.org.hk/events/event-detail/6af201571f1d426669c38003/",
-   "region": "HK",
-   "online": null,
-   "free": true,
-   "source": "HKIE Events",
-   "group": "HKIE",
-   "auto": true,
-   "venue": "Chan Yat Mei Sophie Room, 9/F Island Beverley",
-   "modeText": "HYBRID",
-   "attendanceMode": "HYBRID",
-   "description": "Programme Highlights Electric powertrain conversion offers an engineering route to extending the service life of existing vehicles. This seminar will explore how an internal combustion engine vehicle can be converted to electric propulsion, with emphasis on system integration, safety and practical implementation. Refined Motor Co. (RMC) is a Hong Kong electric powertrain conversion specialist. Its supplied brochure describes a patented universal modular electric powertrain, applicable to classic and commercial vehicles. Angus is invited to present RMC’s latest technology developments and project experience, with current specifications and test results to be confirmed by RMC. The proposed presentation will cover: • Conversion architecture: motor, inverter, reduction gear and integration with existing vehicle systems. • Modular battery packaging, battery management, thermal management and charging integration. • Vehicle control, regenerative braking and high voltage safety considerations. • RMC case studies: packaging challenges, commissioning, testing and lessons learned. • Latest developments, approval considerations and the opportunities and limitations of conversion in supporting vehicle reuse. Speaker Angus L., Managing Director, Refined Motor Co. Registration & Enquiries This seminar is free of charge and prior registration is required, successful registration will be notified separately. Registrations will be accepted on a first-come-first-served basis with priority given to members of MMNC Division. Only on-line registration via https://hkie.org.hk/mc/events/event-detail/6af201571f1d426669c38003/ shall be accepted for registration. The number of participants is limited to 60. Attendance certificates will be issued through email by HKIE system after the event. For enquiries, please contact Ir Tim CHO at email kamkamwatim@gmail.com.",
-   "venueSource": "event_detail",
-   "division": "Mechanical, Marine, Naval Architecture & Chemical Division",
-   "mode": "HYBRID",
-   "registration": {
-    "mechanism": "HKIE_PORTAL",
-    "destination": "https://event.hkie.org.hk/events/share?id=6af201571f1d426669c38003&companyCode=hkie",
-    "status": "LOGIN_REQUIRED",
-    "sourceUrlClass": "EVENT_DETAIL",
-    "confidence": "HIGH",
-    "discoveryMethod": "hkie_eventdetail_portal"
-   }
-  },
   {
    "id": "ad42b8a88672d",
    "name": "EIHK - Certified Carbon Auditor Training Course 26th intake (2-5 Dec 2026)",
@@ -6866,6 +6392,119 @@
    "mode": "HYBRID"
   },
   {
+   "id": "a837a300bf09a",
+   "name": "OD2027 Series: Technical Seminar on Advanced Thermal Management Systems for Fire-Resilient Batteries",
+   "org": "Young Members Committee",
+   "date": "2027-01-22",
+   "time": "19:00-20:00",
+   "hrs": 1.0,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "GPM",
+   "disc": [
+    "General"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b31db0e77f401c3b4fbb9c1/",
+   "region": "HK",
+   "online": null,
+   "free": true,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSf-RfkV58zO9sv7J4LiLVmZ6qt4vSZY_yhBUtnVeuE5U8Izfg/viewform",
+    "formId": "1FAIpQLSf-RfkV58zO9sv7J4LiLVmZ6qt4vSZY_yhBUtnVeuE5U8Izfg",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.605514415",
+      "profileField": null,
+      "label": "First Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2136298930",
+      "profileField": null,
+      "label": "Last Name",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1303928878",
+      "profileField": "phone",
+      "label": "Phone Number",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.222967807",
+      "profileField": "email",
+      "label": "Email",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.711759027",
+      "profileField": "primaryDiscipline",
+      "label": "Discipline",
+      "type": "RADIO",
+      "safePrefill": true,
+      "options": [
+       "Aircraft",
+       "Biomedical",
+       "Building",
+       "Building Services",
+       "Control, Automation & Instrumentation",
+       "Chemical",
+       "Civil",
+       "Electrical",
+       "Electronics",
+       "Environmental",
+       "Energy",
+       "Fire",
+       "Gas",
+       "Geotechnical",
+       "Information",
+       "Logistics & Transportation Engineering",
+       "Materials",
+       "Mechanical",
+       "Manufacturing, Industrial & Systems",
+       "Marine & Naval Architecture",
+       "Nuclear",
+       "Structural"
+      ]
+     },
+     {
+      "entryId": "entry.1899916319",
+      "profileField": null,
+      "label": "HKIE Membership grade",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.311560063",
+      "profileField": null,
+      "label": "HKIE Membership no.",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "James Chiu & Dragages Room, HKIE Headquarters",
+   "modeText": "ONSITE",
+   "attendanceMode": "ONSITE",
+   "description": "OD2027 Series: Technical Seminar on Advanced Thermal Management Systems for Fire-Resilient Batteries Date, Time & Venue 22 January 2027 (Friday); 07:00pm – 08:00pm; James Chiu & Dragages Room, HKIE Headquarters Programme Highlights Ahead of the HKIE-YMC Overseas Delegation (OD) 2027 trip to Germany, this seminar provides participants with a foundational briefing on Battery Energy Storage Systems (BESS)—one of the delegation's core themes—and advanced battery thermal management systems (BTMS). As energy storage systems and electric vehicles adopt higher-power lithium-ion batteries, traditional cooling methods struggle to prevent overheating and fire risks. This session introduces how modern BTMS move beyond basic cooling toward comprehensive fire protection by combining fire-retardant phase change materials (PCMs), liquid cooling, thermal barriers, and computer simulations to predict heat buildup and gas release, prevent cell-to-cell fire spread, and enable fire-resilient battery designs. Speaker Ir Prof Anthony Chun Yin Yuen, Assistant Professor (Presidential Young Scholar), Department of Building Environment and Energy Engineering, The Hong Kong Polytechnic University Language Cantonese with English technical terms Fee Free of charge Registration & Enquiries The number of participants is limited to 35. The applications will be accepted on a first-come first-serve basis and priority will be given to young members. For registration, please register online at https://forms.gle/S5gso3557Uioj2nU7 by 18 January 2027 . Successful applicants will be notified individually by email before the event. For enquiries, please contact Mr. Tom Lui via e-mail: od.hkieymc@gmail.com .",
+   "venueSource": "event_detail",
+   "division": "Young Members Committee",
+   "mode": "FACE_TO_FACE"
+  },
+  {
    "id": "aa4502503c750",
    "name": "Building Care….. Who Have to Take Care",
    "org": "HKIS",
@@ -6940,6 +6579,134 @@
     "confidence": "HIGH",
     "discoveryMethod": "hkie_eventdetail_portal"
    }
+  },
+  {
+   "id": "a3b288ff028cc",
+   "name": "EcoTech Seminar: Human Annoyance Responses to Transportation Noise - Methods and Knowledge Gaps",
+   "org": "Environmental Division",
+   "date": "2027-01-23",
+   "time": "09:30-11:00",
+   "hrs": 1.5,
+   "hrs_est": true,
+   "hrs_source": "duration",
+   "type": "Technical",
+   "disc": [
+    "Environmental"
+   ],
+   "url": "https://hkie.org.hk/events/event-detail/6b37b268555fb98c02b50dc1/",
+   "region": "HK",
+   "online": null,
+   "free": null,
+   "source": "HKIE Events",
+   "group": "HKIE",
+   "auto": true,
+   "registration": {
+    "mechanism": "GOOGLE_FORMS",
+    "destination": "https://docs.google.com/forms/d/e/1FAIpQLSfN9Gc5mzTMiSc4cUE6WxWhv7HYkR_TLytARieeHt1OPKMxsQ/viewform",
+    "formId": "1FAIpQLSfN9Gc5mzTMiSc4cUE6WxWhv7HYkR_TLytARieeHt1OPKMxsQ",
+    "status": "OPEN",
+    "fields": [
+     {
+      "entryId": "entry.1968107654",
+      "profileField": null,
+      "label": "Surname (Family name) (姓) in English e.g. CHAN, YEUNG",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.14004546",
+      "profileField": null,
+      "label": "Given Name (名) in English e.g. Tai Man, Shiu Lung",
+      "type": "SHORT_TEXT",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.2039845248",
+      "profileField": null,
+      "label": "Physical attendance",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1979041707",
+      "profileField": null,
+      "label": "Please select",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1608460433",
+      "profileField": "hkieNumber",
+      "label": "HKIE Membership No.  (2個英文字母及7個數字)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.2145430396",
+      "profileField": "primaryDiscipline",
+      "label": "Discipline (for corporate member) or Division (for graduate member, affiliate and student member)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1240273288",
+      "profileField": null,
+      "label": "是否有興趣參加HKlE成為仲會員 (Associate member)",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1124900561",
+      "profileField": null,
+      "label": "Registration Fee:",
+      "type": "RADIO",
+      "safePrefill": false
+     },
+     {
+      "entryId": "entry.1180322018",
+      "profileField": "organisation",
+      "label": "Company FULL name (公司/ 機構 全名)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1966113115",
+      "profileField": "position",
+      "label": "Post (職位)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1831991240",
+      "profileField": "phone",
+      "label": "Mobile phone no. (手機號碼) 注意：香港地區不須要輸入852字頭",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.1358087880",
+      "profileField": "email",
+      "label": "Email address (電子郵件地址)",
+      "type": "SHORT_TEXT",
+      "safePrefill": true
+     },
+     {
+      "entryId": "entry.925732189",
+      "profileField": null,
+      "label": "I agree to provide the personal data to the HKIE and the AMC/EVD for internal use and promotion such as Institution/ Committee’s seminars, courses, visits and other related activities.",
+      "type": "CHECKBOX",
+      "safePrefill": false
+     }
+    ],
+    "requiresManualCompletion": true,
+    "sourceUrlClass": "EVENT_DETAIL",
+    "confidence": "HIGH",
+    "discoveryMethod": "hkie_eventdetail_gform"
+   },
+   "venue": "James Chiu & Dragages Room, HKIE, 9/F, Island Beverley, No. 1 Great George Street, Causeway Bay, HK",
+   "venueSource": "event_detail",
+   "division": "Environmental Division",
+   "mode": "FACE_TO_FACE"
   },
   {
    "id": "a23a2c7164ebd",
